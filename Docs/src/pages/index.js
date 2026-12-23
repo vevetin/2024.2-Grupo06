@@ -7,6 +7,7 @@ import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import Heading from '@theme/Heading';
 import styles from './index.module.css';
 import { Redirect } from '@docusaurus/router';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
 function HomepageHeader() {
   const {siteConfig} = useDocusaurusContext();
@@ -30,7 +31,7 @@ function HomepageHeader() {
 }
 
 export default function Home() {
-  return <Redirect to="/2024.2-Prefeitura-Municipal-de-Nova-Iorque/docs/inicio" />;
+  return <Redirect to={useBaseUrl('/docs/inicio')} />;
 }
 
 /*

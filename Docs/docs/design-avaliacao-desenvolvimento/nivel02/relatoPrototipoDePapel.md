@@ -196,7 +196,7 @@ Nenhuma sugestão de melhoria foi identificada
 
 ### Objetivo e âmbito da avaliação
 
-A avaliação teve como objetivo analisar o [Protótipo de Papel 5 - Envio de Nota Fiscal](https://interacao-humano-computador.github.io/2024.2-Prefeitura-Municipal-de-Nova-Iorque/docs/design-avaliacao-desenvolvimento/nivel02/prototipoDePapel#protótipo-de-papel-5---envio-de-nota-fiscal-de-serviço), visando identificar pontos de melhoria na interação e na interface. O âmbito da avaliação abrangeu aspectos relacionados à alternativas de design e problemas na interação e na interface.
+A avaliação teve como objetivo analisar o [Protótipo de Papel 5 - Envio de Nota Fiscal](/docs/design-avaliacao-desenvolvimento/nivel02/prototipoDePapel#protótipo-de-papel-5---envio-de-nota-fiscal-de-serviço), visando identificar pontos de melhoria na interação e na interface. O âmbito da avaliação abrangeu aspectos relacionados à alternativas de design e problemas na interação e na interface.
 ### Método de avaliação
 
 O método de avaliação utilizado foi a entrevista semiestruturada, acordado com o [Planejamento da Avaliação do Protótipo de Papel](./planejamentoAvaliacaoPrototipoDePapel.md).

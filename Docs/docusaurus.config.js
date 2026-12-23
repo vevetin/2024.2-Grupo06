@@ -13,19 +13,23 @@ const config = {
   favicon: 'img/favicon.ico',
 
   // Set the production url of your site here
-  url: 'https://Interacao-Humano-Computador.github.io',
+  url: 'https://vevetin.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/2024.2-Prefeitura-Municipal-de-Nova-Iorque/',
+  baseUrl: '/2024.2-Grupo06/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'Interacao-Humano-Computador', // Usually your GitHub org/user name.
+  organizationName: 'vevetin', // Usually your GitHub org/user name.
   projectName: '2024.2-Grupo06', // Usually your repo name.
   deploymentBranch: 'gh-pages',
 
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'warn',
+    },
+  },
 
   // Even if you don't use internationalization, you can use this field to set
   // useful metadata like html lang. For example, if your site is Chinese, you
@@ -72,7 +76,7 @@ const config = {
             label: 'Docs',
           },
           {
-            href: 'https://github.com/Interacao-Humano-Computador/2024.2-Prefeitura-Municipal-de-Nova-Iorque',
+            href: 'https://github.com/vevetin/2024.2-Grupo06',
             label: 'GitHub',
             position: 'right',
           },

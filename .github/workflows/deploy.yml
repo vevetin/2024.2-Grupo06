@@ -7,8 +7,17 @@ on:
     paths:
       - Docs/**
       - .github/workflows/deploy.yml
-    # Review gh actions docs if you want to further define triggers, paths, etc
-    # https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#on
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 defaults:
   run:
     working-directory: Docs
@@ -20,37 +29,28 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          path: Docs/
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
-          node-version: 18
+          node-version: 22
           cache: npm
-          cache-dependency-path: '**/package-lock.json'
+          cache-dependency-path: Docs/package-lock.json
 
       - name: Install dependencies
-        run: cd Docs/ && npm ci
+        run: npm ci
       - name: Build website
-        run: cd Docs/ && npm run build
+        run: npm run build
       - name: Upload Build Artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: /home/runner/work/2024.2-Prefeitura-Municipal-de-Nova-Iorque/2024.2-Prefeitura-Municipal-de-Nova-Iorque/Docs/Docs/build
-          
+          path: Docs/build
+
   deploy:
     name: Deploy to GitHub Pages
     needs: build
-
-    # Grant GITHUB_TOKEN the permissions required to make a Pages deployment
-    permissions:
-      pages: write # to deploy to Pages
-      id-token: write # to verify the deployment originates from an appropriate source
-
-    # Deploy to the github-pages environment
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-
     runs-on: ubuntu-latest
     steps:
       - name: Deploy to GitHub Pages

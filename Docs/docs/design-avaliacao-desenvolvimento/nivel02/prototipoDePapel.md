@@ -310,7 +310,7 @@ Nesta tela, temos os filtros de ano, modalidade, status e unidade sendo que, est
 Então, os detalhes são exibidos, é possível visualizar os documentos da licitação e fazer o download no formato desejado. Então, um pop-up de sucesso é exibido.
 
 ### Protótipo de Papel 5 - Envio de Nota Fiscal de Serviço
-Baseado no [diagrama HTA - Envio de Nota Fiscal de Serviço](https://interacao-humano-computador.github.io/2024.2-Prefeitura-Municipal-de-Nova-Iorque/docs/analise-de-requisitos/analiseTarefas#tarefa-04---consulta-e-envio-de-nota-fiscal-eletr%C3%B4nica-no-site-da-prefeitura) e tendo como base o objetivo do [Storyboard - Envio de Nota Fiscal de Serviço  ](https://interacao-humano-computador.github.io/2024.2-Prefeitura-Municipal-de-Nova-Iorque/docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/storyboards#storyboard-3-envio-de-nota-fiscal-de-servi%C3%A7o)
+Baseado no [diagrama HTA - Envio de Nota Fiscal de Serviço](/docs/analise-de-requisitos/analiseTarefas#tarefa-04---consulta-e-envio-de-nota-fiscal-eletr%C3%B4nica-no-site-da-prefeitura) e tendo como base o objetivo do [Storyboard - Envio de Nota Fiscal de Serviço](/docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/storyboards#storyboard-3-envio-de-nota-fiscal-de-servi%C3%A7o)
 
 <center>
 
