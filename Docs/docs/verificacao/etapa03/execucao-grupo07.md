@@ -32,7 +32,7 @@ O presente documento tem como objetivo apresentar a Lista de Verificação (disp
 | 12.6 – Visibilidade e reconhecimento  | Sim | v1.0, 04/12/2024, 22:49 ||
 | 12.7 – Conteúdo relevante e expressão adequada.  | Sim | v1.0, 04/12/2024, 22:49 ||
 | 12.8 – Projeto para erros.  | Não | v1.0, 04/12/2024, 22:50 ||
-| 13 – As metas de usabilidade que devem ser alcançadas no projeto ou os objetivos de uma avaliação de IHC.  | Incompleto | v1.0, 04/12/2024, 22:50 | Detalha as metas, mas não especifíca quais devem ser alcançadas. |
+| 13 – As metas de usabilidade que devem ser alcançadas no projeto ou os objetivos de uma avaliação de IHC.  | Incompleto | v1.0, 04/12/2024, 22:50 | Detalha as metas, mas não especifica quais devem ser alcançadas. |
 | 14 – A razão da seleção das metas de usabilidade?  | Sim | v1.0, 04/12/2024, 22:51 ||
 | 15 – O Guia de Estilo do projeto?  | Sim | v1.0, 04/12/2024, 22:51 ||
 | 16 – O Guia de Estilo do projeto possui a seguinte estrutura:   ||||
@@ -56,13 +56,13 @@ O presente documento tem como objetivo apresentar a Lista de Verificação (disp
 | 4 – As metas de usabilidade incluem objetivos específicos para cada funcionalidade principal? |         Não              |     1.0 04/12/2024 22:58   |                          |  Autores: [Pedro Luiz](https://github.com/pedroluizfo),    [Necivaldo Amaral](https://github.com/junioramaral22)                               |
 | 5 – Nas características da plataforma há o detalhamento dos limites do site? |                Sim              |     1.0 04/12/2024 22:58  |                             |    Autor: [Paulo Henrique](https://github.com/paulomh)                             |
 | 6 – A plataforma foi testada para identificar possíveis problemas de responsividade em diferentes telas? |              Sim       |   1.0 04/12/2024 22:58  |                              | Autores: [Pedro Luiz](https://github.com/pedroluizfo),    [Necivaldo Amaral](https://github.com/junioramaral22)                                 |
-| 7 – O guia de estilo possui uma organização relacionada ao layout do site? |             Incompleto       |   1.0 04/12/2024 22:59     | Falta elementos da interface  | Autor: [Paulo Henrique](https://github.com/paulomh)                                |
+| 7 – O guia de estilo possui uma organização relacionada ao layout do site? |             Incompleto       |   1.0 04/12/2024 22:59     | Faltam elementos da interface  | Autor: [Paulo Henrique](https://github.com/paulomh)                                |
 | 8 – O guia de estilo fornece exemplos visuais para facilitar a aplicação pelas equipes? |         Sim       |   1.0 04/12/2024 23:00     |                      |Autores: [Pedro Luiz](https://github.com/pedroluizfo),   [Rodrigo Wendrel](https://github.com/rodwendrel)                                 |
 | 9 – Considera as necessidades e preferências do público-alvo? |               Sim       |   1.0 04/12/2024 23:00    |                           | Autor: [Weverton Rodrigues](https://github.com/vevetin)                                |
 
 ## Bibliografia
 
-> \- SALES, André. Plano de Ensino da disciplina Interação Humano Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+> \- SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
 
 ## Histórico de Versão
 ---

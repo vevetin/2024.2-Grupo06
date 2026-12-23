@@ -4,8 +4,7 @@ sidebar_position: 4
 
 # Ata da reunião do dia 26/01/2025
 
-## <a>1. Data, Horário, Duração e Local</a>
-
+## 1. Data, Horário, Duração e Local
 As informações sobre data, horário, duração e local estão detalhadas a seguir:
 
 - **Data:** 26/01/2025
@@ -14,8 +13,7 @@ As informações sobre data, horário, duração e local estão detalhadas a seg
 - **Local:** Online, Microsoft Teams
 
 
-## <a>2. Participantes</a>
-
+## 2. Participantes
 Segue abaixo na tabela 1 a relação de presença dos participantes.
 
 <center>
@@ -32,7 +30,7 @@ Segue abaixo na tabela 1 a relação de presença dos participantes.
 </center>
 
 
-## <a>3. Pontos de Discussão Importantes</a>
+## 3. Pontos de Discussão Importantes
 1. Revisão dos artefatos do projeto  
 - Verificação se todos os documentos e arquivos estavam completos e atendendo aos requisitos estabelecidos.  
 - Ajustes no número das tabelas e imagens para garantir conformidade e consistência no documento final.
@@ -41,15 +39,14 @@ Segue abaixo na tabela 1 a relação de presença dos participantes.
 - Definição da ordem de gravação dos tópicos.
 - Discussão sobre quais elementos deveriam ser incluídos na apresentação.
 
-## <a>4. Decisões</a>
+## 4. Decisões
 1. Revisão Final dos Documentos  
 - Concluímos que o documento está pronto para a apresentação, com todas as tabelas, imagens e informações organizadas.
 
 2. Pontos a Serem Abordados na Gravação da Apresentação
 - Cada integrante ficará responsável por apresentar seu protótipo de alta fidelidade completo e, logo após, o relato dos resultados da avaliação dos protótipos, com foco na análise dos resultados.
 
-## <a>5. Gravação da Reunião</a>
-
+## 5. Gravação da Reunião
 <center>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/v63nuCTAm6o" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </center>

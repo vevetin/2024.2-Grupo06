@@ -10,13 +10,13 @@ O presente documento tem como objetivo apresentar a execução da verificação 
 
 ## Lista de Verificação
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Lista de Verificação Cenários</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Lista de Verificação Protótipo de Papel</p>
 
 | Categoria          | Questão | Resposta | Versão, Data e hora da avaliação | Sugestão | Observação |
 |--------------------|---------|----------|----------------------------------|-------|-----------|
-| Protótipo de Papel | 1. Uma página dedicada explicando os prótipo de papel?        |Não Conforme|v1.0, 10/02/2025 - 17:26|Adicionar uma sessão para os protótipos de papel|-|
-| Protótipo de Papel | 2. O(s) protótipo(s) de papel foram feitos à mão ou utilizando ferramentas digitais apropriadas? Ex: Marvel App. |Não Conforme|v1.0, 10/02/2025 - 17:26|Adicionar uma sessão para os protótipos de papel|-|
-| Protótipo de Papel | 3. São simples e objetivos?         |Não Conforme|v1.0, 10/02/2025 - 17:27|Adicionar uma sessão para os protótipos de papel|-|
+| Protótipo de Papel | 1. Uma página dedicada explicando os protótipos de papel?        |Não Conforme|v1.0, 10/02/2025 - 17:26|Adicionar uma seção para os protótipos de papel|-|
+| Protótipo de Papel | 2. O(s) protótipo(s) de papel foram feitos à mão ou utilizando ferramentas digitais apropriadas? Ex: Marvel App. |Não Conforme|v1.0, 10/02/2025 - 17:26|Adicionar uma seção para os protótipos de papel|-|
+| Protótipo de Papel | 3. São simples e objetivos?         |Não Conforme|v1.0, 10/02/2025 - 17:27|Adicionar uma seção para os protótipos de papel|-|
 | Protótipo de Papel | 4. O(s) protótipo(s) de papel são apenas esboços conceituais?         |Conforme|v1.0, 10/02/2025 - 17:27|-|-|
 | Protótipo de Papel | 5. Foram feitos pensando na interação do usuário com a tarefa?        |Conforme|v1.0, 10/02/2025 - 17:27|-|-|
 | Protótipo de Papel | 6. A quantidade de protótipos é igual ao número de membros?        |Conforme|v1.0, 10/02/2025 - 17:27|-|-|
@@ -26,9 +26,9 @@ O presente documento tem como objetivo apresentar a execução da verificação 
 
 ## Resultados
 
-Os resultados da avaliação não foram satisfatórios, com exceção das questões 3, 4 e 5, que entraram em conformidade com a verificação.
+Os resultados da avaliação não foram satisfatórios, com exceção das questões 4, 5 e 6, que entraram em conformidade com a verificação.
 
-## Video da Verificação
+## Vídeo da Verificação
 
 <center>
 
@@ -48,4 +48,4 @@ Os resultados da avaliação não foram satisfatórios, com exceção das quest�
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 | 10/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 10/02/2025 | [Rodrigo Ferreira](https://github.com/rodwendrel)|
+| 1.0 | 10/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 10/02/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel)|

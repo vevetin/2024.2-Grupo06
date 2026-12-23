@@ -6,7 +6,7 @@ sidebar_position: 2
 
 ## Introdução
 
-A execução da verificação dos itens do desenvolvimento do projeto norteiam o avaliador para que os artefatos produzidos na etapa sejam verificados e sua qualidade seja mantida. Nesta fase, são verificados os artefatos produzidos ao longo do projeto, assegurando que atendam aos requisitos estabelecidos e estejam livres de defeitos. A verificação é essencial para identificar e corrigir problemas precocemente, evitando retrabalho.
+A execução da verificação dos itens do desenvolvimento do projeto norteia o avaliador para que os artefatos produzidos na etapa sejam verificados e sua qualidade seja mantida. Nesta fase, são verificados os artefatos produzidos ao longo do projeto, assegurando que atendam aos requisitos estabelecidos e estejam livres de defeitos. A verificação é essencial para identificar e corrigir problemas precocemente, evitando retrabalho.
 
 ## Objetivo
 
@@ -28,7 +28,7 @@ O objetivo deste documento é apresentar a execução da verificação dos itens
 | 8 – A gravação da reunião do grupo.                                                                                                               |  Sim        |        v1.0, 03/12/2024, 20:15                         |            |
 | 9 – Vídeo de apresentação na categoria “não listado” no YouTube?                                                                                  |     Sim     |                        v1.0, 03/12/2024, 20:17          |            |
 | 10 – O perfil do usuário?                                                                                                                         |  Sim        |      v1.0, 03/12/2024, 20:20                            |            |
-| 11 – O perfil do usuário possui os atributos de um perfil.                                                                                        |          |      Sim                            |    v1.0, 03/12/2024, 20:22        |
+| 11 – O perfil do usuário possui os atributos de um perfil.                                                                                        | Sim      | v1.0, 03/12/2024, 20:22         |            |
 | 12 – O perfil do usuário define os grupos de atributos apresentados no capítulo 8 - Organização do Espaço de Problema?                            |    Sim      |   v1.0, 03/12/2024, 20:26                               |            |
 | 13 – Considera aspectos Éticos de Pesquisas Envolvendo Pessoas?                                                                                   |  Sim        |       v1.0, 03/12/2024, 20:29                           |            |
 | 14 – Os 4 princípios (da autonomia, da beneficência, princípio da não maleficência e da justiça e equidade)?                                      |  Sim        |               v1.0, 03/12/2024, 20:32                   |            |
@@ -41,23 +41,18 @@ O objetivo deste documento é apresentar a execução da verificação dos itens
 | 21 – Utilizaram alguma técnica para especificar as tarefas?                                                                                       |  Sim        |                             v1.0, 03/12/2024, 20:50     |            |
 
 
-# Lista de Verificação (Itens Membros do Grupo)
+## Lista de Verificação (Itens Membros do Grupo)
 
 <p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 2</b> - Itens do Desenvolvimento do Projeto (Membros)</p>
 
-| O GitHub Pages possui:                                                                                       | Resposta  | Versão, Data e Hora da Avaliação | Observação   | Autor(es)  |
-|-------------------------------------------------------------------------------------------------------------|-----------|----------------------------------|--------------|------------|
-| 1. Foram definidas políticas de privacidade dos dados coletados?                                           |      Sim     |          v1.0, 03/12/2024, 20:10                          |![etapa 2](../assets/etapa2-q1.jpeg)|     [Pedro Luiz](https://github.com/pedroluizfo)        |
-| 2. O termo de consentimento prevê o interrompimento da entrevista a qualquer momento?                      |    Sim       |              v1.0, 03/12/2024, 20:10                    |       ![etapa 2](../assets/etapa2-q2.jpeg)|           [Necivaldo Amaral](https://github.com/junioramaral22)
-      |
-| 3. A política de privacidade é clara ao passar informações?                                                |      Sim     |                v1.0, 03/12/2024, 20:10                  |        ![etapa 2](../assets/etapa2-q2.jpeg)|            [Paulo Henrique](https://github.com/paulomh), [Weverton Rodrigues](https://github.com/vevetin)
-       |
-| 4. O perfil do usuário considera restrições de acessibilidade (ex.: dificuldades de visão, audição ou limitações motoras)? |      Sim     |                  v1.0, 03/12/2024, 20:10                |       ![etapa 2](../assets/etapa2-q4.jpeg)|             [Weverton Rodrigues](https://github.com/vevetin)
-      |
-| 5. O perfil do usuário divide os dados coletados em grupos etários?                                        |      Sim     |                v1.0, 03/12/2024, 20:10                  |        ![etapa 2](../assets/etapa2-q5.jpeg)|            [Pedro Luiz](https://github.com/pedroluizfo)
-      |
-| 6. O perfil do usuário considera variáveis como nível de alfabetização tecnológica ou experiência com ferramentas digitais? |     Sim      |                v1.0, 03/12/2024, 20:10                  |       |            [Rodrigo Wendrel](https://github.com/rodwendrel), [Necivaldo Amaral](https://github.com/junioramaral22)
-     |
+| O GitHub Pages possui: | Resposta | Versão, Data e Hora da Avaliação | Observação | Autor(es) |
+|---|---|---|---|---|
+| 1. Foram definidas políticas de privacidade dos dados coletados? | Sim | v1.0, 03/12/2024, 20:10 | ![etapa 2](../assets/etapa2-q1.jpeg) | [Pedro Luiz](https://github.com/pedroluizfo) |
+| 2. O termo de consentimento prevê o interrompimento da entrevista a qualquer momento? | Sim | v1.0, 03/12/2024, 20:10 | ![etapa 2](../assets/etapa2-q2.jpeg) | [Necivaldo Amaral](https://github.com/junioramaral22) |
+| 3. A política de privacidade é clara ao passar informações? | Sim | v1.0, 03/12/2024, 20:10 | ![etapa 2](../assets/etapa2-q2.jpeg) | [Paulo Henrique](https://github.com/paulomh), [Weverton Rodrigues](https://github.com/vevetin) |
+| 4. O perfil do usuário considera restrições de acessibilidade (ex.: dificuldades de visão, audição ou limitações motoras)? | Sim | v1.0, 03/12/2024, 20:10 | ![etapa 2](../assets/etapa2-q4.jpeg) | [Weverton Rodrigues](https://github.com/vevetin) |
+| 5. O perfil do usuário divide os dados coletados em grupos etários? | Sim | v1.0, 03/12/2024, 20:10 | ![etapa 2](../assets/etapa2-q5.jpeg) | [Pedro Luiz](https://github.com/pedroluizfo) |
+| 6. O perfil do usuário considera variáveis como nível de alfabetização tecnológica ou experiência com ferramentas digitais? | Sim | v1.0, 03/12/2024, 20:10 | | [Rodrigo Wendrel](https://github.com/rodwendrel), [Necivaldo Amaral](https://github.com/junioramaral22) |
 | 7. O questionário de perfil de usuário coleta dados relevantes quanto ao contexto do sistema escolhido?    |     Sim      |               v1.0, 03/12/2024, 20:10                   |      ![etapa 2](../assets/etapa2-q7.jpeg)|             [Rodrigo Wendrel](https://github.com/rodwendrel)       |
 | 8. Cada persona está associada a um fluxo de uso típico do sistema?                                        |      Sim     |                v1.0, 03/12/2024, 20:10                  |     ![etapa 2](../assets/etapa2-q8.jpeg)|               [Weverton Rodrigues](https://github.com/vevetin)      |
 | 9. A persona possui classificação?                                                                         |     Sim      |                v1.0, 03/12/2024, 20:10                   |       ![etapa 2](../assets/etapa2-q9.jpeg)|             [Pedro Luiz](https://github.com/pedroluizfo)      |
@@ -71,7 +66,7 @@ O objetivo deste documento é apresentar a execução da verificação dos itens
 
 ## Bibliografia
 
-> 1. SALES, André. Plano de Ensino da disciplina Interação Humano Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+> 1. SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
 
 ## Histórico de Versão
 
@@ -79,5 +74,5 @@ O objetivo deste documento é apresentar a execução da verificação dos itens
 
 | Versão |    Data    | Autor(es)                                    | Descrição                                                                   | Data de Revisão | Revisor(es)                                      |
 | :----: | :--------: | -------------------------------------------- | --------------------------------------------------------------------------- | :-------------: | ------------------------------------------------ |
-|  1.0   | 12/11/2024 | [Rodrigo Wendrel](https://github.com/rodwendrel), [Necivaldo Amaral](https://github.com/junioramaral22) | Criação do planejamento dos itens do desenvolvimento do projeto da etapa 01 |   12/11/2024    | [Weverton Rodrigues](https://github.com/vevetin), [Pedro Luiz](https://github.com/pedroluizfo)|
+|  1.0   | 03/12/2024 | [Rodrigo Wendrel](https://github.com/rodwendrel), [Necivaldo Amaral](https://github.com/junioramaral22) | Execução da verificação dos itens do desenvolvimento do projeto da etapa 02 |   03/12/2024    | [Weverton Rodrigues](https://github.com/vevetin), [Pedro Luiz](https://github.com/pedroluizfo)|
 

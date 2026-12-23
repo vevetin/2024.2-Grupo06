@@ -6,19 +6,19 @@ sidebar_position: 1
 
 ## Introdução
 
-O presente documento tem como objetivo apresentar o planejamento da verificação do artefato relacionado aos Protótipo de Papel.
+O presente documento tem como objetivo apresentar o planejamento da verificação do artefato relacionado ao Protótipo de Papel.
 
 ## Lista de Verificação
 
-A tabela a seguir apresenta a lista de verificação dos Protótipo de Papel. Vale ressaltar que alguns itens presentes na lista são reaproveitados de outras listas de verificação presentes na seção: [Verificações](/docs/category/verificações). A resposta da lista de verificação será preenchida com "Conforme", "Não Conforme", "Não Aplicável" e "Sugestão de Melhoria". 
+A tabela a seguir apresenta a lista de verificação do Protótipo de Papel. Vale ressaltar que alguns itens presentes na lista são reaproveitados de outras listas de verificação presentes na seção: [Verificações](/docs/category/verificações). A resposta da lista de verificação será preenchida com "Conforme", "Não Conforme", "Não Aplicável" e "Sugestão de Melhoria". 
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Lista de Verificação Cenários</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Lista de Verificação Protótipo de Papel</p>
 
 | Categoria          | Questão | Resposta | Versão, Data e hora da avaliação | Fonte | Autor(es) |
 |--------------------|---------|----------|----------------------------------|-------|-----------|
-| Protótipo de Papel | 1. Uma página dedicada explicando os prótipo de papel?        |          |                                  |       | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel) |
-| Protótipo de Papel | 2. O(s) protótipo(s) de papel foram feitos à mão ou utilizando ferramentas digitais apropriadas? Ex: Marvel App.         |          |                                  | Figura [A.1](./prototipoPapel.md#apêndice-a---protótipo-de-papel) | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel) |
-| Protótipo de Papel | 3. São simples e objetivos?         |          |                                  | Figura [A.2](./prototipoPapel.md#apêndice-a---protótipo-de-papel) | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel) |
+| Protótipo de Papel | 1. Uma página dedicada explicando os protótipos de papel?        |          |                                  |       | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel) |
+| Protótipo de Papel | 2. O(s) protótipo(s) de papel foram feitos à mão ou utilizando ferramentas digitais apropriadas? Ex: Marvel App.         |          |                                  | Figura [A.1](./prototipoPapel.md#apêndice-a---protótipo-de-papel) | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel) |
+| Protótipo de Papel | 3. São simples e objetivos?         |          |                                  | Figura [A.2](./prototipoPapel.md#apêndice-a---protótipo-de-papel) | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel) |
 | Protótipo de Papel | 4. O(s) protótipo(s) de papel são apenas esboços conceituais?         |          |                                  | Figura [A.3](./prototipoPapel.md#apêndice-a---protótipo-de-papel) | [Necivaldo Amaral](https://github.com/junioramaral22) e [Weverton Rodrigues](https://github.com/vevetin) |
 | Protótipo de Papel | 5. Foram feitos pensando na interação do usuário com a tarefa?        |          |                                  | Figura [A.4](./prototipoPapel.md#apêndice-a---protótipo-de-papel) | [Necivaldo Amaral](https://github.com/junioramaral22) e [Weverton Rodrigues](https://github.com/vevetin) |
 | Protótipo de Papel | 6. A quantidade de protótipos é igual ao número de membros?        |          |                                  |       | [Necivaldo Amaral](https://github.com/junioramaral22) e [Weverton Rodrigues](https://github.com/vevetin) |
@@ -87,4 +87,4 @@ Os resultados obtidos através da aplicação da inspeção da lista de verifica
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 | 02/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 02/02/2025 | [Rodrigo Ferreira](https://github.com/rodwendrel)|
+| 1.0 | 02/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 02/02/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel)|

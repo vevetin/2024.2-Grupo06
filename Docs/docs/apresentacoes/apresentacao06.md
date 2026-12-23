@@ -1,8 +1,12 @@
+---
+sidebar_position: 6
+---
+
 # Entrega 06
 
 ## Introdução
 
-O presente documento tem como objetivo disponibilizar o vídeo da sexta apresentação do projeto de Interação Humano Computador.
+O presente documento tem como objetivo disponibilizar o vídeo da sexta apresentação do projeto de Interação Humano-Computador.
 
 ## Vídeo da apresentação
 <center>

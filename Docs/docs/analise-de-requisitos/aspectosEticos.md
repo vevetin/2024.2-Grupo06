@@ -14,33 +14,34 @@ Para orientar a realização dessas pesquisas, o Conselho Nacional de Saúde pub
 - **Princípio da Beneficência:** Garantir que a pesquisa seja benéfica para os participantes, minimizando os riscos e maximizando os benefícios. Isso significa que a pesquisa deve ser realizada de forma a proteger a saúde e o bem-estar dos participantes, garantindo que os riscos sejam minimizados e os benefícios maximizados;
 - **Princípio da não maleficência:** Garantia de evitar danos previsíveis relacionados à pesquisa, tanto os imediatos quanto os tardios;
 - **Princípio da justiça e equidade:** Relevância social da pesquisa com vantagens significativas para os participantes da pesquisa e minimização do ônus para 
-os participantes vulneráveis, o que garante igual consideração dos interesses envolvidos, não perdendo o sentido de sua destinação sócio-humanitaria.
+os participantes vulneráveis, o que garante igual consideração dos interesses envolvidos, não perdendo o sentido de sua destinação sócio-humanitária.
 
 ## Termo de consentimento
-Somos o Grupo 06 da que está participando
-do projeto do site da Prefeitura Municipal de Nova Iorque para a disciplina de Interação Humano-Computador, ministrada pelo Prof. André Barros de Sales na Faculdade de Ciências e Tecnologias em Engenharia da Universidade de Brasília (FCTE - UnB) no período de 2024.2. Nessa etapa do projeto, queremos conhecer o que algumas
-das pessoas que irão usar o sistema pensam a respeito do processo atual e como
-imaginam que o novo sistema deveria apoiar o seu trabalho. <br/>
-Estamos realizando uma série de pesquisas, e solicitamos seu consentimento para a realização e gravação de
-uma entrevista. Para decidir sobre o seu consentimento, é importante que você conheça as seguintes informações sobre
-a pesquisa:
-- Os dados coletados durante a entrevista destinam-se estritamente a atividades de análise e desenvolvimento do
-site da Prefeitura Municiapl de Nova Iorque.
--  Nossa equipe tem o compromisso de divulgar os resultados de nossas pesquisas para o cliente. A divulgação
-desses resultados pauta-se no respeito à sua privacidade, e o anonimato dos participantes será preservado em
-quaisquer documentos que elaborarmos.
-- O consentimento para a entrevista é uma escolha livre, feita mediante a prestação de todos os esclarecimentos
-necessários sobre a pesquisa.
+
+Somos o Grupo 06, que está participando do projeto do site da Prefeitura Municipal de Nova Iorque para a disciplina de Interação Humano-Computador, ministrada pelo Prof. André Barros de Sales na Faculdade de Ciências e Tecnologias em Engenharia da Universidade de Brasília (FCTE - UnB) no período de 2024.2. Nessa etapa do projeto, queremos conhecer o que algumas das pessoas que irão usar o sistema pensam a respeito do processo atual e como imaginam que o novo sistema deveria apoiar o seu trabalho.
+
+Estamos realizando uma série de pesquisas e solicitamos seu consentimento para a realização e gravação de uma entrevista. Para decidir sobre o seu consentimento, é importante que você conheça as seguintes informações sobre a pesquisa:
+
+- Os dados coletados durante a entrevista destinam-se estritamente a atividades de análise e desenvolvimento do site da Prefeitura Municipal de Nova Iorque.
+- Nossa equipe tem o compromisso de divulgar os resultados de nossas pesquisas de forma transparente na documentação acadêmica do projeto. A divulgação desses resultados pauta-se no respeito à sua privacidade, e o anonimato dos participantes será preservado em quaisquer documentos que elaborarmos.
+- O consentimento para a entrevista é uma escolha livre, feita mediante a prestação de todos os esclarecimentos necessários sobre a pesquisa.
 - A entrevista pode ser interrompida a qualquer momento, segundo a sua disponibilidade e vontade.
-- Nossa equipe encontra-se disponível para contato através do e-mail [e-mail]. <br/>
+- Nossa equipe encontra-se disponível para contato através do repositório do projeto (`https://github.com/vevetin/2024.2-Grupo06`) ou pelo e-mail institucional informado pelo pesquisador responsável.
+
 De posse dessas informações, gostaríamos que você se pronunciasse acerca da entrevista:
--  (  ) Dou meu consentimento para a sua realização.
-- (  ) Não consinto com a sua realização
-[local], [data]
-[assinatura do entrevistador] [assinatura do entrevistado]
-[nome do entrevistador] [nome do entrevistado]
+
+- ( ) Dou meu consentimento para a sua realização.
+- ( ) Não consinto com a sua realização.
+
+[Local], [Data]
+
+[Assinatura do entrevistador] &nbsp;&nbsp;&nbsp;&nbsp; [Assinatura do entrevistado]
+
+[Nome do entrevistador] &nbsp;&nbsp;&nbsp;&nbsp; [Nome do entrevistado]
 
 ## Bibliografia
+
+> \- BARBOSA, Simone Diniz Junqueira et al. **Interação Humano-Computador e Experiência do Usuário**. 1. ed. Rio de Janeiro: Autopublicação, 2021. Capítulo 7: Aspectos Éticos em Pesquisas com Usuários. ISBN 978-65-00-19677-1.
 
 ## Referências Bibliográficas
 

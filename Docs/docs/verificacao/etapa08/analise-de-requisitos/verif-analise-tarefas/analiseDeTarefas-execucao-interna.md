@@ -43,7 +43,7 @@ Os resultados da avaliação indicam que a Análise Hierárquica de Tarefas (HTA
 
 </center>
 
-## Video da Verificação 
+## Vídeo da Verificação 
 <center>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/NZbEfJxKuPQ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

@@ -16,11 +16,11 @@ A tabela a seguir apresenta a lista de verificação para *Storyboards*. A respo
 
 | Categoria    | Questão | Resposta | Página e Fonte | Autor(es) |
 |-------------|---------|----------|----------------|-----------|
-| Storyboards | 1. O artefato apresenta uma explicação sobre o conceito de *storyboard*?| |  Figura [B.1](./storyboard.md#apêndice-b---storyboard) | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel) |
+| Storyboards | 1. O artefato apresenta uma explicação sobre o conceito de *storyboard*?| |  Figura [B.1](./storyboard.md#apêndice-b---storyboard) | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel) |
 | Storyboards | 2. Os storyboards ilustram visualmente a interação do usuário com o sistema? | |  Figura [B.2](./storyboard.md#apêndice-b---storyboard) | [Necivaldo Amaral](https://github.com/junioramaral22) e [Weverton Rodrigues](https://github.com/vevetin) |
-| Storyboards | 3. Os storyboards apresentam um cenário definido? | |Figura [B.3](./storyboard.md#apêndice-b---storyboard) | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel) |
+| Storyboards | 3. Os storyboards apresentam um cenário definido? | |Figura [B.3](./storyboard.md#apêndice-b---storyboard) | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel) |
 | Storyboards | 4. O artefato *storyboard* possui uma página dedicada aos storyboards? | | | [Necivaldo Amaral](https://github.com/junioramaral22) e [Weverton Rodrigues](https://github.com/vevetin) |
-| Storyboards | 5. As tarefas dos *storyboards* estão descritas em seus documentos?  | | | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel) |
+| Storyboards | 5. As tarefas dos *storyboards* estão descritas em seus documentos?  | | | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel) |
 | Storyboards | 6. Todos os membros do grupo adicionaram seus respectivos *storyboards*? | | | [Necivaldo Amaral](https://github.com/junioramaral22) e [Weverton Rodrigues](https://github.com/vevetin) |
 
 ## Resultados

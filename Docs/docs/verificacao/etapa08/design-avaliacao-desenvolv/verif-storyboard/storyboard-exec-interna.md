@@ -30,7 +30,7 @@ O presente documento tem como objetivo apresentar a execução da verificação 
 
 Os resultados foram conformes com a lista de verificação.
 
-## Video da Verificação 
+## Vídeo da Verificação 
 <center>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/N754XqbMIeU?si=kkbYCfyokkImWoqo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -46,4 +46,4 @@ Os resultados foram conformes com a lista de verificação.
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 | 02/02/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel) | Criação do documento | 02/02/2025 |[Necivaldo Amaral](https://github.com/junioramaral22)|
+| 1.0 | 03/02/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel) | Criação do documento | 03/02/2025 |[Necivaldo Amaral](https://github.com/junioramaral22)|

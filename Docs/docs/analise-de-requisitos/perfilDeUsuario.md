@@ -174,7 +174,7 @@ A divisão entre usuários com familiaridade básica e avançada com tecnologia 
 </center>
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autores: [Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin) | Fonte: Google Forms, 2024</p>
  
-A maioria dos respondentes (78,9%) já acessou um site de prefeitura, validando a relevância do estudo, embora 21% nunca tenham acessado (Figura 6).
+A maioria dos respondentes (78,9%) já acessou um site de prefeitura, validando a relevância do estudo, embora 21,1% nunca tenham acessado (Figura 6).
 
 **Frequência de Acesso aos Sites de Prefeituras**  
 <p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 7</b> - Gráfico em Pizza de Frequência de Acesso</p>
@@ -228,7 +228,7 @@ Os respondentes sugeriram melhorias na organização, acessibilidade, design int
 
 Com base nos resultados do questionário e da análise documental, o público-alvo do site da Prefeitura Municipal de Nova Iorque pode ser definido de forma abrangente, considerando os diversos perfis de usuários que interagem com plataformas governamentais. O público é composto principalmente por:
 
-- Cidadãos em Geral (faixa etária predominante: 18 a 60 anos): Representam a maior parte dos usuários, com grande diversidade de faixas etárias, sendo especialmente importante considerar tanto a juventude conectada, que utiliza frequentemente o site em busca de informações e serviços, quanto a população idosa (acima de 60 anos), que pode enfrentar dificuldades em navegar por interfaces não intuitivas. Para este grupo, a acessibilidade e a facilidade de navegação são fundamentais. A faixa etária entre 30 a 45 anos tende a ser a mais ativa em interações com o site, buscando serviços como pagamento de impostos, consulta a informações públicas e serviços municipais.
+- Cidadãos em Geral (faixa etária predominante: 18 a 60 anos): Representam a maior parte dos usuários, com grande diversidade de faixas etárias, sendo especialmente importante considerar tanto a juventude conectada, que utiliza frequentemente o site em busca de informações e serviços, quanto a população idosa (acima de 60 anos), que pode enfrentar dificuldades em navegar por interfaces não intuitivas. Para este grupo, a acessibilidade e a facilidade de navegação são fundamentais. A faixa etária entre 30 e 45 anos tende a ser a mais ativa em interações com o site, buscando serviços como pagamento de impostos, consulta a informações públicas e serviços municipais.
 
 - Movimentos Sociais e Organizações Comunitárias (faixa etária predominante: 20 a 50 anos): Estes usuários, em sua maioria adultos jovens e de meia-idade, buscam informações sobre serviços públicos, políticas e programas que atendem à comunidade. Para eles, a clareza das informações, a disponibilidade de dados atualizados e a facilidade de acesso aos serviços são aspectos essenciais.
 

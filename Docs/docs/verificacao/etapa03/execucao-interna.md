@@ -44,7 +44,7 @@ Feito o [planejamento da verificação dos itens do desenvolvimento do projeto](
 | 16.6 – Vocabulário e padrões (Terminologia, Tipos de tela, Sequências de diálogos). |                 Sim              |     1.2 03/12/2024 22:19                                   |                                |
 | 17 – O Guia de Estilo corresponde ao site avaliado?  |                    Sim              |     1.2 03/12/2024 22:18                                |                                |
 
-# Lista de Verificação (Itens Membros do Grupo) #a1
+## Lista de Verificação (Itens Membros do Grupo) {#a1}
 
 <p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 2</b> - Itens do Desenvolvimento do Projeto (Membros)</p>
 
@@ -67,7 +67,7 @@ Feito o [planejamento da verificação dos itens do desenvolvimento do projeto](
 
 ## Bibliografia
 
-> \- SALES, André. Plano de Ensino da disciplina Interação Humano Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+> \- SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
 
 Itens membros do grupo:  
 Itens 1 e 2: BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.178, 181 cap 8, 2022.  

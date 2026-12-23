@@ -12,7 +12,7 @@ No contexto deste trabalho, os storyboards foram elaborados para visualizar cen�
 
 ### Storyboard 1 - Fazer um pedido no e-SIC:
 
-O Storyboard abaixo mostra o ator João Ricardo, professor da rede municipal de ensino do município de Nova Iorque, inicialmente na escola, preocupado com os repasses financeiros para a educação daquele ano. Sabendo da transparência que o site da prefeitura fornece, João decide ir para casa e investigar utilizando o “e-SIC” presente no site, que da direito ao cidadão pedir informações de cunho governamental. Basicamente, João precisa ter acesso a um computador com internet e, logo em seguida, acessar o site da prefeitura e navegar até a aba do “e-SIC”. Feito esses passos iniciais e na página inicial do “e-SIC”, ele clica para fazer um “pedido anônimo”, pois ele não quer se identificar para manter sua privacidade. João é redirecionado para outra página contendo um formulário de preenchimento. João preenche o formulário com seus questionamentos e clica em “cadastrar”, finalizando sua tarefa e aguardando o retorno por parte da prefeitura.
+O Storyboard abaixo mostra o ator João Ricardo, professor da rede municipal de ensino do município de Nova Iorque, inicialmente na escola, preocupado com os repasses financeiros para a educação daquele ano. Sabendo da transparência que o site da prefeitura fornece, João decide ir para casa e investigar utilizando o “e-SIC” presente no site, que dá direito ao cidadão pedir informações de cunho governamental. Basicamente, João precisa ter acesso a um computador com internet e, logo em seguida, acessar o site da prefeitura e navegar até a aba do “e-SIC”. Feitos esses passos iniciais e na página inicial do “e-SIC”, ele clica para fazer um “pedido anônimo”, pois ele não quer se identificar para manter sua privacidade. João é redirecionado para outra página contendo um formulário de preenchimento. João preenche o formulário com seus questionamentos e clica em “cadastrar”, finalizando sua tarefa e aguardando o retorno por parte da prefeitura.
 
 <center>
 
@@ -56,7 +56,7 @@ O Storyboard apresenta Leonardo Almeida, empresário, que precisa emitir uma Not
 
 ### Storyboard 4 Registro de reclamação na ouvidoria:
 
-João Da Silva, um trabalhador autônomo de 35 anos, busca registrar uma reclamação sobre a coleta de lixo em sua rua utilizando o canal eletrônico de ouvidoria no site da prefeitura. Com uma interface funcional e explicativa, o sistema permite que João realize a tarefa de forma prática e eficiente, desde o preenchimento do formulário até o acompanhamento da solicitação. Ao ver sua demanda atendida com rapidez, João sente-se satisfeito com o serviço prestado.
+João da Silva, um trabalhador autônomo de 35 anos, busca registrar uma reclamação sobre a coleta de lixo em sua rua utilizando o canal eletrônico de ouvidoria no site da prefeitura. Com uma interface funcional e explicativa, o sistema permite que João realize a tarefa de forma prática e eficiente, desde o preenchimento do formulário até o acompanhamento da solicitação. Ao ver sua demanda atendida com rapidez, João sente-se satisfeito com o serviço prestado.
 
 <center>
 
@@ -70,7 +70,7 @@ João Da Silva, um trabalhador autônomo de 35 anos, busca registrar uma reclama
 
 ### Storyboard 5: Busca por licitação fracassada
 
-Um funcionário da Secretaria Municipal de Educação de Nova Iorque deseja verificar os detalhes de uma licitação acerca de um registro de preços para aquisição de materiais de escritório para demanda interna e salvar as informações para um arquivo PDF para anexá-las à um email.
+Um funcionário da Secretaria Municipal de Educação de Nova Iorque deseja verificar os detalhes de uma licitação acerca de um registro de preços para aquisição de materiais de escritório para demanda interna e salvar as informações para um arquivo PDF para anexá-las a um e-mail.
 
 <center>
 

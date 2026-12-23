@@ -31,12 +31,12 @@ Feito o [planejamento da verificação dos itens do desenvolvimento do projeto](
 | 14 - As questões éticas ( se os participantes da avaliação devem ser respeitados e não podem ser prejudicados direta ou indiretamente, nem durante os experimentos, nem após a divulgação dos resultados da avaliação.)? |Sim|v1.0, 14/01/2025, 21:30||
 | 15 - Um cronograma (data e horário) e local para realização da avaliação do Protótipo de alta fidelidade? |Sim|v1.0, 14/01/2025, 21:31||
 | 16 - Uma aba no pages para a documentação do protótipo de alta fidelidade? |Sim|v1.0, 14/01/2025, 21:31||
-| 17 - O planejamento da avaliação segue os processos de condução do teste de usabilidade? |Sim|v1.0, 14/01/2025, 21:31|![1](../assets/planejamentoTesteUsabilidade.png) ROSA, José Guilherme Santa. Avaliação e Projeto No Deisng de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade. Página 148.|
-| 18 - O planejamento da avaliação prevê a quantidade de usuários mínimos para a execução do teste de um dos autores mencionados no livro? |Sim|v1.0, 14/01/2025, 21:32| ![1](../assets/quadroAutoresUsuario.png) ROSA, José Guilherme Santa. Avaliação e Projeto No Deisng de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade. Página 148.|
+| 17 - O planejamento da avaliação segue os processos de condução do teste de usabilidade? |Sim|v1.0, 14/01/2025, 21:31|![1](../assets/planejamentoTesteUsabilidade.png) ROSA, José Guilherme Santa. Avaliação e Projeto No Design de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade. Página 148.|
+| 18 - O planejamento da avaliação prevê a quantidade de usuários mínimos para a execução do teste de um dos autores mencionados no livro? |Sim|v1.0, 14/01/2025, 21:32| ![1](../assets/quadroAutoresUsuario.png) ROSA, José Guilherme Santa. Avaliação e Projeto No Design de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade. Página 148.|
 | 19 - O protótipo de alta fidelidade possui a quantidade de tarefas do grupo? (mínimo uma tarefa por membro) |Incompleto|v1.0, 14/01/2025, 21:32|Alguns protótipos ainda estão em fase de desenvolvimento|
 | 20 - O planejamento do relato dos resultados segue os itens definidos no livro?|Sim|v1.0, 14/01/2025, 21:33|![1](../assets/itensRelatoResultados.png) BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.279  cap 11, 2022.|
 | 21 - O planejamento do relato dos resultados prevê um planejamento de reprojeto se necessário? |Sim|v1.0, 14/01/2025, 21:33||
-| 22 - Os protótipo(s) seguem o guia de estilo definido pelo grupo? |Sim|v1.0, 14/01/2025, 21:33||
+| 22 - Os protótipos seguem o guia de estilo definido pelo grupo? |Sim|v1.0, 14/01/2025, 21:33||
 | 23 - O protótipo de alta fidelidade utiliza recursos que possivelmente estarão no produto final? |Sim|v1.0, 14/01/2025, 21:34|![1](../assets/recursosPrototipoAlta.png) PREECE, Jenny; ROGERS, Yvonne; SHARP, Helen. Interaction design: beyond human-computer interaction. 1. ed. New York: J. Wiley & Sons, 2002. Capítulo 08: Design, Prototipação e Construção. Página 265|
 
 ## Resultado
@@ -48,13 +48,13 @@ A tabela de verificação apresentou **23 critérios** a serem avaliados, dos qu
 
 > \- BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, 2022. Disponível em: https://leanpub.com/ihc-ux. Acesso em: 09 dez. 2024.
 
-> \- ROSA, José Guilherme Santa. Avaliação e Projeto No Deisng de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade. Página 148.
+> \- ROSA, José Guilherme Santa. Avaliação e Projeto No Design de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade. Página 148.
 
 > \- PREECE, Jenny; ROGERS, Yvonne; SHARP, Helen. Interaction design: beyond human-computer interaction. 1. ed. New York: J. Wiley & Sons, 2002. Capítulo 08: Design, Prototipação e Construção. Página 265
 
 ## Referência Bibliográfica
 
-> \- SALES, André. Plano de Ensino da disciplina Interação Humano Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+> \- SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
 
 ## Histórico de Versão
 ---

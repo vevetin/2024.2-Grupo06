@@ -24,7 +24,7 @@ O presente documento tem como objetivo apresentar a verificação dos artefatos 
 
 ## Referências Bibliográficas
 
-> \- SALES, André. Plano de Ensino da disciplina Interação Humano Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+> \- SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
 
 
 ## Histórico de Versão
@@ -33,4 +33,4 @@ O presente documento tem como objetivo apresentar a verificação dos artefatos 
 
 | Versão |    Data    | Autor(es)                                        | Descrição                                                           | Data de Revisão | Revisor(es)                                      |
 | :----: | :--------: | ------------------------------------------------ | ------------------------------------------------------------------- | :-------------: | ------------------------------------------------ |
-|  1.0   | 12/11/2024 | [Necivaldo Amaral](https://github.com/junioramaral22)     | Criação do documento da verificação geral do projeto do grupo 07 |   12/11/2024    | [Weverton Rodrigues](https://github.com/vevetin) |
+|  1.0   | 13/11/2024 | [Necivaldo Amaral](https://github.com/junioramaral22)     | Criação do documento da verificação geral do projeto do grupo 07 |   12/11/2024    | [Weverton Rodrigues](https://github.com/vevetin) |

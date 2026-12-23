@@ -8,7 +8,7 @@ sidebar_position: 2
 
 Feito o [planejamento da verificação dos itens do desenvolvimento do projeto](../etapa01/planejamento.md), o presente documento tem como objetivo apresentar a execução do planejamento de verificação dos artefatos do próprio grupo, com base em uma lista de verificação disponibilizada no plano de ensino da disciplina<sup>[1](../etapa01/execucao-interna.md#referências-bibliográficas)</sup>.
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Itens do Planejamento Geral do Projeto</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Itens do Desenvolvimento do Projeto</p>
 
 | O github pages possui:                                                                                               | Resposta            | Versão, Data e hora da avaliação | Observação                     |
 |---------------------------------|---------------------|-----------------------------------|------------------|
@@ -26,7 +26,7 @@ Feito o [planejamento da verificação dos itens do desenvolvimento do projeto](
 
 ## Referências Bibliográficas
 
-> \- SALES, André. Plano de Ensino da disciplina Interação Humano Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+> \- SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
 
 ## Histórico de Versão
 ---

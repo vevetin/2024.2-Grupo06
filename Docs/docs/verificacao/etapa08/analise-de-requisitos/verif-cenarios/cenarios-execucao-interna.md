@@ -29,7 +29,7 @@ O presente documento tem como objetivo apresentar a execução da verificação 
 
 ## Resultados
 
-A tabela apresentada reflete uma avaliação detalhada dos cenários desenvolvidos pelo grupo, com todos os itens sendo considerados conforme. Isso indica que o cenário apresenta uma narrativa clara e contextualizada, descrevendo adequadamente a atividade, o objetivo e o ator principal. 
+A tabela apresentada reflete uma avaliação detalhada dos cenários desenvolvidos pelo grupo, com todos os itens sendo considerados conformes. Isso indica que o cenário apresenta uma narrativa clara e contextualizada, descrevendo adequadamente a atividade, o objetivo e o ator principal. 
 
 <center>
 
@@ -41,7 +41,7 @@ A tabela apresentada reflete uma avaliação detalhada dos cenários desenvolvid
 
 </center>
 
-## Video da Verificação 
+## Vídeo da Verificação 
 <center>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/yw4jcWlgXM8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -58,4 +58,4 @@ A tabela apresentada reflete uma avaliação detalhada dos cenários desenvolvid
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
 | 1.0 | 02/02/2025 | [Weverton Rodrigues](https://github.com/vevetin) | Criação do documento | 02/02/2025 |[Necivaldo Amaral](https://github.com/junioramaral22)|
-| 1.1 | 02/02/2025|[Weverton Rodrigues](https://github.com/vevetin)| Avaliação do grupo | 02/02/2025|[Rodrigo Ferreira](https://github.com/rodwendrel)|
+| 1.1 | 02/02/2025|[Weverton Rodrigues](https://github.com/vevetin)| Avaliação do grupo | 02/02/2025|[Rodrigo Wendrel](https://github.com/rodwendrel)|

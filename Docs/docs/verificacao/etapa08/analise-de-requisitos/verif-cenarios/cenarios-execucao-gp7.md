@@ -29,7 +29,7 @@ O presente documento tem como objetivo apresentar a execução da verificação 
 
 ## Resultados
 
-A tabela apresentada reflete uma avaliação detalhada dos cenários desenvolvidos pelo grupo 07, com todos os itens sendo considerados conforme. Isso indica que o cenário apresenta uma narrativa clara e contextualizada, descrevendo adequadamente a atividade e o objetivo.
+A tabela apresentada reflete uma avaliação detalhada dos cenários desenvolvidos pelo grupo 07, com todos os itens sendo considerados conformes. Isso indica que o cenário apresenta uma narrativa clara e contextualizada, descrevendo adequadamente a atividade e o objetivo.
 
 <center>
 
@@ -41,7 +41,7 @@ A tabela apresentada reflete uma avaliação detalhada dos cenários desenvolvid
 
 </center>
 
-## Video da Verificação 
+## Vídeo da Verificação 
 
 **Início da verificação para o grupo 07:** ``02:20``
 <center>

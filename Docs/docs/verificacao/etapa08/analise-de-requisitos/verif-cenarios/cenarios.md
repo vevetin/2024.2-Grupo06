@@ -17,15 +17,15 @@ A tabela a seguir apresenta a lista de verificação dos Cenários do projeto. V
 | Categoria | Questão | Resposta | Versão, Data e hora da avaliação | Fonte | Autor(es) |
 |-----------|---------|----------|----------------------------------|-------|-----------|
 | Cenários | 1. O cenário apresenta uma narrativa clara e contextualizada, descrevendo uma atividade para alcançar um objetivo? Exemplo: A situação é descrita detalhadamente, incluindo o contexto do usuário, suas ações e objetivos. ||| Figura [D.1](cenarios.md#apêndice-d---cenários) (Apêndice D - Cenários)|[Necivaldo Amaral](https://github.com/junioramaral22) e [Weverton Rodrigues](https://github.com/vevetin)|
-| Cenários | 2. O cenário possui um ator principal e um objetivo bem definido? ||| Figura [D.2](cenarios.md#apêndice-d---cenários) (Apêndice D - Cenários)| [Paulo Henrique](https://github.com/paulomh), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|
+| Cenários | 2. O cenário possui um ator principal e um objetivo bem definido? ||| Figura [D.2](cenarios.md#apêndice-d---cenários) (Apêndice D - Cenários)| [Paulo Henrique](https://github.com/paulomh), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|
 | Cenários | 3. Os cenários utilizam as personas desenvolvidas anteriormente como atores? ||| Figura [D.3](cenarios.md#apêndice-d---cenários) (Apêndice D - Cenários)|[Paulo Henrique](https://github.com/paulomh)|
-| Cenários | 4. O cenário inclui um ambiente ou contexto, atores, objetivos, planejamento, ações, eventos e avaliação?||| Figura [D.4](cenarios.md#apêndice-d---cenários) (Apêndice D - Cenários)|[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel)|
+| Cenários | 4. O cenário inclui um ambiente ou contexto, atores, objetivos, planejamento, ações, eventos e avaliação?||| Figura [D.4](cenarios.md#apêndice-d---cenários) (Apêndice D - Cenários)|[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel)|
 | Cenários | 5. O cenário cobre uma gama representativa de situações de uso do produto, explorando diferentes formas de interação? |||Figura [D.5](cenarios.md#apêndice-d---cenários) (Apêndice D - Cenários)|[Weverton Rodrigues](https://github.com/vevetin)|
 |Cenários|6. O cenário reflete de maneira realista as motivações e limitações do usuário? Exemplo: Considera a falta de familiaridade com tecnologia e como o usuário interage intuitivamente com o sistema.|||Figura [D.6](cenarios.md#apêndice-d---cenários) (Apêndice D - Cenários)|[Weverton Rodrigues](https://github.com/vevetin)|
 | Cenários | 7. Os cenários exploram as questões "Por quê?", "Como?" e "O que é?" para identificar condições, detalhes e objetos relevantes à atividade?||| Figura [D.7](cenarios.md#apêndice-d---cenários) (Apêndice D - Cenários)|[Necivaldo Amaral](https://github.com/junioramaral22)|
 | Cenários | 8. O cenário contempla exceções ou situações inesperadas de forma útil? Exemplo: Inclui erros e descreve como o sistema auxilia o usuário na compreensão e correção do problema. ||| Figura [D.8](cenarios.md#apêndice-d---cenários) (Apêndice D - Cenários)|[Weverton Rodrigues](https://github.com/vevetin)|
-| Cenários | 9. O cenário descreve corretamente a funcionalidade proposta dentro e fora do sistema?||| Figura [D.9](cenarios.md#apêndice-d---cenários) (Apêndice D - Cenários)|[Rodrigo Ferreira](https://github.com/rodwendrel)|
-|Cenários| 10. O cenário se trata de um cenário de uso diário?|||Figura [D.10](cenarios.md#apêndice-d---cenários) (Apêndice D - Cenários)|[Rodrigo Ferreira](https://github.com/rodwendrel)|
+| Cenários | 9. O cenário descreve corretamente a funcionalidade proposta dentro e fora do sistema?||| Figura [D.9](cenarios.md#apêndice-d---cenários) (Apêndice D - Cenários)|[Rodrigo Wendrel](https://github.com/rodwendrel)|
+|Cenários| 10. O cenário se trata de um cenário de uso diário?|||Figura [D.10](cenarios.md#apêndice-d---cenários) (Apêndice D - Cenários)|[Rodrigo Wendrel](https://github.com/rodwendrel)|
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin) </p>
 
@@ -65,7 +65,7 @@ Os resultados obtidos através da aplicação da inspeção da lista de verifica
 
 <center>
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura D.3</b> - Pré elaboração de personas para os cenários</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura D.3</b> - Pré-elaboração de personas para os cenários</p>
 
 ![identidade persona](../../assets/q3-cenarios.jfif)
 
@@ -101,7 +101,7 @@ Os resultados obtidos através da aplicação da inspeção da lista de verifica
 
 <center>
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura D.6</b> - Motivações e limitações representados no cenário</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura D.6</b> - Motivações e limitações representadas no cenário</p>
 
 ![identidade persona](../../assets/q6-cenarios.jfif)
 
@@ -161,4 +161,4 @@ Os resultados obtidos através da aplicação da inspeção da lista de verifica
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 | 01/02/2025 | [Weverton Rodrigues](https://github.com/vevetin) | Criação do documento | 01/02/2025 | [Rodrigo Ferreira](https://github.com/rodwendrel)|
+| 1.0 | 01/02/2025 | [Weverton Rodrigues](https://github.com/vevetin) | Criação do documento | 01/02/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel)|

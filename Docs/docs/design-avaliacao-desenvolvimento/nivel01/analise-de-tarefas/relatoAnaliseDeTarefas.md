@@ -12,11 +12,11 @@ O presente documento tem como objetivo relatar os resultados obtidos durante a a
 
 ### Objetivo e âmbito da avaliação
 
-O objetivo da avaliação do diagrama de análise de tarefas (HTA) proposto visa buscar se a tarefa de fazer um pedido no e-SIC é claro e intuitivo para o usuário. A avaliação abrange a compreensão do fluxo de interação entre objetivos e operações, a identificação de possíveis problemas e a sugestão de melhorias para aprimorar a experiência do usuário. O diagrama HTA utilizado nessa avaliação pode ser acessado aqui: [Tarefa 01 - Realizar pedido no e-SIC](../../../analise-de-requisitos/analiseTarefas.md#tarefa-01---realizar-pedido-no-e-sic)
+O objetivo da avaliação do diagrama de análise de tarefas (HTA) proposto visa buscar se a tarefa de fazer um pedido no e-SIC é clara e intuitiva para o usuário. A avaliação abrange a compreensão do fluxo de interação entre objetivos e operações, a identificação de possíveis problemas e a sugestão de melhorias para aprimorar a experiência do usuário. O diagrama HTA utilizado nessa avaliação pode ser acessado aqui: [Tarefa 01 - Realizar pedido no e-SIC](../../../analise-de-requisitos/analiseTarefas.md#tarefa-01---realizar-pedido-no-e-sic)
 
 ### Método de avaliação
 
-O método de avaliação utilizado foi a entrevista semiestruturada, acordado com o [Planejamento da Avaliação da Análise de Tarefas](./planejamentoAvaliacaoAnaliseDeTarefas.md). Como o diagrama HTA exige um certo nível de conhecimento prévio sobre para ser interpretado, antes de iniciar a gravação da entrevista, foi explicado um breve resumo do diagrama avaliado, e seus principais aspectos, e utilizando como auxiliar o [storyboard da respectiva tarefa avaliada](../Storyboard/storyboards.md#storyboard-1---fazer-um-pedido-no-e-sic) para facilitar o entendimento da tarefa em questão, visto que o entrevistado conseguiria visualizar de forma menos técnica o andamento da tarefa por meio do storyboard e, ao mesmo tempo, visualizar a parte técnica por meio do diagrama HTA. Os dados da entrevista estão indicados na tabela 1.
+O método de avaliação utilizado foi a entrevista semiestruturada, acordado com o [Planejamento da Avaliação da Análise de Tarefas](./planejamentoAvaliacaoAnaliseDeTarefas.md). Como o diagrama HTA exige um certo nível de conhecimento prévio para ser interpretada, antes de iniciar a gravação da entrevista, foi explicado um breve resumo do diagrama avaliado, e seus principais aspectos, e utilizando como auxiliar o [storyboard da respectiva tarefa avaliada](../Storyboard/storyboards.md#storyboard-1---fazer-um-pedido-no-e-sic) para facilitar o entendimento da tarefa em questão, visto que o entrevistado conseguiria visualizar de forma menos técnica o andamento da tarefa por meio do storyboard e, ao mesmo tempo, visualizar a parte técnica por meio do diagrama HTA. Os dados da entrevista estão indicados na tabela 1.
 
 <center>
 
@@ -82,7 +82,7 @@ A avaliação teve como objetivo analisar a [Tarefa 02 - Agendar consulta médic
 
 ### Método de avaliação
 
-O método de avaliação utilizado foi a entrevista semiestruturada, acordado com o [Planejamento da Avaliação da Análise de Tarefas](./planejamentoAvaliacaoAnaliseDeTarefas.md). Os dados relativos ao cronograma executado durante a entrevista está apresentado na Tabela 3:
+O método de avaliação utilizado foi a entrevista semiestruturada, acordado com o [Planejamento da Avaliação da Análise de Tarefas](./planejamentoAvaliacaoAnaliseDeTarefas.md). Os dados relativos ao cronograma executado durante a entrevista estão apresentados na Tabela 3:
 
 <center>
 
@@ -155,7 +155,7 @@ A avaliação teve como objetivo analisar a [Tarefa 03 - Acessar informações d
 
 ### Método de avaliação
 
-O método de avaliação utilizado foi a entrevista semiestruturada, acordado com o [Planejamento da Avaliação da Análise de Tarefas](./planejamentoAvaliacaoAnaliseDeTarefas.md). Os dados relativos ao cronograma executado durante a entrevista está apresentado na Tabela 5:
+O método de avaliação utilizado foi a entrevista semiestruturada, acordado com o [Planejamento da Avaliação da Análise de Tarefas](./planejamentoAvaliacaoAnaliseDeTarefas.md). Os dados relativos ao cronograma executado durante a entrevista estão apresentados na Tabela 5:
 
 <center>
 
@@ -182,7 +182,7 @@ Além disso, foi utilizado um questionário com 9 perguntas variadas entre quest
 | Apropriação da Tecnologia | 2. Existe alguma etapa das tarefas que os usuários consideram confusa ou difícil de entender?| Não |
 | Apropriação da Tecnologia | 3. Os usuários percebem que o sistema oferece suporte suficiente para a realização das tarefas? | Talvez possa existir algum suporte para dúvidas ou para erros do sistema |
 | Apropriação da Tecnologia | 4. Há aspectos das tarefas que desmotivam os usuários ou dificultam a adoção do sistema em suas rotinas? | Não |
-| Apropriação da Tecnologia | 5. Quais necessidades e objetivos dos usuários são atendidos pelas tarefas analisadas? E quais não são? | Procurar porque as licitações foram fracassadas, ver os detalhes e baixar os arquivos necessários foram atendidos. Não ouve identificação de quais não |
+| Apropriação da Tecnologia | 5. Quais necessidades e objetivos dos usuários são atendidos pelas tarefas analisadas? E quais não são? | Procurar porque as licitações foram fracassadas, ver os detalhes e baixar os arquivos necessários foram atendidos. Não houve identificação de quais não |
 | Problemas na Interação e Interface | 6. Os usuários conseguem entender e realizar cada etapa das tarefas com eficiência? | Sim |
 | Problemas na Interação e Interface | 7. Que dificuldades surgem ao longo da execução das tarefas? Com que frequência essas dificuldades ocorrem?| Nenhuma foi encontrada. |
 | Problemas na Interação e Interface | 8. Os usuários sabem o que fazer em seguida após cada etapa da tarefa? | Sim |
@@ -201,7 +201,7 @@ O participante selecionado foi Moyses Carvalho, de 22 anos, que se enquadra no g
 
 ### Sugestões de melhorias
 
-Com base nas respota, nenhuma melhoria foi sugerida, apenas foi pontuado a falta de suporte a dúvidas do usuário ou erros do sistema.
+Com base nas respostas, nenhuma melhoria foi sugerida, sendo apenas pontuada a falta de suporte a dúvidas do usuário ou erros do sistema.
 
 ### Registro da avaliação
 
@@ -222,11 +222,11 @@ A avaliação teve como objetivo analisar a [Tarefa 04 - Envio de Nota Fiscal de
 
 ### Método de avaliação
 
-O método de avaliação utilizado foi a entrevista semiestruturada, acordado com o [Planejamento da Avaliação da Análise de Tarefas](./planejamentoAvaliacaoAnaliseDeTarefas.md). Os dados relativos ao cronograma executado durante a entrevista está apresentado na Tabela 6:
+O método de avaliação utilizado foi a entrevista semiestruturada, acordado com o [Planejamento da Avaliação da Análise de Tarefas](./planejamentoAvaliacaoAnaliseDeTarefas.md). Os dados relativos ao cronograma executado durante a entrevista estão apresentados na Tabela 6:
 
 <center>
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 6</b> - Cronograma Executado</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 7</b> - Cronograma Executado</p>
 
 |    Entrevistador(es)   | Entrevistado(s) | Horário de Início | Horário de Fim | Data Planejada |  Tarefa   |  Local    |
 | :---------: | :-------------: | :---------------: | :------------: | :------------: | :-------------------------: | :------------------------: |
@@ -241,7 +241,7 @@ Além disso, foi utilizado um questionário com 9 perguntas variadas entre quest
 
 <center>
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 7</b> - Roteiro de perguntas para Avaliação da Análise de Tarefas</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 8</b> - Roteiro de perguntas para Avaliação da Análise de Tarefas</p>
 
 | Objetivo | Pergunta | Resposta |
 |---|---|---|
@@ -249,7 +249,7 @@ Além disso, foi utilizado um questionário com 9 perguntas variadas entre quest
 | Apropriação da Tecnologia | 2. Existe alguma etapa das tarefas que os usuários consideram confusa ou difícil de entender?| Não |
 | Apropriação da Tecnologia | 3. Os usuários percebem que o sistema oferece suporte suficiente para a realização das tarefas? | Sim |
 | Apropriação da Tecnologia | 4. Há aspectos das tarefas que desmotivam os usuários ou dificultam a adoção do sistema em suas rotinas? | Conexão com internet lenta |
-| Apropriação da Tecnologia | 5. Quais necessidades e objetivos dos usuários são atendidos pelas tarefas analisadas? E quais não são? |Envio de nota fiscal. Não ouve identificação de quais não |
+| Apropriação da Tecnologia | 5. Quais necessidades e objetivos dos usuários são atendidos pelas tarefas analisadas? E quais não são? |Envio de nota fiscal. Não houve identificação de quais não |
 | Problemas na Interação e Interface | 6. Os usuários conseguem entender e realizar cada etapa das tarefas com eficiência? | Sim |
 | Problemas na Interação e Interface | 7. Que dificuldades surgem ao longo da execução das tarefas? Com que frequência essas dificuldades ocorrem?| Nenhuma foi encontrada. |
 | Problemas na Interação e Interface | 8. Os usuários sabem o que fazer em seguida após cada etapa da tarefa? | Sim |
@@ -264,9 +264,10 @@ Além disso, foi utilizado um questionário com 9 perguntas variadas entre quest
 O participante selecionado foi Lucas de Souza, de 23 anos, que se enquadra no grupo de [Cidadãos em Geral (faixa etária predominante: 18 a 60 anos)](../../../analise-de-requisitos/perfilDeUsuario.md#conclusão). Ele possui experiência com tecnologia e não necessita de auxílio com esse tipo de tarefa. 
 
 ### Listagem de problemas
-- 
+- Dificuldade decorrente de conexão lenta com a internet durante o uso do portal, conforme relatado pelo participante na entrevista.
 
 ### Sugestões de melhorias
+- Otimizar o carregamento das páginas de emissão de nota fiscal para reduzir o impacto de conexões de baixa velocidade.
 
 
 
@@ -282,7 +283,7 @@ A avaliação foi registrada por meio da gravação da entrevista, disponível l
 ## Planejamento de reprojeto
 
 <center>
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 2</b> - Cronograma do Reprojeto.</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 9</b> - Cronograma do Reprojeto.</p>
 
 | Executador | Horário de Início | Horário de fim | Data |
 |:---:|:---:|---|---|
@@ -293,7 +294,7 @@ A avaliação foi registrada por meio da gravação da entrevista, disponível l
 
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 |  29/12/2024 | [Paulo Henrique](https://github.com/paulomh) | Criação do docummento do relato dos resultados da avaliação da análise de tarefas e adição do relato da avaliação da análise de tarefas (HTA) - realizar um pedido no e-SIC  | 29/12/2024 | [Rodrigo Wendrel](https://github.com/rodwendrel) |
+| 1.0 |  29/12/2024 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento do relato dos resultados da avaliação da análise de tarefas e adição do relato da avaliação da análise de tarefas (HTA) - realizar um pedido no e-SIC  | 29/12/2024 | [Rodrigo Wendrel](https://github.com/rodwendrel) |
 | 1.1 |  02/01/2025 | [Weverton Rodrigues](https://github.com/vevetin)  | adição do relato da avaliação da tarefa 02 - Agendar consulta médica no site da prefeitura | 02/01/2025 |[Paulo Henrique](https://github.com/paulomh) |
 | 1.2 |  05/01/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel)  | Adição do relato da avaliação da Tarefa 03 - Acessar informações de licitações desertas ou fracassadas | 05/01/2025 | [Weverton Rodrigues](https://github.com/vevetin) |
 | 1.3 |  05/01/2025 | [Necivaldo Amaral](https://github.com/junioramaral22)  | Adição do relato da avaliação da Tarefa 04 - envio de nota fiscal de serviço | 05/01/2025 | [Pedro Luiz](https://github.com/pedroluizfo) |

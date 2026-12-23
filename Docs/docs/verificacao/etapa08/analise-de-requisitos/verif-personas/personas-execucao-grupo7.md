@@ -31,7 +31,7 @@ O presente documento tem como objetivo apresentar a execução da verificação 
 
 A verificação do artefato relacionado às Personas e Elenco de Personas foi realizada e todos os itens da lista de verificação estão em conformidade.
 
-## Video da Verificação
+## Vídeo da Verificação
 
 <center>
 
@@ -51,4 +51,4 @@ A verificação do artefato relacionado às Personas e Elenco de Personas foi re
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 | 03/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 03/02/2025 | [Rodrigo Ferreira](https://github.com/rodwendrel)|
+| 1.0 | 03/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 03/02/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel)|

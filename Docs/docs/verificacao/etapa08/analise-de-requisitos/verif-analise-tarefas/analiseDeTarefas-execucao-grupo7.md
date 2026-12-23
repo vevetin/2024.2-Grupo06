@@ -31,7 +31,7 @@ O presente documento tem como objetivo apresentar a execução da verificação 
 
 ## Resultados
 
-Os resultados mostram que, em sua maioria, os itens relacionados à Análise Hierárquica de Tarefas (HTA) estão conforme, indicando que os objetivos e a decomposição das tarefas foram adequadamente definidos e representados graficamente. No entanto, foram identificadas duas áreas que não estão em conformidade: a avaliação de possíveis erros e problemas de desempenho (item 6) e a coleta de dados para a análise de tarefas (item 7), ambas apontando a ausência de documentação necessária, como o Relato dos Resultados da Avaliação das Análises de Tarefas. Além disso, a seção de Goals, Operators, Methods, and Selection Rules (GOMS) apresenta sugestões de melhoria, como a necessidade de detalhar melhor a estrutura hierárquica e seguir uma abordagem sequencial mais clara. 
+Os resultados mostram que, em sua maioria, os itens relacionados à Análise Hierárquica de Tarefas (HTA) estão conformes, indicando que os objetivos e a decomposição das tarefas foram adequadamente definidos e representados graficamente. No entanto, foram identificadas duas áreas que não estão em conformidade: a avaliação de possíveis erros e problemas de desempenho (item 6) e a coleta de dados para a análise de tarefas (item 7), ambas apontando a ausência de documentação necessária, como o Relato dos Resultados da Avaliação das Análises de Tarefas. Além disso, a seção de Goals, Operators, Methods, and Selection Rules (GOMS) apresenta sugestões de melhoria, como a necessidade de detalhar melhor a estrutura hierárquica e seguir uma abordagem sequencial mais clara. 
 
 <center>
 
@@ -43,7 +43,7 @@ Os resultados mostram que, em sua maioria, os itens relacionados à Análise Hie
 
 </center>
 
-## Video da Verificação 
+## Vídeo da Verificação 
 
 **Início da verificação para o grupo 07:** ``03:23``
 <center>

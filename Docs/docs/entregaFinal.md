@@ -21,7 +21,7 @@ O foco principal deste projeto foi a análise e melhoria de aspectos relacionado
 
 ## 2. Ciclo de Vida Utilizado no Projeto
 
-A engenharia de usabilidade de Mayhew sintetiza e organiza as diferentes atividades em três etapas, sendo elas: **Análise de requisitos**, **Design, Avaliação, Desenvolvimento** e **Instalação**. Na fase de análise de requisitos são definidas as metas de usabilidade com base no perfil dos usuários, análise de tarefas, características da plataforma e princípios gerais de IHC. Já a fase de design, avaliação e desenvolvimento tem o objetivo de entregar uma solução dde IHC que atenda às metas de usabilidade definidas na fase anterior, propondo projetar a solução de IHC em três níveis de detalhes <sup>[1](entregaFinal.md#referências-bibliográficas)</sup>.
+A engenharia de usabilidade de Mayhew sintetiza e organiza as diferentes atividades em três etapas, sendo elas: **Análise de requisitos**, **Design, Avaliação, Desenvolvimento** e **Instalação**. Na fase de análise de requisitos são definidas as metas de usabilidade com base no perfil dos usuários, análise de tarefas, características da plataforma e princípios gerais de IHC. Já a fase de design, avaliação e desenvolvimento tem o objetivo de entregar uma solução de IHC que atenda às metas de usabilidade definidas na fase anterior, propondo projetar a solução de IHC em três níveis de detalhes <sup>[1](entregaFinal.md#referências-bibliográficas)</sup>.
 
 ### Motivo da Escolha
 
@@ -37,7 +37,7 @@ O ciclo de vida de Mayhew foi escolhido por sua abordagem sistemática e abrange
 
 </center>
 
-Diante disso, toda a estruturação da sessões presentes na página foi baseada no ciclo de vida de Mayhew, com o intuito de facilitar a compreensão do projeto e a organização das informações. Além disso, o [cronograma da execução das etapas](./planejamento/cronograma.md) foi elaborado com base nas fases do ciclo de vida, permitindo o acompanhamento e controle das atividades ao longo do desenvolvimento.
+Diante disso, toda a estruturação das seções presentes na página foi baseada no ciclo de vida de Mayhew, com o intuito de facilitar a compreensão do projeto e a organização das informações. Além disso, o [cronograma da execução das etapas](./planejamento/cronograma.md) foi elaborado com base nas fases do ciclo de vida, permitindo o acompanhamento e controle das atividades ao longo do desenvolvimento.
 
 ## 3. Planejamento de Recursos e Entregas
 
@@ -54,9 +54,9 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
 
     | Atividade | Período de desenvolvimento | Responsável | Revisão | Revisor(es) | Data da Entrega |
     | --------- | -------------------------- | ----------- | ------- | --------- | --------------- |
-    | Sites avaliados | 25/10/2024 - 28/10/2024 | Weverton Rodrigues | 01/11/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 12/11/2024 |
+    | Sites avaliados | 25/10/2024 - 28/10/2024 | Weverton Rodrigues | 01/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 12/11/2024 |
     | Heatmap de disponibilidade dos integrantes  | 29/10/2024 - 30/10/2024 | Paulo Henrique | 30/10/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues   | 12/11/2024      |
-    | Site selecionado para o projeto da disciplina | 01/11/2024 | Weverton Rodrigues | 01/11/2024 | Necivaldo Amaral, Paulo Henrique | 12/11/2024 |
+    | Site selecionado para o projeto da disciplina | 01/12/2024 | Weverton Rodrigues | 01/12/2024 | Necivaldo Amaral, Paulo Henrique | 12/11/2024 |
     | Definição do cronograma | 03/11/2024 | Paulo Henrique, Weverton Rodrigues | 03/11/2024 - 04/11/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 12/11/2024 |
     | Criação do Git Pages | 03/11/2024 - 09/11/2024 | Weverton Rodrigues | 03/11/2024 - 09/11/2024 | Paulo Henrique | 12/11/2024 |
     | Ferramentas do projeto | 03/11/2024 - 09/11/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 09/11/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 12/11/2024 |
@@ -73,7 +73,7 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
 
   </TabItem>
 
-  <TabItem value="pEtapa2" label="P02" default>
+  <TabItem value="pEtapa2" label="P02">
   <p style={{ textAlign: 'center', fontSize: '20px' }}><b>Tabela 2</b> - Planejamento da segunda entrega.</p>
 
     | Atividade | Período de desenvolvimento | Responsável | Revisão | Revisor(es) | Data da Entrega |
@@ -93,18 +93,18 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
 
   </TabItem>
 
-  <TabItem value="pEtapa3" label="P03" default>
+  <TabItem value="pEtapa3" label="P03">
    <p style={{ textAlign: 'center', fontSize: '20px' }}><b>Tabela 3</b> - Planejamento da terceira entrega.</p>
 
     | Atividade | Período de desenvolvimento | Responsável | Revisão | Revisor(es) | Data da Entrega |
     | --------- | -------------------------- | ----------- | ------- | --------- | --------------- |
-    | Princípios gerais de projeto | 25/11/2024 - 29/12/2024 | Necivaldo Amaral | 28/11/2024 - 29/11/2024 | Rodrigo Wendrel | 03/12/2024 |
-    | Metas de usabilidade | 25/11/2024 - 28/12/2024 | Paulo Henrique, Pedro Luiz | 27/11/2024 - 28/11/2024 | Weverton Rodrigues | 03/12/2024 |
-    | Guias de estilo | 25/11/2024 - 29/11/2024 | Weverton Rodrigues, Rodrigo Wendrel | 28/11/2024 - 29/11/2024 | Pedro Luiz + 1 | 03/12/2024 |
+    | Princípios gerais de projeto | 25/11/2024 - 29/11/2024 | Necivaldo Amaral | 28/11/2024 - 29/11/2024 | Rodrigo Wendrel | 03/12/2024 |
+    | Metas de usabilidade | 25/11/2024 - 28/11/2024 | Paulo Henrique, Pedro Luiz | 27/11/2024 - 28/11/2024 | Weverton Rodrigues | 03/12/2024 |
+    | Guias de estilo | 25/11/2024 - 29/11/2024 | Weverton Rodrigues, Rodrigo Wendrel | 28/11/2024 - 29/11/2024 | Pedro Luiz e outro integrante | 03/12/2024 |
     | Características da plataforma para o projeto | 25/11/2024 - 27/11/2024 | Paulo Henrique | 26/11/2024 - 27/11/2024 | Necivaldo Amaral | 03/12/2024 |
     | Inspeção da entrega da apresentação do projeto Etapa 3 | 29/11/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 29/11/2024 | Pedro Luiz | 03/12/2024 |
     | Gravação da apresentação | 30/11/2024 - 01/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 01/12/2024 | Paulo Henrique | 03/12/2024 |
-    | Edição da gravação | 01/12/2024 | Paulo Henrique | 01/11/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 03/12/2024 |
+    | Edição da gravação | 01/12/2024 | Paulo Henrique | 01/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 03/12/2024 |
     | Cronograma executado | 01/12/2024 | Weverton Rodrigues | 01/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 03/12/2024 |
     | Inspeção da entrega da apresentação do projeto etapa 3 do Grupo + 1 | 04/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 04/12/2024 | Necivaldo Amaral | 04/12/2024 |
     | Correção pós-apresentação | 05/12/2024 - 06/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 05/12/2024 - 06/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | Não há entrega |
@@ -113,14 +113,14 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
 
   </TabItem>
 
-  <TabItem value="pEtapa4" label="P04" default>
+  <TabItem value="pEtapa4" label="P04">
     <p style={{ textAlign: 'center', fontSize: '20px' }}><b>Tabela 4</b> - Planejamento da quarta entrega.</p>
 
     | Atividade | Período de desenvolvimento | Responsável | Revisão | Revisor(es) | Data da Entrega |
     | --------- | -------------------------- | ----------- | ------- | --------- | --------------- |
     | Planejamento da avaliação do Storyboard | 02/12/2024 - 05/12/2024 | Paulo Henrique, Weverton Rodrigues, Rodrigo Wendrel | 05/12/2024 - 06/12/2024 | Necivaldo Amaral | 10/12/2024 |
-    | Planejamento do relato dos resultados da avaliação do Storyboard | 02/12/2024 - 05/12/2024 | Necivaldo Amaral, Pedro Luiz | 05/12/2024 - 06/12/2024 | Rodrigo Wendrel + 1 | 10/12/2024 |
-    | Planejamento da avaliação da análise de tarefas | 02/12/2024 - 05/12/2024 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel | 05/12/2024 - 06/12/2024 | Pedro Luiz, + 1 | 10/12/2024 |
+    | Planejamento do relato dos resultados da avaliação do Storyboard | 02/12/2024 - 05/12/2024 | Necivaldo Amaral, Pedro Luiz | 05/12/2024 - 06/12/2024 | Rodrigo Wendrel e outro integrante | 10/12/2024 |
+    | Planejamento da avaliação da análise de tarefas | 02/12/2024 - 05/12/2024 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel | 05/12/2024 - 06/12/2024 | Pedro Luiz e outro integrante | 10/12/2024 |
     | Planejamento do relato da avaliação de análise de tarefas | 02/12/2024 - 05/12/2024 | Rodrigo Wendrel, Pedro Luiz | 05/12/2024 - 06/12/2024 | Paulo Henrique, Weverton Rodrigues | 10/12/2024 |
     | Inspeção da entrega da apresentação do projeto Etapa 4 | 06/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 06/12/2024 | Weverton Rodrigues | 10/12/2024 |
     | Gravação da apresentação | 07/12/2024 - 08/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 08/12/2024 | Paulo Henrique | 10/12/2024 |
@@ -133,15 +133,15 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
 
   </TabItem>
 
-  <TabItem value="pEtapa5" label="P05" default>
+  <TabItem value="pEtapa5" label="P05">
     <p style={{ textAlign: 'center', fontSize: '20px' }}><b>Tabela 5</b> - Planejamento da quinta entrega.</p>
 
     | Atividade | Período de desenvolvimento | Responsável | Revisão | Revisor(es) | Data da Entrega |
     | --------- | -------------------------- | ----------- | ------- | --------- | --------------- |
-    | Relato dos resultados do Storyboard | 13/12/2024 - 17/12/2024 | Paulo Henrique, Weverton Rodrigues + 1 fixo | 16/12/2024 - 17/12/2024 | Rodrigo Wendrel, Pedro Luiz | 05/01/2025 |
-    | Relato dos resultados da análise de tarefas | 13/12/2024 - 17/12/2024 | Necivaldo Amaral, Rodrigo Wendrel + 1 fixo | 16/12/2024 - 17/12/2024 | 2 membros aqui | 05/01/2025 |
-    | Planejamento da avaliação do protótipo de papel | 17/12/2024 - 20/12/2024 | Weverton Rodrigues, Pedro Luiz + 1 fixo | 19/12/2024 - 20/12/2024 | Paulo Henrique, Necivaldo Amaral | 05/01/2025 |
-    | Planejamento do relato de resultados da avaliação do protótipo de papel | 17/12/2024 - 20/12/2024 | Paulo Henrique, Rodrigo Wendrel + 1 fixo| 19/12/2024 - 20/12/2024 | Rodrigo Wendrel, Pedro Luiz | 05/01/2025 |
+    | Relato dos resultados do Storyboard | 13/12/2024 - 17/12/2024 | Paulo Henrique, Weverton Rodrigues (com apoio de outro integrante) | 16/12/2024 - 17/12/2024 | Rodrigo Wendrel, Pedro Luiz | 05/01/2025 |
+    | Relato dos resultados da análise de tarefas | 13/12/2024 - 17/12/2024 | Necivaldo Amaral, Rodrigo Wendrel e outro integrante fixo | 16/12/2024 - 17/12/2024 | A definir (2 integrantes) | 05/01/2025 |
+    | Planejamento da avaliação do protótipo de papel | 17/12/2024 - 20/12/2024 | Weverton Rodrigues, Pedro Luiz e outro integrante fixo | 19/12/2024 - 20/12/2024 | Paulo Henrique, Necivaldo Amaral | 05/01/2025 |
+    | Planejamento do relato de resultados da avaliação do protótipo de papel | 17/12/2024 - 20/12/2024 | Paulo Henrique, Rodrigo Wendrel e outro integrante fixo| 19/12/2024 - 20/12/2024 | Rodrigo Wendrel, Pedro Luiz | 05/01/2025 |
     | Inspeção da entrega da apresentação do projeto Etapa 5 | 20/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 20/12/2024 | Weverton Rodrigues | 05/01/2025 |
     | Gravação da apresentação | 21/12/2024 - 22/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 22/12/2024 | Paulo Henrique | 05/01/2025 |
     | Edição da gravação | 22/12/2024 | Paulo Henrique | 22/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 05/01/2025 |
@@ -153,7 +153,7 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
 
   </TabItem>
 
-   <TabItem value="pEtapa06" label="P06" default>
+   <TabItem value="pEtapa06" label="P06">
     <p style={{ textAlign: 'center', fontSize: '20px' }}><b>Tabela 6</b> - Planejamento da sexta entrega.</p>
 
     | Atividade | Período de desenvolvimento | Responsável | Revisão | Revisor(es) | Data da Entrega |
@@ -161,7 +161,7 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
     | Relato dos resultados do protótipo de papel | 03/01/2025 - 06/01/2025 | Weverton Rodrigues, Necivaldo Amaral | 05/01/2025 - 06/01/2025 | Paulo Henrique | 14/01/2025 |
     | Planejamento da avaliação do protótipo de alta fidelidade | 06/01/2025 - 10/01/2025 | Paulo Henrique, Weverton Rodrigues, Rodrigo Wendrel | 09/01/2025 - 10/01/2025 | Pedro Luiz | 14/01/2025 |
     | Planejamento do relato dos resultados da avaliação do protótipo de alta fidelidade | 06/01/2025 - 10/01/2025 | Necivaldo Amaral, Paulo Henrique, Pedro Luiz | 09/01/2025 - 10/01/2025 | Weverton Rodrigues | 14/01/2025 |
-    | Inspeção da entrega da apresentação do projeto Etapa 6 | 10/01/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 10/01/2024 | Rodrigo Wendrel | 14/01/2025 |
+    | Inspeção da entrega da apresentação do projeto Etapa 6 | 10/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 10/01/2025 | Rodrigo Wendrel | 14/01/2025 |
     | Gravação da apresentação | 11/01/2025 - 12/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 12/01/2025 | Paulo Henrique | 14/01/2025 |
     | Edição da gravação | 12/01/2025 | Paulo Henrique | 12/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 14/01/2025 |
     | Cronograma executado | 12/01/2025 | Rodrigo Wendrel | 12/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 14/01/2025 |
@@ -172,15 +172,15 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
 
   </TabItem>
 
-  <TabItem value="pEtapa7" label="P07" default>
+  <TabItem value="pEtapa7" label="P07">
     <p style={{ textAlign: 'center', fontSize: '20px' }}><b>Tabela 7</b> - Planejamento da sétima entrega.</p>
 
     | Atividade | Período de desenvolvimento | Responsável | Revisão | Revisor(es) | Data da Entrega |
     | --------- | -------------------------- | ----------- | ------- | --------- | --------------- |
     | Relato dos resultados da avaliação do protótipo de alta fidelidade | 17/01/2025 - 23/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 18/01/2025 - 19/01/2025 | Weverton Rodrigues, Pedro Luiz | 26/01/2025 |
-    | Inspeção da entrega da apresentação do projeto Etapa 7 | 22/01/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 22/01/2024 | Necivaldo Amaral| 26/01/2025 |
+    | Inspeção da entrega da apresentação do projeto Etapa 7 | 22/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 22/01/2025 | Necivaldo Amaral| 26/01/2025 |
     | Gravação da apresentação | 23/01/2025 - 24/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 24/01/2025 | Paulo Henrique | 26/01/2025 |
-    | Ediçao da gravação | 24/01/2025 - 25/01/2025 | Paulo Henrique | 25/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 26/01/2025 |
+    | Edição da gravação | 24/01/2025 - 25/01/2025 | Paulo Henrique | 25/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 26/01/2025 |
     | Cronograma executado | 25/01/2025 | Rodrigo Wendrel | 25/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 26/01/2025 |
     | Inspeção da entrega da apresentação do projeto etapa 7 do Grupo + 1 | 27/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 27/01/2025 | Rodrigo Wendrel | 27/01/2025 |
     | Correção pós-apresentação | 28/01/2025 - 29/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 28/01/2025 - 29/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | Não há entrega |
@@ -189,14 +189,14 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
 
   </TabItem>
 
-  <TabItem value="pEtapa8" label="P08" default>
+  <TabItem value="pEtapa8" label="P08">
     <p style={{ textAlign: 'center', fontSize: '20px' }}><b>Tabela 8</b> - Planejamento da oitava entrega.</p>
 
     | Atividade | Período de desenvolvimento | Responsável | Revisão | Revisor(es) | Data da Entrega |
     | --------- | -------------------------- | ----------- | ------- | --------- | --------------- |
     | Verificação dos artefatos | 27/01/2025 - 30/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 30/01/2025 | Weverton Rodrigues, Rodrigo Wendrel | 03/02/2025 |
     | Gravação da apresentação | 01/02/2025 - 02/02/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 02/02/2025 | Paulo Henrique| 03/02/2025 |
-    | Ediçao da gravação | 02/02/2025 | Paulo Henrique | 02/02/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 03/02/2025 |
+    | Edição da gravação | 02/02/2025 | Paulo Henrique | 02/02/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 03/02/2025 |
     | Cronograma executado | 02/02/2025 | Necivaldo Amaral | 02/02/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 03/02/2025 |
     | Correção pós-apresentação | 05/02/2025 - 06/02/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 05/02/2025 - 06/02/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | Não há entrega |
 
@@ -211,7 +211,7 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
     | --------- | -------------------------- | ----------- | ------- | --------- | --------------- |
     | Desenvolvimento do projeto final | 03/02/2025 - 07/02/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 07/02/2025 | Rodrigo Wendrel, Pedro Luiz | 10/02/2025 |
     | Gravação da apresentação | 08/02/2025 - 09/02/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 09/02/2025 | Paulo Henrique | 10/02/2025 |
-    | Ediçao da gravação | 09/02/2025 | Paulo Henrique | 09/02/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 10/02/2025 |
+    | Edição da gravação | 09/02/2025 | Paulo Henrique | 09/02/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 10/02/2025 |
     | Cronograma executado | 09/02/2025 | Weverton Rodrigues | 09/02/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 10/02/2025 |
 
     <p style={{ textAlign: 'center', fontSize: '15px' }}><b>Autor(es):</b> [Paulo Henrique](https://github.com/paulomh), [Weverton Rodrigues](https://github.com/vevetin)</p>
@@ -254,7 +254,7 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
     | Atividade | Período de desenvolvimento | Responsável | Revisão | Revisor(es) | Data da Entrega |
     | --------- | -------------------------- | ----------- | ------- | --------- | --------------- |
     | Perfil do usuário | 18/11/2024 - 27/11/2024 | Paulo Henrique, Weverton Rodrigues | 02/12/2024 | Pedro Luiz | 27/11/2024 |
-    | Desenvolvimento das personas | 18/11/2024 - 28/11/2024 | Necivaldo Amaral, Pedro Luiz | 01/11/2024 | Paulo Henrique | 28/11/2024 |
+    | Desenvolvimento das personas | 18/11/2024 - 28/11/2024 | Necivaldo Amaral, Pedro Luiz | 01/12/2024 | Paulo Henrique | 28/11/2024 |
     | Aspectos éticos de pesquisas envolvendo pessoas | 20/11/2024 - 23/11/2024 | Paulo Henrique, Rodrigo Wendrel | 23/11/2024 | Weverton Rodrigues, Pedro Luiz |23/11/2024 |
     | Análise de tarefas: HTA e CTT | 01/12/2024 - 02/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 02/12/2024 | Rodrigo Wendrel, Pedro Luiz | 02/12/2024 |
     | Inspeção da entrega da apresentação do projeto Etapa 2 | 03/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 03/12/2024 | Necivaldo Amaral | 03/12/2024 |
@@ -293,14 +293,14 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
 
     | Atividade | Período de desenvolvimento | Responsável | Revisão | Revisor(es) | Data da Entrega |
     | --------- | -------------------------- | ----------- | ------- | --------- | --------------- |
-    | Planejamento da avaliação do Storyboard | 09/12/2024 - 10/12/2024 | Paulo Henrique, Weverton Rodrigues | 10/12/2024 - 10/12/2024 | Necivaldo Amaral | 10/12/2024 - 10/12/2024 |
-    | Planejamento do relato dos resultados da avaliação do Storyboard | 10/12/2024 - 10/12/2024 | Necivaldo Amaral, Pedro Luiz | 10/12/2024 - 10/12/2024 | Rodrigo Wendrel | 10/12/2024 |
-    | Planejamento da avaliação da análise de tarefas | 10/12/2024 - 10/12/2024 | Weverton Rodrigues | 10/12/2024 - 10/12/2024 | Paulo Henrique| 10/12/2024 |
-    | Planejamento do relato da avaliação de análise de tarefas | 10/12/2024 - 10/12/2024 | Rodrigo Wendrel | 10/12/2024 - 10/12/2024 | Weverton Rodrigues | 10/12/2024 |
-    | Inspeção da entrega da apresentação do projeto Etapa 4 | 10/12/2024 - 10/12/2024 |  Pedro Luiz, Weverton Rodrigues | 10/12/2024 - 10/12/2024 | Paulo Henrique | 10/12/2024 |
-    | Gravação da apresentação | 10/12/2024 - 10/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 10/12/2024 - 10/12/2024 | Paulo Henrique | 10/12/2024 |
-    | Edição da gravação | 10/12/2024 - 10/12/2024 | Paulo Henrique | 10/12/2024 - 10/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 10/12/2024 |
-    | Cronograma executado | 10/12/2024 - 10/12/2024 | Paulo Henrique | 10/12/2024 - 10/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 10/12/2024 |
+    | Planejamento da avaliação do Storyboard | 09/12/2024 - 10/12/2024 | Paulo Henrique, Weverton Rodrigues | 10/12/2024 | Necivaldo Amaral | 10/12/2024 |
+    | Planejamento do relato dos resultados da avaliação do Storyboard | 10/12/2024 | Necivaldo Amaral, Pedro Luiz | 10/12/2024 | Rodrigo Wendrel | 10/12/2024 |
+    | Planejamento da avaliação da análise de tarefas | 10/12/2024 | Weverton Rodrigues | 10/12/2024 | Paulo Henrique| 10/12/2024 |
+    | Planejamento do relato da avaliação de análise de tarefas | 10/12/2024 | Rodrigo Wendrel | 10/12/2024 | Weverton Rodrigues | 10/12/2024 |
+    | Inspeção da entrega da apresentação do projeto Etapa 4 | 10/12/2024 |  Pedro Luiz, Weverton Rodrigues | 10/12/2024 | Paulo Henrique | 10/12/2024 |
+    | Gravação da apresentação | 10/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 10/12/2024 | Paulo Henrique | 10/12/2024 |
+    | Edição da gravação | 10/12/2024 | Paulo Henrique | 10/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 10/12/2024 |
+    | Cronograma executado | 10/12/2024 | Paulo Henrique | 10/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 10/12/2024 |
     | Inspeção da entrega da apresentação do projeto etapa 4 do Grupo + 1 | 11/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 11/12/2024 | Rodrigo Wendrel | 11/12/2024 |
     | Correção pós-apresentação | 12/12/2024 - 13/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 12/12/2024 - 13/12/2024 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | Não há entrega |
 
@@ -313,9 +313,9 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
 
      | Atividade | Período de desenvolvimento | Responsável | Revisão | Revisor(es) | Data da Entrega |
     | --------- | -------------------------- | ----------- | ------- | --------- | --------------- |
-    | Relato dos resultados do Storyboard | 28/12/2024 - 05/01/2025 | Paulo Henrique, Weverton Rodrigues, Necivaldo Amaral, Rodrigo Wendrel| 28/12/2024 - 05/01/2025 | Rodrigo Wendrel, Pedro Luiz | 05/01/2025 |
-    | Relato dos resultados da análise de tarefas | 29/12/2024 - 05/01/2025 | Paulo Henrique, Weverton Rodrigues, Necivaldo Amaral, Rodrigo Wendrel |  29/12/2024 - 05/01/2025 | Rodrigo Wendrel, Pedro Luiz | 05/01/2025 |
-    | Protótipos de papel | 02/01/2025 - 05/01/2025 |Pedro Luiz, Paulo Henrique, Weverton Rodrigues, Necivaldo Amaral, Rodrigo Wendrel |  02/01/2025 - 05/01/2025 |Paulo Henrique Rodrigo Wendrel, Pedro Luiz | 05/01/2025 |
+    | Relato dos resultados do Storyboard | 28/11/2024 - 05/01/2025 | Paulo Henrique, Weverton Rodrigues, Necivaldo Amaral, Rodrigo Wendrel| 28/11/2024 - 05/01/2025 | Rodrigo Wendrel, Pedro Luiz | 05/01/2025 |
+    | Relato dos resultados da análise de tarefas | 29/11/2024 - 05/01/2025 | Paulo Henrique, Weverton Rodrigues, Necivaldo Amaral, Rodrigo Wendrel |  29/11/2024 - 05/01/2025 | Rodrigo Wendrel, Pedro Luiz | 05/01/2025 |
+    | Protótipos de papel | 02/01/2025 - 05/01/2025 |Pedro Luiz, Paulo Henrique, Weverton Rodrigues, Necivaldo Amaral, Rodrigo Wendrel |  02/01/2025 - 05/01/2025 |Paulo Henrique, Rodrigo Wendrel, Pedro Luiz | 05/01/2025 |
     | Planejamento da avaliação do protótipo de papel |27/12/2024 - 05/01/2025 | Weverton Rodrigues| 02/01/2025 - 05/01/2025| Paulo Henrique | 05/01/2025 |
     | Planejamento do relato de resultados da avaliação do protótipo de papel | 01/01/2025 | Rodrigo Wendrel| 05/01/2025 | Paulo Henrique | 05/01/2025 |
     | Inspeção da entrega da apresentação do projeto Etapa 5 | 05/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 05/01/2025 | Weverton Rodrigues | 05/01/2025 |
@@ -335,10 +335,10 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
     | Atividade | Período de desenvolvimento | Responsável | Revisão | Revisor(es) | Data da Entrega |
     | --------- | -------------------------- | ----------- | ------- | --------- | --------------- |
     | Relato dos resultados do protótipo de papel | 12/01/2025 - 14/01/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 12/01/2025 - 14/01/2025 | Paulo Henrique, Necivaldo Amaral, Weverton Rodrigues | 14/01/2025 |
-    |Protótipos de alta fidelidade | 09/01/2025 - em desenvolvimento | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 13/01/2025 | Paulo Henrique | 14/01/2025 |
+    |Protótipos de alta fidelidade | 09/01/2025 - 14/01/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 13/01/2025 | Paulo Henrique | 14/01/2025 |
     | Planejamento da avaliação do protótipo de alta fidelidade | 13/01/2025 - 14/01/2025 | Paulo Henrique, Rodrigo Wendrel | 13/01/2025 - 14/01/2025 | Paulo Henrique, Rodrigo Wendrel | 14/01/2025 |
     | Planejamento do relato dos resultados da avaliação do protótipo de alta fidelidade | 14/01/2025 | Necivaldo Amaral | 14/01/2025 | Weverton Rodrigues | 14/01/2025 |
-    | Inspeção da entrega da apresentação do projeto Etapa 6 | 14/01/2025 | Paulo Henrique, Weverton Rodrigues | 14/01/2024 | Paulo Henrique | 14/01/2025 |
+    | Inspeção da entrega da apresentação do projeto Etapa 6 | 14/01/2025 | Paulo Henrique, Weverton Rodrigues | 14/01/2025 | Paulo Henrique | 14/01/2025 |
     | Gravação da apresentação | 14/01/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 14/01/2025 | Paulo Henrique | 14/01/2025 |
     | Edição da gravação | 14/01/2025 | Paulo Henrique | 14/01/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 14/01/2025 |
     | Cronograma executado | 14/01/2025 | Weverton Rodrigues | 14/01/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 14/01/2025 |
@@ -353,9 +353,9 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
     | Atividade | Período de desenvolvimento | Responsável | Revisão | Revisor(es) | Data da Entrega |
     | --------- | -------------------------- | ----------- | ------- | --------- | --------------- |
     | Relato dos resultados da avaliação do protótipo de alta fidelidade | 24/01/2025 - 26/01/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 24/01/2025 - 26/01/2025 | Weverton Rodrigues | 26/01/2025 |
-    | Inspeção da entrega da apresentação do projeto Etapa 7 | 26/01/2024 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 26/01/2024 | Necivaldo Amaral| 26/01/2025 |
-    | Gravação da apresentação | 26/01/2024 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 24/01/2025 | Paulo Henrique | 26/01/2025 |
-    | Ediçao da gravação | 26/01/2025 | Paulo Henrique | 26/01/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 26/01/2025 |
+    | Inspeção da entrega da apresentação do projeto Etapa 7 | 26/01/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 26/01/2025 | Necivaldo Amaral| 26/01/2025 |
+    | Gravação da apresentação | 26/01/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 24/01/2025 | Paulo Henrique | 26/01/2025 |
+    | Edição da gravação | 26/01/2025 | Paulo Henrique | 26/01/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 26/01/2025 |
     | Inspeção da entrega da apresentação do projeto etapa 7 do Grupo + 1 | 27/01/2025 | Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 27/01/2025 | Rodrigo Wendrel | 27/01/2025 |
     | Correção pós-apresentação | 28/01/2025 - 29/01/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 28/01/2025 - 29/01/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | Não há entrega |
 
@@ -371,7 +371,7 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
     | --------- | -------------------------- | ----------- | ------- | --------- | --------------- |
     | Verificação dos artefatos | 27/01/2025 - 30/01/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 30/01/2025 | Weverton Rodrigues, Rodrigo Wendrel | 03/02/2025 |
     | Gravação da apresentação | 01/02/2025 - 02/02/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 02/02/2025 | Paulo Henrique| 03/02/2025 |
-    | Ediçao da gravação | 02/02/2025 | Paulo Henrique | 02/02/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 03/02/2025 |
+    | Edição da gravação | 02/02/2025 | Paulo Henrique | 02/02/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 03/02/2025 |
     | Cronograma executado | 02/02/2025 | Necivaldo Amaral | 02/02/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 03/02/2025 |
     | Correção pós-apresentação | 05/02/2025 - 06/02/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 05/02/2025 - 06/02/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | Não há entrega |
 
@@ -386,7 +386,7 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
     | --------- | -------------------------- | ----------- | ------- | --------- | --------------- |
     | Desenvolvimento do projeto final | 03/02/2025 - 07/02/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 07/02/2025 | Rodrigo Wendrel, Pedro Luiz | 10/02/2025 |
     | Gravação da apresentação | 08/02/2025 - 09/02/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 09/02/2025 | Paulo Henrique | 10/02/2025 |
-    | Ediçao da gravação | 09/02/2025 | Paulo Henrique | 09/02/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 10/02/2025 |
+    | Edição da gravação | 09/02/2025 | Paulo Henrique | 09/02/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 10/02/2025 |
     | Cronograma executado | 09/02/2025 | Weverton Rodrigues | 09/02/2025 | Paulo Henrique, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues | 10/02/2025 |
 
     <p style={{ textAlign: 'center', fontSize: '15px' }}><b>Autor(es):</b> [Weverton Rodrigues](https://github.com/vevetin)</p>
@@ -397,11 +397,11 @@ Dessa forma, há a separação entre os cronogramas planejados representados pel
 
 ### Resultados
 
-De modo geral, cada etapa foi executada dentro dos prazos de entrega estabelecidos. Porém, mesmo respeitando de cada etapa, houveram pequenos atrasos na execução de algumas atividades, mas que não comprometeram o desenvolvimento do projeto. Além disso, como o cronograma planejado foi previamente elaborado na fase de planejamento do projeto e início da disciplina, alguns artefatos elaborados posteriormente não estão presentes no cronograma planejado, mas estão no cronograma executado. Isso ocorreu devido a falta de detalhamento de algumas atividades no planejamento inicial, o que foi corrigido ao longo do desenvolvimento do projeto.
+De modo geral, cada etapa foi executada dentro dos prazos de entrega estabelecidos. Porém, mesmo respeitando o prazo de cada etapa, houve pequenos atrasos na execução de algumas atividades, sem comprometer o desenvolvimento do projeto. Além disso, como o cronograma planejado foi previamente elaborado na fase de planejamento do projeto e início da disciplina, alguns artefatos elaborados posteriormente não estão presentes no cronograma planejado, mas constam no cronograma executado. Isso ocorreu devido à falta de detalhamento de algumas atividades no planejamento inicial, o que foi corrigido ao longo do desenvolvimento do projeto.
 
 ## 4. Execução do Projeto
 
-Como mostrado no tópico [2. Ciclo de Vida Utilizado no Projeto](#2-ciclo-de-vida-utilizado-no-projeto), o projeto foi desenvolviddo seguindo o ciclo de vida de Mayhew. Cada fase do ciclo de vida foi devidamente documentada e executada, conforme descrito a seguir dividido em sub-tópicos.
+Como mostrado no tópico [2. Ciclo de Vida Utilizado no Projeto](#2-ciclo-de-vida-utilizado-no-projeto), o projeto foi desenvolvido seguindo o ciclo de vida de Mayhew. Cada fase do ciclo de vida foi devidamente documentada e executada, conforme descrito nos subtópicos a seguir.
 
 ### Análise de Requisitos
 
@@ -419,30 +419,30 @@ Nessa fase são definidas as metas de usabilidade com base no perfil dos usuári
 
 ### Design, Avaliação e Desenvolvimento
 
-Essa tem por objetivo conceber uma solução de IHC que atenda às metas de usabilidade estabelecidas na fase anterior. Esse processo propõe projetar a solução de IHC em três níveis de detalhes. Essa fase ocorre em três níveis: design conceitual, prototipação de média-fidelidade e prototipação de alta-fidelidade. Em cada nível foram produzidos os seguintes artefatos:
+Essa fase tem por objetivo conceber uma solução de IHC que atenda às metas de usabilidade estabelecidas na fase anterior, projetando a interface em três níveis de detalhe: design conceitual (Nível 1), padrões de tela e prototipação de baixa fidelidade em papel (Nível 2) e projeto detalhado com prototipação de alta fidelidade (Nível 3). Em cada nível foram produzidos os seguintes artefatos:
 
 #### Nível 1: Design Conceitual
 
-Nesse nível é realizada a reegenharia do trabalho, repensando a execução das tarefas para alcançar os objetivos dos usuários, elaborar alternativas de solução do modelo conceitual, elaborar avaliações e avaliar os modelos conceituais.
+Nesse nível é realizada a reengenharia do trabalho, repensando a execução das tarefas para alcançar os objetivos dos usuários, elaborando alternativas de solução do modelo conceitual e avaliando os modelos conceituais.
 
 - [Storyboard](./design-avaliacao-desenvolvimento/nivel01/Storyboard/storyboards.md)
 - [Planejamento da Avaliação do Storyboard](./design-avaliacao-desenvolvimento/nivel01/Storyboard/planejamentoAvaliacaoStoryboard.md)
-- [Planejameto do Relato dos Resultados da Avaliação do Storyboard](./design-avaliacao-desenvolvimento/nivel01/Storyboard/planejamentoRelatoStoryboard.md)
+- [Planejamento do Relato dos Resultados da Avaliação do Storyboard](./design-avaliacao-desenvolvimento/nivel01/Storyboard/planejamentoRelatoStoryboard.md)
 - [Relato dos Resultados do Storyboard](./design-avaliacao-desenvolvimento/nivel01/Storyboard/relatoStoryboard.md)
 - [Planejamento da Avaliação da Análise de Tarefas](./design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/planejamentoAvaliacaoAnaliseDeTarefas.md)
 - [Planejamento do Relato dos Resultados da Avaliação da Análise de Tarefas](./design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/planejamentoRelatoAnaliseDeTarefas.md)
 - [Relato dos Resultados da Análise de Tarefas](./design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/relatoAnaliseDeTarefas.md)
 
-#### Nível 2: Prototipação de baixa-fidelidade
+#### Nível 2: Prototipação de baixa fidelidade (Protótipos de Papel)
 
-Nesse nível os padrões de IHC são estabelecidos para o projeto, elaborando protótipos de papel com esses padrões e avaliá-los.
+Nesse nível os padrões de IHC são estabelecidos para o projeto, elaborando protótipos de papel com esses padrões e avaliando-os com usuários.
 
 - [Protótipos de Papel](./design-avaliacao-desenvolvimento/nivel02/prototipoDePapel.md)
 - [Planejamento da Avaliação do Protótipo de Papel](./design-avaliacao-desenvolvimento/nivel02/planejamentoAvaliacaoPrototipoDePapel.md)
 - [Planejamento do Relato dos Resultados da Avaliação do Protótipo de Papel](./design-avaliacao-desenvolvimento/nivel02/planejamentoRelatoPrototipoDePapel.md)
 - [Relato dos Resultados do Protótipo de Papel](./design-avaliacao-desenvolvimento/nivel02/relatoPrototipoDePapel.md)
 
-#### Nível 3: Protipação de alta-fidelidade
+#### Nível 3: Prototipação de alta fidelidade
 
 Nesse nível, é realizado o projeto detalhado da interface, com alta fidelidade, para ser implementado. Durante o desenvolvimento do sistema, a interface deve ser avaliada com a participação dos usuários.
 
@@ -453,59 +453,53 @@ Nesse nível, é realizado o projeto detalhado da interface, com alta fidelidade
 
 ## 5. Resultados Alcançados
 
-  
-### Impacto do projeto:
 ### Melhorias Identificadas
-### Acessibilidade e Usabilidade
+
+#### Acessibilidade e Usabilidade
 - O Guia de Estilo destaca oportunidades de melhoria em acessibilidade e usabilidade, focando em usuários com pouca familiaridade tecnológica ou necessidades especiais.
 - A análise do site da Prefeitura de Nova Iorque identificou pontos fortes e limitações na interface, servindo como base para melhorias.
 
-### Eficiência e Clareza
+#### Eficiência e Clareza
 - A análise de tarefas revelou que a falta de organização do site prejudica a eficiência, exigindo esforço adicional dos usuários para realizar tarefas.
-- Reorganização do site para que as informações sejam claras e acessíveis é essencial.
+- A reorganização do site para que as informações sejam claras e acessíveis mostrou-se essencial.
 
-### Otimização de Tarefas
-- A tabela de Análise HTA exemplifica problemas e recomendações para acessar informações de licitações.
-- Melhorar o algoritmo de busca.
+#### Otimização de Tarefas
+- A tabela de Análise HTA exemplifica problemas e recomendações para acessar informações de licitações, além de evidenciar a necessidade de corrigir e aprimorar o mecanismo de busca.
 
-## Insights sobre o Comportamento dos Usuários
+### Insights sobre o Comportamento dos Usuários
 
-### Tráfego Orgânico
-- A análise de tráfego do Semrush indicou aproximadamente **891 acessos mensais** ao site da Prefeitura de Nova Iorque, evidenciando a necessidade de melhorar a usabilidade e interação.
+#### Tráfego Orgânico
+- A análise de tráfego do Semrush indicou aproximadamente **891 acessos mensais** ao site da Prefeitura de Nova Iorque, evidenciando a necessidade de melhorar a usabilidade e a interação.
 
-### Preferências de Design
+#### Preferências de Design
 - Avaliações de protótipos de papel e de alta fidelidade revelaram que os usuários preferem a navegação direta pela seção **"Mais Acessados"**, considerando-a mais eficiente e intuitiva.
 
-## Principais Problemas de IHC Solucionados
+### Principais Problemas de IHC Solucionados
 
-### Confusão na Interface
+#### Confusão na Interface
 - A avaliação do storyboard identificou elementos confusos, como a transição entre o usuário e o site da prefeitura e a falta de clareza sobre os filtros de busca.
 
-### Dificuldades de Acesso
-- Foram feitas recomendações para simplificar o acesso e melhorar a busca.
+#### Dificuldades de Acesso
+- Foram feitas recomendações para simplificar o acesso, substituir o carrossel da página inicial por links estáticos em destaque e melhorar a busca.
 
-### Problemas de Usabilidade
-- A avaliação heurística dos protótipos de alta fidelidade identificou violações de **heurísticas de Nielsen**, como a falta de consistência e padronização.
+#### Problemas de Usabilidade
+- As avaliações dos protótipos de alta fidelidade identificaram oportunidades de melhoria em consistência, padronização, contraste e seleção em mapas/filtros.
 
-## Alinhamento com os Objetivos Iniciais
+### Alinhamento com os Objetivos Iniciais
 
-### Design Centrado no Usuário
+#### Design Centrado no Usuário
 - O projeto utilizou **análise de tarefas e cenários** para entender as necessidades, objetivos e dificuldades dos usuários, criando interfaces mais intuitivas e eficientes.
 
-### Avaliação Contínua
+#### Avaliação Contínua
 - O projeto adotou o framework **DECIDE** para planejar e executar avaliações de IHC em diferentes etapas do desenvolvimento, desde **storyboards até protótipos de alta fidelidade**.
-- As avaliações utilizaram métodos como **entrevistas semiestruturadas** e **avaliação heurística** para coletar feedback detalhado e qualitativo.
+- As avaliações utilizaram métodos como **entrevistas semiestruturadas**, **testes de usabilidade** e **avaliação heurística** para coletar feedback qualitativo e quantitativo.
 
-### Iteração e Melhoria
+#### Iteração e Melhoria
 - Os resultados das avaliações foram utilizados para **identificar problemas de usabilidade** e propor melhorias no sistema.
 - O planejamento do reprojeto do sistema é essencial para validar o artefato junto aos usuários reais.
 
-### Metas de Usabilidade
-- O projeto definiu e avaliou metas de usabilidade, priorizando:
-  - **Aprendizagem**
-  - **Eficiência**
-  - **Segurança**
-  - **Utilidade** do site.
+#### Metas de Usabilidade
+- O projeto definiu e avaliou metas de usabilidade, priorizando **Aprendizagem**, **Eficiência**, **Segurança** e **Utilidade** do site.
 - A simulação do comportamento dos usuários permitiu avaliar como cada meta estava sendo incorporada ao site.
 
 ---
@@ -538,7 +532,7 @@ Em resumo, o projeto conseguiu:
 | Análise de Requisitos | 	Planilhas Google | Criação de gráficos com os dados levantados através de formulário |  
 | Análise de Requisitos | 		This Person Does Not Exist | Geração de imagens de pessoas fictícias para uso sem comprometer a privacidade de indivíduos reais. Usado na criação de Personas |  
 | Análise de Requisitos | Draw.io | Elaboração de diagramas. Usado no projeto para criação de diagramas HTA e GOMS |  
-| Análise de Requisitos ii | Figma | Desenvolvimento dos protótipos de baixa e alta fidelidade. Usado na análise de requisitos ii para criação de guia de estilo|  
+| Análise de Requisitos II | Figma | Desenvolvimento dos protótipos de baixa e alta fidelidade. Usado na análise de requisitos ii para criação de guia de estilo|  
 | Design, Avaliação e Desenvolvimento Nível 3 | Figma | Desenvolvimento dos protótipos de baixa e alta fidelidade. Usado no nível 3 para design de protótipo de alta fidelidade|  
 | Design, Avaliação e Desenvolvimento Nível 3 | 	Planilhas Google | Criação de gráficos com os dados dos relatos| 
 
@@ -547,18 +541,18 @@ Em resumo, o projeto conseguiu:
 ## 7. Técnicas Utilizadas e Participantes
 | Técnica | Artefatos Relacionados | Participante(s) |
 |---|---|---|
-| Framework DECIDE | Planejamento da Avaliação dos Artefatos [Storyboard](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/planejamentoAvaliacaoStoryboard.md), [Análise de Tarefas](../docs/design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/planejamentoAvaliacaoAnaliseDeTarefas.md), [Protótipos de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/planejamentoAvaliacaoPrototipoDePapel.md) e [Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/planejamentoAvaliacaoPrototipoAltaFidelidade.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |
-| Avaliação Heurística | [Sites Avaliados](../docs/planejamento/sitesAvaliados.md) e Relato dos Resultados dos Artefatos [Storyboard](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/relatoStoryboard.md), [Análise de Tarefas](../docs/design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/relatoAnaliseDeTarefas.md), [Protótipos de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/relatoPrototipoDePapel.md) e [Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/relatoPrototipoAltaFidelidade.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |
-| Análise de Tarefas (CMN-GOMS e HTA) | [Análise de Tarefas](../docs/analise-de-requisitos/analiseTarefas.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh),  [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |
-| Entrevista Semiestruturada | Planejamento da Avaliação dos Artefatos [Storyboard](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/planejamentoAvaliacaoStoryboard.md), [Análise de Tarefas](../docs/design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/planejamentoAvaliacaoAnaliseDeTarefas.md), [Protótipos de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/planejamentoAvaliacaoPrototipoDePapel.md) e [Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/planejamentoAvaliacaoPrototipoAltaFidelidade.md) e Relato dos Resultados dos Artefatos [Storyboard](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/relatoStoryboard.md), [Análise de Tarefas](../docs/design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/relatoAnaliseDeTarefas.md), [Protótipos de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/relatoPrototipoDePapel.md) e [Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/relatoPrototipoAltaFidelidade.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |
+| Framework DECIDE | Planejamento da Avaliação dos Artefatos [Storyboard](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/planejamentoAvaliacaoStoryboard.md), [Análise de Tarefas](../docs/design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/planejamentoAvaliacaoAnaliseDeTarefas.md), [Protótipos de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/planejamentoAvaliacaoPrototipoDePapel.md) e [Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/planejamentoAvaliacaoPrototipoAltaFidelidade.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |
+| Avaliação Heurística | [Sites Avaliados](../docs/planejamento/sitesAvaliados.md) e Relato dos Resultados dos Artefatos [Storyboard](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/relatoStoryboard.md), [Análise de Tarefas](../docs/design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/relatoAnaliseDeTarefas.md), [Protótipos de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/relatoPrototipoDePapel.md) e [Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/relatoPrototipoAltaFidelidade.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |
+| Análise de Tarefas (CMN-GOMS e HTA) | [Análise de Tarefas](../docs/analise-de-requisitos/analiseTarefas.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh),  [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |
+| Entrevista Semiestruturada | Planejamento da Avaliação dos Artefatos [Storyboard](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/planejamentoAvaliacaoStoryboard.md), [Análise de Tarefas](../docs/design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/planejamentoAvaliacaoAnaliseDeTarefas.md), [Protótipos de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/planejamentoAvaliacaoPrototipoDePapel.md) e [Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/planejamentoAvaliacaoPrototipoAltaFidelidade.md) e Relato dos Resultados dos Artefatos [Storyboard](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/relatoStoryboard.md), [Análise de Tarefas](../docs/design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/relatoAnaliseDeTarefas.md), [Protótipos de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/relatoPrototipoDePapel.md) e [Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/relatoPrototipoAltaFidelidade.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |
 | Questionários | [Perfil de Usuário](../docs/analise-de-requisitos/perfilDeUsuario.md) | [Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin) |
 | Análise Documental | [Perfil de Usuário](../docs/analise-de-requisitos/perfilDeUsuario.md) | [Weverton Rodrigues](https://github.com/vevetin) |
-| Cenários | [Cenários](../docs/analise-de-requisitos/cenarios.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh),  [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  |
+| Cenários | [Cenários](../docs/analise-de-requisitos/cenarios.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh),  [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  |
 | Personas | [Personas](../docs/analise-de-requisitos/personas.md) | [Necivaldo Amaral](https://github.com/junioramaral22) e  [Pedro Luiz](https://github.com/pedroluizfo) |
-| Prototipação em Papel | [Protótipos de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/prototipoDePapel.md) e [Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/prototipoDeAltaFidelidade.md)  |  [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh),  [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  |
-| Prototipação em Alta Fidelidade |[Guia de Estilo](../docs/analise-de-requisitosII/guiaDeEstilo.md), [Princípios Gerais](../docs/analise-de-requisitosII/principiosGerais.md), [Metas de Usabilidade](../docs/analise-de-requisitosII/metasUsabilidade.md) e [Prototipação de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/prototipoDeAltaFidelidade.md)  |  [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  |
-| Teste de Usabilidade | [Planejamento da Avaliação dos Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/planejamentoAvaliacaoPrototipoAltaFidelidade.md) e [Relato dos Resultados dos Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/relatoPrototipoAltaFidelidade.md) |  [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  |
-| Verificação dos Artefatos | [Verificações](./category/verificações) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh),  [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  |
+| Prototipação em Papel | [Protótipos de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/prototipoDePapel.md) e [Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/prototipoDeAltaFidelidade.md)  |  [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh),  [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  |
+| Prototipação em Alta Fidelidade |[Guia de Estilo](../docs/analise-de-requisitosII/guiaDeEstilo.md), [Princípios Gerais](../docs/analise-de-requisitosII/principiosGerais.md), [Metas de Usabilidade](../docs/analise-de-requisitosII/metasUsabilidade.md) e [Prototipação de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/prototipoDeAltaFidelidade.md)  |  [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  |
+| Teste de Usabilidade | [Planejamento da Avaliação dos Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/planejamentoAvaliacaoPrototipoAltaFidelidade.md) e [Relato dos Resultados dos Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/relatoPrototipoAltaFidelidade.md) |  [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  |
+| Verificação dos Artefatos | [Verificações](./category/verificações) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh),  [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  |
 
 ## 8. Artefatos Criados e Revisores
 
@@ -566,41 +560,41 @@ Ao longo do projeto, diversos artefatos foram produzidos para documentar as etap
 
 | Etapa | Artefato | Autor(es) | Revisor(es) |
 |---|---|---|---|
-| Planejamento | [Cronograma](../docs/planejamento/cronograma.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  |
-| Planejamento | [Heatmap](../docs/planejamento/heatmap.md) | [Paulo Henrique](https://github.com/paulomh) | [Necivaldo Amaral](https://github.com/junioramaral22), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |
-| Planejamento | [Ferramentas](../docs/planejamento/ferramentas.md) | [Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  |
-| Planejamento | [Processo de Design](../docs/planejamento/processosDeDesign.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh),[Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |
+| Planejamento | [Cronograma](../docs/planejamento/cronograma.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  |
+| Planejamento | [Heatmap](../docs/planejamento/heatmap.md) | [Paulo Henrique](https://github.com/paulomh) | [Necivaldo Amaral](https://github.com/junioramaral22), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |
+| Planejamento | [Ferramentas](../docs/planejamento/ferramentas.md) | [Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  |
+| Planejamento | [Processo de Design](../docs/planejamento/processosDeDesign.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh),[Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |
 | Planejamento | [Sites avaliados](../docs/planejamento/sitesAvaliados.md) | [Weverton Rodrigues](https://github.com/vevetin) | [Paulo Henrique](https://github.com/paulomh) |
 | Planejamento | [Site Selecionado](../docs/planejamento/siteSelecionado.md) | [Weverton Rodrigues](https://github.com/vevetin) | [Necivaldo Amaral](https://github.com/junioramaral22) e [Paulo Henrique](https://github.com/paulomh) |
 | Planejamento | [Metodologia](../docs/planejamento/metodologia.md) | [Pedro Luiz](https://github.com/pedroluizfo) | [Weverton Rodrigues](https://github.com/vevetin) |
-| Análise de Requisitos I | [Aspectos Éticos](../docs/analise-de-requisitos/aspectosEticos.md) | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel) | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel) |
+| Análise de Requisitos I | [Aspectos Éticos](../docs/analise-de-requisitos/aspectosEticos.md) | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel) | [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel) |
 | Análise de Requisitos I | [Perfil de Usuário](../docs/analise-de-requisitos/perfilDeUsuario.md) | [Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin) | [Pedro Luiz](https://github.com/pedroluizfo) |
 | Análise de Requisitos I | [Personas](../docs/analise-de-requisitos/personas.md) | [Necivaldo Amaral](https://github.com/junioramaral22) e [Pedro Luiz](https://github.com/pedroluizfo) | [Paulo Henrique](https://github.com/paulomh) |
-| Análise de Requisitos I | [Cenários](../docs/analise-de-requisitos/cenarios.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  | [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |
-| Análise de Requisitos I | [Análise de Tarefas](../docs/analise-de-requisitos/analiseTarefas.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo) e [Weverton Rodrigues](https://github.com/vevetin) |
+| Análise de Requisitos I | [Cenários](../docs/analise-de-requisitos/cenarios.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)  | [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |
+| Análise de Requisitos I | [Análise de Tarefas](../docs/analise-de-requisitos/analiseTarefas.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo) e [Weverton Rodrigues](https://github.com/vevetin) |
 | Análise de Requisitos II | [Princípios Gerais](../docs/analise-de-requisitosII/principiosGerais.md) | [Necivaldo Amaral](https://github.com/junioramaral22) | [Weverton Rodrigues](https://github.com/vevetin) |
 | Análise de Requisitos II | [Metas de Usabilidade](../docs/analise-de-requisitosII/metasUsabilidade.md) | [Paulo Henrique](https://github.com/paulomh) | [Pedro Luiz](https://github.com/pedroluizfo) e [Weverton Rodrigues](https://github.com/vevetin) |
 | Análise de Requisitos II | [Características da Plataforma](../docs/analise-de-requisitosII/caracteristicasPlataforma.md) | [Paulo Henrique](https://github.com/paulomh) e [Pedro Luiz](https://github.com/pedroluizfo) | [Necivaldo Amaral](https://github.com/junioramaral22) |
-| Análise de Requisitos II | [Guia de Estilo](../docs/analise-de-requisitosII/guiaDeEstilo.md) | [Weverton Rodrigues](https://github.com/vevetin) e [Rodrigo Ferreira](https://github.com/rodwendrel) | [Paulo Henrique](https://github.com/paulomh) e [Pedro Luiz](https://github.com/pedroluizfo) |
-| Design, Avaliação e Desenvolvimento(Nível 1) | [Storyboards](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/storyboards.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo) e [Weverton Rodrigues](https://github.com/vevetin) |
-| Design, Avaliação e Desenvolvimento(Nível 1) | [Planejamento da Avaliação do Storyboard](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/planejamentoAvaliacaoStoryboard.md) |[Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel) |
-| Design, Avaliação e Desenvolvimento(Nível 1) | [Planejamento do Relato dos Resultados da Avaliação do Storyboard](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/planejamentoRelatoStoryboard.md) |[Necivaldo Amaral](https://github.com/junioramaral22) e [Pedro Luiz](https://github.com/pedroluizfo) | [Rodrigo Ferreira](https://github.com/rodwendrel) |
-| Design, Avaliação e Desenvolvimento(Nível 1) | [Relato dos Resultados dos Storyboards](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/relatoStoryboard.md) |[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |[Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|
-| Design, Avaliação e Desenvolvimento(Nível 1) | [Planejamento da Avaliação da Análise de Tarefas](../docs/design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/planejamentoAvaliacaoAnaliseDeTarefas.md) |[Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin)|[Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel)|
-| Design, Avaliação e Desenvolvimento(Nível 1) | [Planejamento do Relato dos Resultados da Avaliação da Análise de Tarefas](../docs/design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/planejamentoRelatoAnaliseDeTarefas.md) |[Rodrigo Ferreira](https://github.com/rodwendrel)|[Weverton Rodrigues](https://github.com/vevetin)|
-| Design, Avaliação e Desenvolvimento(Nível 1) | [Relato dos Resultados das Análises de Tarefas](../docs/design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/relatoAnaliseDeTarefas.md) |[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|[Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|
-| Design, Avaliação e Desenvolvimento(Nível 2) | [Protótipos de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/prototipoDePapel.md) |[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)| [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|
-| Design, Avaliação e Desenvolvimento(Nível 2) | [Planejamento da Avaliação do Protótipo de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/planejamentoAvaliacaoPrototipoDePapel.md) |[Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|[Paulo Henrique](https://github.com/paulomh)|
-| Design, Avaliação e Desenvolvimento(Nível 2) | [Planejamento do Relato dos Resultados da Avaliação do Protótipo de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/planejamentoRelatoPrototipoDePapel.md) |[Rodrigo Ferreira](https://github.com/rodwendrel)|[Paulo Henrique](https://github.com/paulomh)|
-| Design, Avaliação e Desenvolvimento(Nível 2) | [Relato dos Resultados dos Protótipos de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/relatoPrototipoDePapel.md) |[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin)|
-| Design, Avaliação e Desenvolvimento(Nível 3) | [Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/prototipoDeAltaFidelidade.md) |[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel)|
-| Design, Avaliação e Desenvolvimento(Nível 3) | [Planejamento da Avaliação dos Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/planejamentoAvaliacaoPrototipoAltaFidelidade.md) |[Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel)|[Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel)|
+| Análise de Requisitos II | [Guia de Estilo](../docs/analise-de-requisitosII/guiaDeEstilo.md) | [Weverton Rodrigues](https://github.com/vevetin) e [Rodrigo Wendrel](https://github.com/rodwendrel) | [Paulo Henrique](https://github.com/paulomh) e [Pedro Luiz](https://github.com/pedroluizfo) |
+| Design, Avaliação e Desenvolvimento(Nível 1) | [Storyboards](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/storyboards.md) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo) e [Weverton Rodrigues](https://github.com/vevetin) |
+| Design, Avaliação e Desenvolvimento(Nível 1) | [Planejamento da Avaliação do Storyboard](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/planejamentoAvaliacaoStoryboard.md) |[Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin) | [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel) |
+| Design, Avaliação e Desenvolvimento(Nível 1) | [Planejamento do Relato dos Resultados da Avaliação do Storyboard](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/planejamentoRelatoStoryboard.md) |[Necivaldo Amaral](https://github.com/junioramaral22) e [Pedro Luiz](https://github.com/pedroluizfo) | [Rodrigo Wendrel](https://github.com/rodwendrel) |
+| Design, Avaliação e Desenvolvimento(Nível 1) | [Relato dos Resultados dos Storyboards](../docs/design-avaliacao-desenvolvimento/nivel01/Storyboard/relatoStoryboard.md) |[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin) |[Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|
+| Design, Avaliação e Desenvolvimento(Nível 1) | [Planejamento da Avaliação da Análise de Tarefas](../docs/design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/planejamentoAvaliacaoAnaliseDeTarefas.md) |[Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin)|[Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel)|
+| Design, Avaliação e Desenvolvimento(Nível 1) | [Planejamento do Relato dos Resultados da Avaliação da Análise de Tarefas](../docs/design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/planejamentoRelatoAnaliseDeTarefas.md) |[Rodrigo Wendrel](https://github.com/rodwendrel)|[Weverton Rodrigues](https://github.com/vevetin)|
+| Design, Avaliação e Desenvolvimento(Nível 1) | [Relato dos Resultados das Análises de Tarefas](../docs/design-avaliacao-desenvolvimento/nivel01/analise-de-tarefas/relatoAnaliseDeTarefas.md) |[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|[Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|
+| Design, Avaliação e Desenvolvimento(Nível 2) | [Protótipos de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/prototipoDePapel.md) |[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)| [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|
+| Design, Avaliação e Desenvolvimento(Nível 2) | [Planejamento da Avaliação do Protótipo de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/planejamentoAvaliacaoPrototipoDePapel.md) |[Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|[Paulo Henrique](https://github.com/paulomh)|
+| Design, Avaliação e Desenvolvimento(Nível 2) | [Planejamento do Relato dos Resultados da Avaliação do Protótipo de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/planejamentoRelatoPrototipoDePapel.md) |[Rodrigo Wendrel](https://github.com/rodwendrel)|[Paulo Henrique](https://github.com/paulomh)|
+| Design, Avaliação e Desenvolvimento(Nível 2) | [Relato dos Resultados dos Protótipos de Papel](../docs/design-avaliacao-desenvolvimento/nivel02/relatoPrototipoDePapel.md) |[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin)|
+| Design, Avaliação e Desenvolvimento(Nível 3) | [Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/prototipoDeAltaFidelidade.md) |[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel)|
+| Design, Avaliação e Desenvolvimento(Nível 3) | [Planejamento da Avaliação dos Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/planejamentoAvaliacaoPrototipoAltaFidelidade.md) |[Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel)|[Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel)|
 | Design, Avaliação e Desenvolvimento(Nível 3) | [Planejamento do Relato dos Resultados da Avaliação dos Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/planejamentoDoRelatoAvaliacaoPrototipoAltaFidelidade.md) |[Necivaldo Amaral](https://github.com/junioramaral22) e [Paulo Henrique](https://github.com/paulomh)|[Necivaldo Amaral](https://github.com/junioramaral22) e [Weverton Rodrigues](https://github.com/vevetin)|
-| Design, Avaliação e Desenvolvimento(Nível 3) | [Relato dos Resultados dos Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/relatoPrototipoAltaFidelidade.md) |[Paulo Henrique](https://github.com/paulomh), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin)|
-| Entrega Final |[Documento do Projeto Final da Disciplina de IHC](entregaFinal.md)|[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Ferreira](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|[Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin)|
+| Design, Avaliação e Desenvolvimento(Nível 3) | [Relato dos Resultados dos Protótipos de Alta Fidelidade](../docs/design-avaliacao-desenvolvimento/nivel03/relatoPrototipoAltaFidelidade.md) |[Paulo Henrique](https://github.com/paulomh), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin)|
+| Entrega Final |[Documento do Projeto Final da Disciplina de IHC](entregaFinal.md)|[Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh), [Rodrigo Wendrel](https://github.com/rodwendrel) e [Weverton Rodrigues](https://github.com/vevetin)|[Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin)|
 
 ## 9. Avaliação dos Protótipos
-Foram utilizados  três tipos de protótipo para cada nível da fase de Design, Avaliação e Desenvolvimento. Os integrantes do grupo executaram cada nível com sua devida prototipação e coleta de dados dos testes de cada protótipo através de entrevistas com usuários no perfil do projeto. As entregas foram as seguintes:
+Foi utilizado um tipo de protótipo para cada nível da fase de Design, Avaliação e Desenvolvimento (Storyboard no Nível 1, Protótipo de Papel no Nível 2 e Protótipo de Alta Fidelidade no Nível 3). Os integrantes do grupo executaram cada nível com sua devida prototipação e coleta de dados dos testes através de entrevistas com usuários no perfil do projeto. As entregas foram as seguintes:
 
 | Protótipo | Entrevistador(es) | Número de participantes |
 |---|----|---|
@@ -618,25 +612,25 @@ Foram utilizados  três tipos de protótipo para cada nível da fase de Design, 
 | [Protótipo de alta fidelidade - Emissão de Nota Fiscal de Serviço](./design-avaliacao-desenvolvimento/nivel03/relatoPrototipoAltaFidelidade.md#resultado-da-avaliação---envio-de-nota-fiscal) | [Necivaldo Amaral](https://github.com/junioramaral22) | 3 |
 
 ## 10. Verificação dos Artefatos
-As verificações de artefatos foram distribuídas entre o grupo onde todos criaram alguns itens de verificação e uniram nas entregas.
+As verificações de artefatos foram distribuídas entre o grupo, de modo que todos criaram itens de verificação e os reuniram nas entregas.
 
 | Artefato | Autor | Revisor |
 |---|---|---|
 | [Lista de Verificação Geral do Projeto](./category/verificação-geral-do-projeto) | [Paulo Henrique](https://github.com/paulomh) | [Weverton Rodrigues](https://github.com/vevetin) |
 | [Análise de Tarefas](./category/análise-de-tarefas-1) | [Weverton Rodrigues](https://github.com/vevetin) | [Necivaldo Amaral](https://github.com/junioramaral22) |
-| [Aspéctos Éticos](./category/aspectos-éticos) | [Paulo Henrique](https://github.com/paulomh) | [Rodrigo Wendrel](https://github.com/rodwendrel) |
+| [Aspectos Éticos](./category/aspectos-éticos) | [Paulo Henrique](https://github.com/paulomh) | [Rodrigo Wendrel](https://github.com/rodwendrel) |
 | [Características da Plataforma](./category/características-da-plataforma) | [Necivaldo Amaral](https://github.com/junioramaral22) | [Rodrigo Wendrel](https://github.com/rodwendrel) |
 | [Cenários](./category/cenários) | [Weverton Rodrigues](https://github.com/vevetin) | [Necivaldo Amaral](https://github.com/junioramaral22) |
 | [Metas de Usabilidade](./category/metas-de-usabilidade) | [Necivaldo Amaral](https://github.com/junioramaral22) | [Rodrigo Wendrel](https://github.com/rodwendrel) |
 | [Perfil de Usuário](./category/perfil-de-usuário) | [Rodrigo Wendrel](https://github.com/rodwendrel) | [Necivaldo Amaral](https://github.com/junioramaral22) | 
 | [Personas e Elenco](./category/personas-e-elenco) | [Paulo Henrique](https://github.com/paulomh) | [Rodrigo Wendrel](https://github.com/rodwendrel) |
-| [Principios Gerais](./category/princípios-gerais) | [Paulo Henrique](https://github.com/paulomh) | [Rodrigo Wendrel](https://github.com/rodwendrel) |
+| [Princípios Gerais](./category/princípios-gerais) | [Paulo Henrique](https://github.com/paulomh) | [Rodrigo Wendrel](https://github.com/rodwendrel) |
 | [Protótipo em Papel](./category/protótipo-em-papel) | [Paulo Henrique](https://github.com/paulomh) | [Rodrigo Wendrel](https://github.com/rodwendrel) |
 | [Storyboard](./category/storyboard-1) | [Rodrigo Wendrel](https://github.com/rodwendrel) | [Necivaldo Amaral](https://github.com/junioramaral22) | 
 | [Protótipo de Alta Fidelidade](./category/protótipo-de-alta-fidelidade) | [Necivaldo Amaral](https://github.com/junioramaral22) | [Rodrigo Wendrel](https://github.com/rodwendrel) |
 
 ## 11. Vídeos das Apresentações
-Todas as entregas tiveram suas apresentações gravadas e organizadas por etapas onde todos os membros apresentaram suas contribuições no projeto.
+Todas as entregas tiveram suas apresentações gravadas e organizadas por etapas, nas quais todos os membros participantes apresentaram suas contribuições no projeto.
 
 | Etapa | Link do vídeo | Participantes | 
 |---|---|---|
@@ -665,7 +659,8 @@ Todas as entregas tiveram suas apresentações gravadas e organizadas por etapas
 - Entregas semanais e prazos curtos para a realização das atividades;
 - Coordenar entrevistas com usuários para coleta de dados;
 - Compreender as etapas de desenvolvimento do projeto;
-- Fazer as listas de verificação dos artefatos.
+- Elaborar as listas de verificação dos artefatos;
+- Redução da equipe de 5 para 4 integrantes a partir da Etapa 6 (saída de Pedro Luiz), exigindo redistribuição de atividades e deixando o fluxo de Ouvidoria sem protótipo de alta fidelidade e sem avaliações registradas.
 
 ## Referências Bibliográficas
 
@@ -677,6 +672,6 @@ Todas as entregas tiveram suas apresentações gravadas e organizadas por etapas
 |:---:|:---:|---|---|:---:|---|
 | 1.0 | 06/02/2025 | [Weverton Rodrigues](https://github.com/vevetin)  | Criação do documento | 06/02/2025 | [Paulo Henrique](https://github.com/paulomh) |
 | 1.1 | 08/02/2025 | [Paulo Henrique](https://github.com/paulomh)  | Adicionado os tópicos 2, 3 e 4 | 08/02/2025 | [Weverton Rodrigues](https://github.com/vevetin) |
-| 1.2 | 09/02/2025 | [Weverton Rodrigues](https://github.com/vevetin)  | Adicionado os tópicos 7 e 8 | 10/02/2025 | [Rodrigo Ferreira](https://github.com/rodwendrel) |
-| 1.3 | 10/02/2025 | [Rodrigo Ferreira](https://github.com/rodwendrel)  | Adicionado os tópicos 9, 10, 11  | 10/02/2025 | [Necivaldo Amaral](https://github.com/junioramaral22) |
-| 1.4 | 10/02/2025 | [Necivaldo Amaral](https://github.com/junioramaral22)  | Adicionado os tópicos 5 e 6 | 10/02/2025 | [Rodrigo Ferreira](https://github.com/rodwendrel) |
+| 1.2 | 09/02/2025 | [Weverton Rodrigues](https://github.com/vevetin)  | Adicionado os tópicos 7 e 8 | 10/02/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel) |
+| 1.3 | 10/02/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel)  | Adicionado os tópicos 9, 10, 11  | 10/02/2025 | [Necivaldo Amaral](https://github.com/junioramaral22) |
+| 1.4 | 10/02/2025 | [Necivaldo Amaral](https://github.com/junioramaral22)  | Adicionado os tópicos 5 e 6 | 10/02/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel) |

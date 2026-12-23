@@ -36,7 +36,7 @@ O presente documento tem como objetivo apresentar a execução da verificação 
 
 Os resultados da avaliação foram satisfatórios, com exceção da questão 12, que necessita de mais detalhes no planejamento do reprojeto do sistema.
 
-## Video da Verificação
+## Vídeo da Verificação
 
 <center>
 

@@ -6,7 +6,7 @@ sidebar_position: 2
 
 ## Introdução
 
-O presente documento tem como objetivo apresentar o planejamento da verificação do artefato relacionado aos aspectos éticos do projeto.
+O presente documento tem como objetivo apresentar a execução da verificação do artefato relacionado aos aspectos éticos do projeto.
 
 ## Lista de Verificação
 
@@ -22,14 +22,14 @@ O presente documento tem como objetivo apresentar o planejamento da verificaçã
 | Aspectos Éticos | 6 - O termo de consentimento garante o anonimato dos participantes na divulgação dos dados coletados?  | Conforme | v1.0, 03/02/2025 - 12:04 | - |  - |
 | Aspectos Éticos | 7 - O termo de consentimento prevê a confidencialidade e privacidade dos dados coletados durante as eventuais entrevistas?        | Conforme | v1.0, 03/02/2025 - 12:04 | - | - |
 | Aspectos Éticos | 8 - Termo de consentimento possui um campo de assinatura que atesta a responsabilidade e comprometimento do pesquisador com a pesquisa?        | Conforme | v1.0, 03/02/2025 - 12:00 | -  | - |
-| Aspectos Éticos | 9 - Segue o modelo de exemplo de termo de consentimento disponiblizado pelo livro? | Sugestão de melhoria | v1.0, 03/02/2025 - 12:06  | Adicionar a referência do termo de consentimento do livro. | - |
+| Aspectos Éticos | 9 - Segue o modelo de exemplo de termo de consentimento disponibilizado pelo livro? | Sugestão de melhoria | v1.0, 03/02/2025 - 12:06  | Adicionar a referência do termo de consentimento do livro. | - |
 
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh) </p>
 
 ## Resultados
 
-Os resultados da verificação dos aspectos éticos do projeto foram satisfatórios, não sendo identificadas não conformidades. Apenas o item 9 foi sugerida uma melhoria, que consiste em adicionar a referência do termo de consentimento do livro.
+Os resultados da verificação dos aspectos éticos do projeto foram satisfatórios, não sendo identificadas não conformidades. Apenas no item 9 foi sugerida uma melhoria, que consiste em adicionar a referência do termo de consentimento do livro.
 
 ## Vídeo da Verificação
 
@@ -48,4 +48,4 @@ Os resultados da verificação dos aspectos éticos do projeto foram satisfatór
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 | 03/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 03/02/2025 | [Rodrigo Ferreira](https://github.com/rodwendrel)|
+| 1.0 | 03/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 03/02/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel)|

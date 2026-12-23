@@ -14,7 +14,7 @@ O presente documento tem como objetivo apresentar a Lista de Verificação (disp
 
 | O github pages possui: | Resposta  | Versão, Data e hora da avaliação  | Observação |
 |---|---|---|---|
-| 1 – O histórico de versão padronizado?  | Não | v1.0, 06/01/2025 - 20:52 | Dos artefatos dessa entrega, os relatos não tem histórico de versão e, até então, o planejamento da avaliação do protótipo de papel e planejamento do relato dos resultados não está funcionando corretamente. ![Falha ao carregar página](../assets/etapa5PlanejamentoFalho.png) |
+| 1 – O histórico de versão padronizado?  | Não | v1.0, 06/01/2025 - 20:52 | Dos artefatos dessa entrega, os relatos não têm histórico de versão e, até então, o planejamento da avaliação do protótipo de papel e planejamento do relato dos resultados não está funcionando corretamente. ![Falha ao carregar página](../assets/etapa5PlanejamentoFalho.png) |
 | 2 – O(s) autor(es) e o(s) revisor(es) para cada artefato?  | Não | v1.0, 06/01/2025 - 21:00 ||
 | 3 – Referências bibliográficas e/ou bibliografia em todos os artefatos?    | Não | v1.0, 06/01/2025 - 21:00 ||
 | 4 – As tabelas e imagens possuem legenda e fonte e elas são chamadas dentro do texto? | Não | v1.0, 06/01/2025 - 21:01 ||
@@ -44,7 +44,7 @@ Com relação aos artefatos dessa entrega (Entrega 05), não houve entrega de re
 ## Bibliografia
 > \- BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, 2022. Disponível em: https://leanpub.com/ihc-ux. Acesso em: 09 dez. 2024.
 
-> \- SALES, André. Plano de Ensino da disciplina Interação Humano Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+> \- SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
 
 ## Histórico de Versão
 ---

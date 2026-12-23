@@ -6,7 +6,7 @@ sidebar_position: 7
 
 ## Introdução
 
-Após a análise preliminar dos cinco sites, o grupo realizou uma reunião, onde cada membro apresentou o site que escolheu para avaliação e explicou suas razões. Em seguida, foi realizada uma votação para determinar qual site seria mais adequado para uma análise aprofundada em IHC. O site da Prefeitura Municipal de Nova Iorque (estado do Maranhão), foi selecionado devido aos desafios encontrados na avaliação preliminar, como questões de acessibilidade, padrões inconsistentes e usabilidade.
+Após a análise preliminar dos cinco sites, o grupo realizou uma reunião em que cada membro apresentou o site escolhido para avaliação e explicou suas razões. Em seguida, foi realizada uma votação para determinar qual site seria mais adequado para uma análise aprofundada em IHC. O site da Prefeitura Municipal de Nova Iorque (estado do Maranhão) foi selecionado devido aos desafios encontrados na avaliação preliminar, como questões de acessibilidade, padrões inconsistentes e usabilidade.
 
 ## Motivação de escolha
 
@@ -20,13 +20,13 @@ A seleção do site da Prefeitura Municipal de Nova Iorque baseou-se nos seguint
 
 - Necessidade de acessibilidade para atender a um público diversificado;
 
-- Site ainda não trabalhado na disciplina de Interação Humano Computador;
+- Site ainda não trabalhado na disciplina de Interação Humano-Computador;
 
-- Aplicativo pertencente ao governo ou a uma comunidade de software livre;
+- Site pertencente ao governo ou a uma comunidade de software livre;
 
 - Fácil acesso para a equipe;
 
-- Alinhamento com os interesses da disciplina;
+- Alinhamento com os interesses da disciplina.
 
 ## Bibliografia
 

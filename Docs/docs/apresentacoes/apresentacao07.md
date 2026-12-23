@@ -1,8 +1,12 @@
+---
+sidebar_position: 7
+---
+
 # Entrega 07
 
 ## Introdução
 
-O presente documento tem como objetivo disponibilizar o vídeo da sétima apresentação do projeto de Interação Humano Computador.
+O presente documento tem como objetivo disponibilizar o vídeo da sétima apresentação do projeto de Interação Humano-Computador.
 
 ## Vídeo da apresentação
 <center>

@@ -96,13 +96,13 @@ Os entrevistadores deverão garantir que os materiais estejam prontos com antece
 
 ## D - Decidir como lidar com as questões éticas
 
-Tendo como base o [termo de consentimento geral](../../analise-de-requisitos/aspectosEticos.md#termo-de-consentimento), os participantes serão informados sobre a natureza da avaliação, os objetivos da pesquisa, os procedimentos envolvidos, os riscos e benefícios, a garantia de anonimato e confidencialidade, e a liberdade de retirar o consentimento a qualquer momento. Dessa forma, o termo de consentimento será lido pelo entrevistador no início da gravação da entrevista. Além disso, será assegurado que os dados coletados serão utilizados apenas para fins de pesquisa e que a gravação dos participantes serão utilizadas apenas para propósito da pesquisa.
+Tendo como base o [termo de consentimento geral](../../analise-de-requisitos/aspectosEticos.md#termo-de-consentimento), os participantes serão informados sobre a natureza da avaliação, os objetivos da pesquisa, os procedimentos envolvidos, os riscos e benefícios, a garantia de anonimato e confidencialidade, e a liberdade de retirar o consentimento a qualquer momento. Dessa forma, o termo de consentimento será lido pelo entrevistador no início da gravação da entrevista. Além disso, será assegurado que os dados coletados serão utilizados apenas para fins de pesquisa e que a gravação dos participantes será utilizada apenas para esse propósito.
 
 ### Termo de Consentimento (Adaptado)
 
-Somos o Grupo 06 da que está participando do projeto do site da Prefeitura Municipal de Nova Iorque para a disciplina de Interação Humano-Computador, ministrada pelo Prof. André Barros de Sales na Faculdade de Ciências e Tecnologias em Engenharia da Universidade de Brasília (FCTE - UnB) no período de 2024.2. Nessa etapa do projeto, buscamos avaliar a qualidade de uso dos storyboards desenvolvidos para o site. Para decidir sobre o seu consentimento, é importante que você conheça as seguintes informações sobre a pesquisa:  <br/>
+Somos o Grupo 06, que está participando do projeto do site da Prefeitura Municipal de Nova Iorque para a disciplina de Interação Humano-Computador, ministrada pelo Prof. André Barros de Sales na Faculdade de Ciências e Tecnologias em Engenharia da Universidade de Brasília (FCTE - UnB) no período de 2024.2. Nessa etapa do projeto, buscamos avaliar a qualidade de uso dos protótipos de papel desenvolvidos para o site. Para decidir sobre o seu consentimento, é importante que você conheça as seguintes informações sobre a pesquisa:  <br/>
 - Os dados coletados durante a entrevista destinam-se estritamente a atividades de análise e desenvolvimento do
-site da Prefeitura Municiapl de Nova Iorque.
+site da Prefeitura Municipal de Nova Iorque.
 -  Nossa equipe tem o compromisso de divulgar os resultados de nossas pesquisas para o entrevistado. A divulgação
 desses resultados pauta-se no respeito à sua privacidade, e o anonimato dos participantes será preservado em
 quaisquer documentos que elaborarmos.
@@ -132,6 +132,8 @@ O teste piloto consiste em uma execução prévia da avaliação, com o objetivo
 
 ## Resultado do Teste Piloto
 
+O teste piloto foi conduzido presencialmente no Campus UnB Gama para validar o roteiro de entrevista, o manuseio das telas em papel e o enquadramento da gravação antes das entrevistas finais com os participantes. A gravação completa está disponível abaixo:
+
 <center>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/qa0d69OuENE?si=0rgp9llrHigdaCSA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </center>
@@ -149,5 +151,5 @@ O teste piloto consiste em uma execução prévia da avaliação, com o objetivo
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
 | 1.0 | 27/12/2024 | [Weverton Rodrigues](https://github.com/vevetin) | Criação do documento | 02/01/2025 | [Paulo Henrique](https://github.com/paulomh)  |
-| 1.1 | 05/01/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel) | Adição de um uma entrevista planejada | 05/01/2025 | [Paulo Henrique](https://github.com/paulomh)  |
+| 1.1 | 05/01/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel) | Adição de uma entrevista planejada | 05/01/2025 | [Paulo Henrique](https://github.com/paulomh)  |
 

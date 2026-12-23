@@ -4,8 +4,7 @@ sidebar_position: 2
 
 # Ata da reunião do dia 28/11/2024
 
-## <a>1. Data, Horário, Duração e Local</a>
-
+## 1. Data, Horário, Duração e Local
 As informações sobre data, horário, duração e local estão detalhadas a seguir:
 
 - **Data:** 28/11/2024
@@ -14,8 +13,7 @@ As informações sobre data, horário, duração e local estão detalhadas a seg
 - **Local:** Presencial, sala de aula
 
 
-## <a>2. Participantes</a>
-
+## 2. Participantes
 Segue abaixo na tabela 1 a relação de presença dos participantes.
 
 <center>
@@ -33,7 +31,7 @@ Segue abaixo na tabela 1 a relação de presença dos participantes.
 </center>
 
 
-## <a>3. Pontos de Discussão Importantes</a>
+## 3. Pontos de Discussão Importantes
 1. Andamento do Projeto
     - Discutiu-se o status atual das entregas das etapas 2 e 3 do projeto, analisando o progresso realizado e os prazos.
 
@@ -43,10 +41,10 @@ Foram levantadas dúvidas relacionadas:
     - Detalhamentos finais para a criação de personas e cenários;
     - Aspectos técnicos e conceituais da análise de tarefas, especificamente sua associação à criação de cenários;
 
-## <a>4. Decisões</a>
+## 4. Decisões
 1. Implementar ajustes no documento de perfil de usuário para atender aos critérios apresentados pelo professor;
 2. Estabelecer como prioridade a conclusão da criação das personas, considerando sua influência direta no desenvolvimento dos cenários e da análise de tarefas;
-3. Dar continuidade à produção dos artefados da etapa 3, com foco nos aspectos discutidos, assegurando que cada membro cumpra sua atividade conforme planejado.
+3. Dar continuidade à produção dos artefatos da etapa 3, com foco nos aspectos discutidos, assegurando que cada membro cumpra sua atividade conforme planejado.
 
 ## Histórico de Versão
 

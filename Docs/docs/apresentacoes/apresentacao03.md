@@ -1,8 +1,12 @@
+---
+sidebar_position: 3
+---
+
 # Entrega 03
 
 ## Introdução
 
-O presente documento tem como objetivo disponibilizar o vídeo da terceira apresentação do projeto de Interação Humano Computador.
+O presente documento tem como objetivo disponibilizar o vídeo da terceira apresentação do projeto de Interação Humano-Computador.
 
 ## Vídeo da apresentação
 <center>

@@ -6,7 +6,7 @@ sidebar_position: 1
 
 ## Introdução
 
-O planejamento da verificação  dos itens do desenvolvimento do projeto norteiam o avaliador para que os artefatos produzidos na etapa sejam verificados e sua qualidade seja mantida. Nesta fase, são verificados os artefatos produzidos ao longo do projeto, assegurando que atendam aos requisitos estabelecidos e estejam livres de defeitos. A verificação é essencial para identificar e corrigir problemas precocemente, evitando retrabalho.
+O planejamento da verificação dos itens do desenvolvimento do projeto norteia o avaliador para que os artefatos produzidos na etapa sejam verificados e sua qualidade seja mantida. Nesta fase, são verificados os artefatos produzidos ao longo do projeto, assegurando que atendam aos requisitos estabelecidos e estejam livres de defeitos. A verificação é essencial para identificar e corrigir problemas precocemente, evitando retrabalho.
 
 ## Objetivo
 
@@ -50,9 +50,9 @@ O objetivo deste documento é apresentar o planejamento da verificação dos ite
 | 16.6 – Vocabulário e padrões (Terminologia, Tipos de tela, Sequências de diálogos). |                     |                                   |                                |
 | 17 – O Guia de Estilo corresponde ao site avaliado?  |                     |                                   |                                |
 
-# Lista de Verificação (Itens Membros do Grupo)
+## Lista de Verificação (Itens Membros do Grupo)
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Itens do Desenvolvimento do Projeto (Membros)</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 2</b> - Itens do Desenvolvimento do Projeto (Membros)</p>
 
 | O github pages possui: | Resposta  | Versão, Data e hora da avaliação | Observação   | Autor(es)  |                               
 |----------------------- |-----------|----------------------------------|--------------|------------|    
@@ -70,14 +70,14 @@ O objetivo deste documento é apresentar o planejamento da verificação dos ite
 
 ## Bibliografia
 
-> \- SALES, André. Plano de Ensino da disciplina Interação Humano Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+> \- SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
 
 ## Histórico de Versão
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
 | 1.0 | 03/12/2024 | [Paulo Henrique](https://github.com/paulomh) | Criação do planejamento dos itens do desenvolvimento do projeto da etapa 03 | 03/12/2024 | [Weverton Rodrigues](https://github.com/vevetin) |
-| 1.1 | 03/12/2024 | [Pedro Luiz](https://github.com/pedroluizfo), [Weverton Rodrigues](https://github.com/vevetin)|Perguntas dos membros adicionadas e verificação da etapa 3 feita | 03/12/2024 | [Necivaldo Amaral](https://github.com/junioramaral22),[Rodrigo Wendrel](https://github.com/rodwendrel)   |
+| 1.1 | 03/12/2024 | [Pedro Luiz](https://github.com/pedroluizfo), [Weverton Rodrigues](https://github.com/vevetin)|Perguntas dos membros adicionadas e Criação do planejamento da verificação da etapa 03 | 03/12/2024 | [Necivaldo Amaral](https://github.com/junioramaral22),[Rodrigo Wendrel](https://github.com/rodwendrel)   |
 
 
 

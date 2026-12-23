@@ -6,7 +6,7 @@ sidebar_position: 3
 
 ## Introdução
 
-Execução dos artefatos do grupo feito pelo monitor da disciplina.
+Execução da verificação dos artefatos do grupo feita pelo monitor da disciplina.
 
 <p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Itens do Planejamento Geral do Projeto</p>
 
@@ -24,7 +24,7 @@ Execução dos artefatos do grupo feito pelo monitor da disciplina.
 
 ## Referências Bibliográficas
 
-> \- SALES, André. Plano de Ensino da disciplina Interação Humano Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+> \- SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
 
 ## Histórico de Versão
 ---

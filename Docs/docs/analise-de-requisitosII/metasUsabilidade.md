@@ -12,8 +12,8 @@ Este documento define critérios essenciais de usabilidade, que são fundamentai
 - <strong>Aprendizagem:</strong> referente à facilidade de aprendizado do sistema. O objetivo é que o usuário consiga aprender a utilizar o sistema rapidamente e se torne competente na realização das tarefas; 
 - <strong>Eficiência:</strong> forma como o sistema ajuda o usuário a realizar determinadas atividades de desejo do usuário. E se o caminho realizado para determinada atividade possui a menor quantidade de etapas possível;
 - <strong>Eficácia:</strong> capacidade do produto em desempenhar efetivamente as funções esperadas, ou seja, se ele é eficaz em cumprir o propósito para o qual foi projetado.
-- <strong>Memorização:</strong> é a capacidade do usuário de lembrar como se utiliza o sistema após já ter aprendido a usá-lo. Quando se tem um sistema que não requisitado com frequência é essecial que o usuário se lembre como utilizá-lo;
-- <strong>Segurança:</strong> diz respeito a proteção do usuário de condições perigosas e situações indesejáveis, por exemplo, prevenir que o usuário cometa erros graves e no caso do acontecimento, o sistema deve ter maneiras do usuário recuperar ou desfazer;
+- <strong>Memorização:</strong> é a capacidade do usuário de lembrar como se utiliza o sistema após já ter aprendido a usá-lo. Quando se tem um sistema que não é requisitado com frequência é essencial que o usuário se lembre como utilizá-lo;
+- <strong>Segurança:</strong> diz respeito à proteção do usuário de condições perigosas e situações indesejáveis, por exemplo, prevenir que o usuário cometa erros graves e no caso do acontecimento, o sistema deve ter maneiras de o usuário recuperar ou desfazer;
 - <strong>Utilidade:</strong> são as  medidas e funcionalidades concedidas ao usuário para realização da atividade de interesse.
 
 ## Metodologia
@@ -28,7 +28,7 @@ Além disso, durante a avaliação, cada meta possuirá uma <strong>pergunta cha
 
 <strong>Pergunta Chave:</strong> O site é fácil de aprender?
 
-<strong>Avaliação:</strong> De modo geral, o site possui um certo nível de dificuldade para ser aprendido. A navegação é contra intuitiva, tendo muitas informações na página inicial que não justificam uma tarefa específica. Além disso, também na página inicial, é utilizado um carousel que acaba ofuscando funcionalidades importantes do site, como acesso ao cidadão, como cidadão ou funcionário, e até mesmo avisos e licitações que se encontram ao final da página inicial. Assim, para que a meta de aprendizagem seja satisfeita, é necessário reorganizar os componentes do site de modo que fiquem visíveis e sejam autoexplicativos.
+<strong>Avaliação:</strong> De modo geral, o site possui um certo nível de dificuldade para ser aprendido. A navegação é contraintuitiva, tendo muitas informações na página inicial que não justificam uma tarefa específica. Além disso, também na página inicial, é utilizado um carousel que acaba ofuscando funcionalidades importantes do site, como acesso ao cidadão, como cidadão ou funcionário, e até mesmo avisos e licitações que se encontram ao final da página inicial. Assim, para que a meta de aprendizagem seja satisfeita, é necessário reorganizar os componentes do site de modo que fiquem visíveis e sejam autoexplicativos.
 
 <center>
 
@@ -62,7 +62,7 @@ Autor: [Paulo Henrique](https://github.com/paulomh) | Fonte: BRASIL. Prefeitura 
 
 <strong>Pergunta Chave:</strong> O usuário consegue recuperar-se de erros com facilidade?
 
-<strong>Avaliação:</strong> A segurança do site é considerada baixa, pois não há mecanismos de recuperação de erros. O site não possui uma seção de ajuda ou um FAQ que possa auxiliar o usuário em caso de dúvidas ou erros. Além disso, na página inicial, a barra de pesquisa não funciona, impedindo que o usuário consiga digitar o que deseja procurar. Para driblar esse problema, o usuário precisa clicar na tupla de pesquisa, que o redireciona para uma página de busca, sendo considerado um erro gravíssimo que impede a recuperação de erros. Para que essa meta seja satisfeita, é necessário implementar uma seção de ajuda e um FAQ, além de corrigir a barra de pesquisa e possíveis funcinalidades com problemas semelhantes.
+<strong>Avaliação:</strong> A segurança do site é considerada baixa, pois não há mecanismos de recuperação de erros. O site não possui uma seção de ajuda ou um FAQ que possa auxiliar o usuário em caso de dúvidas ou erros. Além disso, na página inicial, a barra de pesquisa não funciona, impedindo que o usuário consiga digitar o que deseja procurar. Para driblar esse problema, o usuário precisa clicar na lupa de pesquisa, que o redireciona para uma página de busca, sendo considerado um erro gravíssimo que impede a recuperação de erros. Para que essa meta seja satisfeita, é necessário implementar uma seção de ajuda e um FAQ, além de corrigir a barra de pesquisa e possíveis funcionalidades com problemas semelhantes.
 
 <center>
 
@@ -93,7 +93,7 @@ Autor: [Paulo Henrique](https://github.com/paulomh) | Fonte: BRASIL. Prefeitura 
 
 ## Conclusão
 
-É notório que o site da prefeitura municipal de Nova Iorque não satisfaz grande parte das metas de usabilidade de forma satisfatória. A forma como o site foi organizado que é o principal fator que prejudica a usabilidade do site. A falta de clareza e organização das informações, além de funcionalidades quebradas, prejudicam a experiência do usuário e a eficácia do site. Para que o site atenda às metas de usabilidade, é necessário reorganizar as informações e corrigir as funcionalidades quebradas, tornando o site mais claro e acessível para o usuário.
+É notório que o site da prefeitura municipal de Nova Iorque não satisfaz grande parte das metas de usabilidade de forma satisfatória. A forma como o site foi organizado, que é o principal fator que prejudica a usabilidade do site. A falta de clareza e organização das informações, além de funcionalidades quebradas, prejudicam a experiência do usuário e a eficácia do site. Para que o site atenda às metas de usabilidade, é necessário reorganizar as informações e corrigir as funcionalidades quebradas, tornando o site mais claro e acessível para o usuário.
 
 Assim, as metas que devem ser priorizadas, para que ele satisfaça minimamente a maioria das metas, no projeto são: aprendizagem, eficiência, segurança e utilidade. Essas metas são as que possuem uma implementação mais problemática e que devem ser priorizadas no projeto.
 
@@ -107,7 +107,7 @@ Assim, as metas que devem ser priorizadas, para que ele satisfaça minimamente a
 
 ## Bibliografia
 
-> NIELSEN, Jacob . Designing Web Usability: The Practice of Simplicity. Peachpit Press, 1a. edição, 1999.
+> NIELSEN, Jakob . Designing Web Usability: The Practice of Simplicity. Peachpit Press, 1a. edição, 1999.
 
 ## Histórico de Versão
 ---

@@ -36,7 +36,7 @@ Baseado no [diagrama HTA - Realizar Pedido no e-SIC](../../analise-de-requisitos
 
 </center>
 
-Na tela inicial, há duas formas de se acessar o e-SIC: por meio do "Mapa do Site" no canto superior direito ou pelo carrosel no qual se localiza a opção "Cidadão / e-SIC". Ao clicar na opção "Mapa do Site", uma pequena janela se abre com as opções de acesso ao e-SIC. 
+Na tela inicial, há duas formas de se acessar o e-SIC: por meio do "Mapa do Site" no canto superior direito ou pelo carrossel no qual se localiza a opção "Cidadão / e-SIC". Ao clicar na opção "Mapa do Site", uma pequena janela se abre com as opções de acesso ao e-SIC. 
 
 <center>
 
@@ -48,7 +48,7 @@ Na tela inicial, há duas formas de se acessar o e-SIC: por meio do "Mapa do Sit
 
 </center>
 <a id="figura03"></a>
-Ao passar o mouse sobre a opção "Cidadão / e-SIC" no carrosel, surgirá uma extensão com as opções de acesso ao e-SIC. 
+Ao passar o mouse sobre a opção "Cidadão / e-SIC" no carrossel, surgirá uma extensão com as opções de acesso ao e-SIC. 
 
 <center>
 
@@ -60,7 +60,7 @@ Ao passar o mouse sobre a opção "Cidadão / e-SIC" no carrosel, surgirá uma e
 
 </center>
 
-Ambas opções levam para a página do e-SIC. Nesta página, há a possibilidade de fazer um pedido ou consultar um pedido já realizado através de um protocolo. Além disso, há também informações úteis sobre onde fazer um pedido presencialmente, explicação da lei de acesso à informação, prazo de resposta por parte da prefeitura e uma tabela mostrando o os pedidos e eventuais respostas.
+Ambas opções levam para a página do e-SIC. Nesta página, há a possibilidade de fazer um pedido ou consultar um pedido já realizado através de um protocolo. Além disso, há também informações úteis sobre onde fazer um pedido presencialmente, explicação da lei de acesso à informação, prazo de resposta por parte da prefeitura e uma tabela mostrando os pedidos e eventuais respostas.
 
 <center>
 
@@ -86,7 +86,7 @@ Ao passar o mouse sobre a opção "Pedido de Informação", surgirá uma extens�
 
 #### Fluxo Alternativo - "Entrar"
 
-Ao clicar em "Entrar", o usuário será redirecionado para a página de login. Nela o usuárrio inserirá seu email e senha e clicará em "Login". Caso o usuário não tenha cadastro, ele poderá clicar em "Cadastrar" para ser redirecionado para a página de cadastro.
+Ao clicar em "Entrar", o usuário será redirecionado para a página de login. Nela o usuário inserirá seu email e senha e clicará em "Login". Caso o usuário não tenha cadastro, ele poderá clicar em "Cadastrar" para ser redirecionado para a página de cadastro.
 
 <center>
 
@@ -128,7 +128,7 @@ Após clicar em "Cadastrar", o usuário receberá uma confirmação de cadastro 
 
 #### Fluxo Alternativo - "Pedido Anônimo"
 
-Ao clicar em "Pedido Anônimo", o usuário será redirecionado para o formulário de pedido de forma anônima. Neste formulário, o usuário preencherá os campos de "Reside no Muncípio", "Sexo", "Escolaridade", "Faixa Etária", opcionais, "Resumo", "Detalhamento da Solicitação", obrigatórios e a "Unidade Desejada" que é opcional. Após preencher os campos, o usuário clicará em "Enviar".
+Ao clicar em "Pedido Anônimo", o usuário será redirecionado para o formulário de pedido de forma anônima. Neste formulário, o usuário preencherá os campos de "Reside no Município", "Sexo", "Escolaridade", "Faixa Etária", opcionais, "Resumo", "Detalhamento da Solicitação", obrigatórios e a "Unidade Desejada" que é opcional. Após preencher os campos, o usuário clicará em "Enviar".
 
 <center>
 
@@ -254,7 +254,7 @@ Após revisar todos os dados preenchidos:
 O usuário clica no botão "Enviar".
 Uma mensagem de confirmação é exibida com o código de acompanhamento gerado automaticamente.
 O código pode ser anotado para acompanhamento futuro.
-<p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 16</b> - Página da ouvidoria </p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 16</b> - Formulário e confirmação da ouvidoria </p>
     <center>
         ![PP0004](./assets/PP0004.jpg)
     </center>
@@ -266,7 +266,7 @@ Caso o usuário já tenha um código de acompanhamento, ele pode seguir o fluxo 
 Acessa a página de "Acompanhamento de Solicitações".
 Insere o código no campo apropriado e clica em "Buscar".
 Visualiza o status da solicitação.
-(Imagem: Página de acompanhamento com campo preenchido e status exibido)
+*(Nota: captura da página de acompanhamento não foi anexada na entrega original.)*
 Esse protótipo em papel visa facilitar a validação do design e a experiência do usuário em cada etapa do processo.
 
 ### Protótipo de Papel 4 - Busca por licitação fracassada
@@ -333,7 +333,7 @@ Na tela inicial, há duas formas de acessar as notas fiscais de serviço: por me
 
 </center>
 
-Ao passar o mouse por cima da opção NFS-E o usuario pode escolher entre as opções: 1. Emitir nota fiscal, 2. Consultar nota fiscal.
+Ao passar o mouse por cima da opção NFS-E o usuário pode escolher entre as opções: 1. Emitir nota fiscal, 2. Consultar nota fiscal.
 
 <center>
 
@@ -345,7 +345,7 @@ Ao passar o mouse por cima da opção NFS-E o usuario pode escolher entre as op�
 
 </center>
 
-Para realizar uma das funções da nota fiscal de serviço o usuario deve logar no sistema ou cadastrar-se. Logo após será redirecionado.
+Para realizar uma das funções da nota fiscal de serviço o usuário deve logar no sistema ou cadastrar-se. Logo após será redirecionado.
 
 <center>
 
@@ -369,7 +369,7 @@ Nessa tela o usuário poderá preencher as informações do formulário para a e
 
 </center>
 
-Após o envio do formulário é notificado ao usuário a emissão com possibilidade de impressão / salvar e dado a opção de retorno a tela inicial.
+Após o envio do formulário é notificada ao usuário a emissão com possibilidade de impressão / salvar e dada a opção de retorno à tela inicial.
 
 ## Bibliografia
 

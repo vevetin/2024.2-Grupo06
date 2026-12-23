@@ -10,7 +10,7 @@ A avaliação de IHC é uma atividade fundamental em qualquer processo de desenv
 
 ## Metodologia
 
-A metodologia adotada para a avaliação segue o modelo do framework DECIDE (Barbosa, 2021)<sup>[2](./planejamentoAvaliacaoStoryboard.md#referências-bibliográficas)</sup>, uma abordagem estruturada que organiza o processo de avaliação em seis etapas principais: (D) determinar os objetivos da avaliação, (E) explorar perguntas a serem respondidas, (C) escolher os métodos de avaliação, (I) identificar e administrar questões práticas, (D) decidir como lidar com questões éticas, e, por fim, (E) avaliar, interpretar e apresentar os dados. Essa metodologia permite um planejamento claro e detalhado, garantindo que a avaliação aborde tanto os aspectos de apropriação da tecnologia quanto a identificação de problemas de interação humano computador.
+A metodologia adotada para a avaliação segue o modelo do framework DECIDE (Barbosa, 2021)<sup>[2](./planejamentoAvaliacaoStoryboard.md#referências-bibliográficas)</sup>, uma abordagem estruturada que organiza o processo de avaliação em seis etapas principais: (D) determinar os objetivos da avaliação, (E) explorar perguntas a serem respondidas, (C) escolher os métodos de avaliação, (I) identificar e administrar questões práticas, (D) decidir como lidar com questões éticas, e, por fim, (E) avaliar, interpretar e apresentar os dados. Essa metodologia permite um planejamento claro e detalhado, garantindo que a avaliação aborde tanto os aspectos de apropriação da tecnologia quanto a identificação de problemas de interação humano-computador.
 
 ## D - Determinar os objetivos da avaliação de IHC
 
@@ -76,10 +76,10 @@ A avaliação será realizada conforme a tabela abaixo, com a definição dos re
 
 | Entrevistador | Entrevistado(a) | Horário Início | Horário Fim | Data | Local |
 |---|---|:---:|:---:|:---:|---|
-| [Necivaldo Amaral](https://github.com/junioramaral22) | 17:00 | 17:10 | Lago Sul | 31/12/2024 | Presencialmente |
+| [Necivaldo Amaral](https://github.com/junioramaral22) | Lucas de Souza | 17:00 | 17:10 | 31/12/2024 | Lago Sul (presencialmente) |
 | [Paulo Henrique](https://github.com/paulomh)| Igor Abreu | 10:00 | 10:10 | 19/12/2024 | Campus UnB Gama |
 | [Pedro Luiz](https://github.com/pedroluizfo) | A definir | A definir | A definir | 17/12/2024 - 09/01/2025 | Presencialmente | 
-| [Rodrigo Ferreira](https://github.com/rodwendrel) | Moyses Carvalho | 13:00 | 13:30 | 03/01/2025 | Biblioteca Nacional de Brasília | 
+| [Rodrigo Wendrel](https://github.com/rodwendrel) | Moyses Carvalho | 13:00 | 13:30 | 03/01/2025 | Biblioteca Nacional de Brasília | 
 | [Weverton Rodrigues](https://github.com/vevetin) | Vanessa Oliveira | 13:30 | 13:40 | 27/12/2024 | Casa da entrevistada |
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin)</p>
@@ -90,13 +90,13 @@ Os entrevistadores deverão garantir que todos os materiais estejam prontos com 
 
 ## D - Decidir como lidar com as questões éticas
 
-Baseado no [termo de consentimento geral](../../../analise-de-requisitos/aspectosEticos.md#termo-de-consentimento), os participantes serão informados sobre a natureza da avaliação, os objetivos da pesquisa, os procedimentos envolvidos, os riscos e benefícios, a garantia de anonimato e confidencialidade, e a liberdade de retirar o consentimento a qualquer momento. Dessa forma, o termo de consentimento será lido pelo entrevistador no início da gravação da entrevista. Além disso, será assegurado que os dados coletados serão utilizados apenas para fins de pesquisa e que a gravação dos participantes serão utilizadas apenas para propósito da pesquisa.
+Baseado no [termo de consentimento geral](../../../analise-de-requisitos/aspectosEticos.md#termo-de-consentimento), os participantes serão informados sobre a natureza da avaliação, os objetivos da pesquisa, os procedimentos envolvidos, os riscos e benefícios, a garantia de anonimato e confidencialidade, e a liberdade de retirar o consentimento a qualquer momento. Dessa forma, o termo de consentimento será lido pelo entrevistador no início da gravação da entrevista. Além disso, será assegurado que os dados coletados serão utilizados apenas para fins de pesquisa e que a gravação dos participantes será utilizada apenas para esse propósito.
 
 ### Termo de Consentimento (Adaptado)
 
-Somos o Grupo 06 da que está participando do projeto do site da Prefeitura Municipal de Nova Iorque para a disciplina de Interação Humano-Computador, ministrada pelo Prof. André Barros de Sales na Faculdade de Ciências e Tecnologias em Engenharia da Universidade de Brasília (FCTE - UnB) no período de 2024.2. Nessa etapa do projeto, buscamos avaliar a qualidade de uso dos storyboards desenvolvidos para o site. Para decidir sobre o seu consentimento, é importante que você conheça as seguintes informações sobre a pesquisa:  <br/>
+Somos o Grupo 06, que está participando do projeto do site da Prefeitura Municipal de Nova Iorque para a disciplina de Interação Humano-Computador, ministrada pelo Prof. André Barros de Sales na Faculdade de Ciências e Tecnologias em Engenharia da Universidade de Brasília (FCTE - UnB) no período de 2024.2. Nessa etapa do projeto, buscamos avaliar a qualidade de uso dos storyboards desenvolvidos para o site. Para decidir sobre o seu consentimento, é importante que você conheça as seguintes informações sobre a pesquisa:  <br/>
 - Os dados coletados durante a entrevista destinam-se estritamente a atividades de análise e desenvolvimento do
-site da Prefeitura Municiapl de Nova Iorque.
+site da Prefeitura Municipal de Nova Iorque.
 -  Nossa equipe tem o compromisso de divulgar os resultados de nossas pesquisas para o entrevistado. A divulgação
 desses resultados pauta-se no respeito à sua privacidade, e o anonimato dos participantes será preservado em
 quaisquer documentos que elaborarmos.
@@ -121,7 +121,7 @@ O teste piloto consiste em uma execução prévia da avaliação, com o objetivo
 **Detalhes:**  
 - Data: 17/12/2024
 - Horário: 11:00 às 11:20
-- Integrantes responsáveis: Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Ferreira, Weverton Rodrigues
+- Integrantes responsáveis: Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues
 - Local: Campus UnB Gama (presencialmente)
 
 ## Resultado do Teste Piloto
@@ -132,9 +132,9 @@ O teste piloto consiste em uma execução prévia da avaliação, com o objetivo
 
 O teste piloto foi realizado com sucesso, permitindo validar o planejamento da avaliação e identificar possíveis ajustes necessários. Para uma melhor dinamicidade e organização, considerando o tempo do entrevistado, os membros decidiram por realizar a entrevista da avaliação do storyboard e, logo em seguida, a avaliação do diagrama da análise de tarefas em um único vídeo. Segue o [teste piloto da análise de tarefas](../analise-de-tarefas/planejamentoAvaliacaoAnaliseDeTarefas.md#resultado-do-teste-piloto).
 
-Da parte da avaliação do storyboard, a entrevista foi conduzida de forma clara e objetiva, porém, foi identificado uma pequena falta de preparo com relação ao termo de consentimento, que não estava disponível na forma impressa para o entrevistado. Além disso, ainda sobre o termo de consentimento, o teste piloto evidenciou a necessidade de uma maior clareza e objetividade no que será feito durante a realização da entrevista no termo de consentimento.
+Da parte da avaliação do storyboard, a entrevista foi conduzida de forma clara e objetiva, porém, foi identificada uma pequena falta de preparo com relação ao termo de consentimento, que não estava disponível na forma impressa para o entrevistado. Além disso, ainda sobre o termo de consentimento, o teste piloto evidenciou a necessidade de uma maior clareza e objetividade no que será feito durante a realização da entrevista no termo de consentimento.
 
-Feita essas reflexões, os erros identificados serão corrigidos para que a entrevista seja realizada de forma mais eficiente e eficaz.
+Feitas essas reflexões, os erros identificados serão corrigidos para que a entrevista seja realizada de forma mais eficiente e eficaz.
 
 ## Referências Bibliográficas
 

@@ -6,13 +6,13 @@ sidebar_position: 2
 
 ## Introdução
 
-O presente documento tem como objetivo apresentar a execcução da verificação do artefato relacionado aos Princípios Gerais do projeto.
+O presente documento tem como objetivo apresentar a execução da verificação do artefato relacionado aos Princípios Gerais do projeto.
 
 ## Lista de Verificação
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Lista de Verificação Cenários</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Lista de Verificação Princípios Gerais</p>
 
-| Categoria         | Questão | Resposta | Versão, Data e hora da avaliação | Sugestão | Obervação |
+| Categoria         | Questão | Resposta | Versão, Data e hora da avaliação | Sugestão | Observação |
 |-------------------|---------|----------|----------------------------------|-------|-----------|
 | Princípios Gerais | 1. Uma página dedicada para os princípios gerais do projeto? |Conforme|v1.0, 03/02/2025 - 12:34|- |- |
 | Princípios Gerais | 2. Dos princípios gerais abordados, possui um tópico de correspondência com as expectativas do usuário? |Conforme|v1.0, 03/02/2025 - 12:35 |- |- |
@@ -32,7 +32,7 @@ O presente documento tem como objetivo apresentar a execcução da verificação
 
 A verificação do artefato relacionado aos Princípios Gerais foi realizada e todos os itens da lista de verificação estão em conformidade.
 
-## Video da Verificação
+## Vídeo da Verificação
 
 <center>
 
@@ -51,4 +51,4 @@ A verificação do artefato relacionado aos Princípios Gerais foi realizada e t
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 | 03/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 03/02/2025 | [Rodrigo Ferreira](https://github.com/rodwendrel)|
+| 1.0 | 03/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 03/02/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel)|

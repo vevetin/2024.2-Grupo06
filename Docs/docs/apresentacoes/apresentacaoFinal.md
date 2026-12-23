@@ -1,8 +1,12 @@
+---
+sidebar_position: 9
+---
+
 # Entrega Final
 
 ## Introdução
 
-O presente documento tem como objetivo disponibilizar o vídeo da última apresentação do projeto de Interação Humano Computador.
+O presente documento tem como objetivo disponibilizar o vídeo da última apresentação do projeto de Interação Humano-Computador.
 
 ## Vídeo da apresentação
 <center>

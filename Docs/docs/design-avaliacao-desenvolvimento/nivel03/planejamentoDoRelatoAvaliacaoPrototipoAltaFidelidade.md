@@ -55,19 +55,19 @@ Para a avaliação heurística, os protótipos serão avaliados com base nos pri
 - Correspondência entre o sistema e o mundo real
 - Controle do usuário e liberdade
 - Consistência e padronização
-- Rreconhecimento em vez de memorização
+- Reconhecimento em vez de memorização
 - Flexibilidade e eficiência de uso
 - Design estético e minimalista
 - Prevenção de erros
 - Ajuda e documentação
 
-Para eventuais violações, o avaliador especificará com uma imagem da parte do protótipo violado e explicará a vioalação por meio do formulário abaixo:
+Para eventuais violações, o avaliador especificará com uma imagem da parte do protótipo violado e explicará a violação por meio do formulário abaixo:
 
 <center>
 
 <p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 1</b> - Formulário para avaliação heurística</p>
 
-![tela principal agendamento de consulta](./assets/formAvaliacaoHeuristica.png)
+![Formulário de avaliação heurística](./assets/formAvaliacaoHeuristica.png)
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Fonte: (MACIEL et al. 2003, pág. 12)<sup>[3](./planejamentoDoRelatoAvaliacaoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup></p>
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh)</p>
@@ -87,9 +87,9 @@ Preservar a privacidade dos participantes é fundamental, assegurando que suas i
 
 ## Análise e interpretação dos resultados
 
-Neste item, os avaliadores que participaram da avaliação devem apresentar de forma organizada, resumida e clara os feedbacks do usuário coletados, incluindo tabelas com as perguntas planejadas e as repostas dos usuários.
+Neste item, os avaliadores que participaram da avaliação devem apresentar de forma organizada, resumida e clara os feedbacks do usuário coletados, incluindo tabelas com as perguntas planejadas e as respostas dos usuários.
 
-Como por exemplo, na tabela deve ser listado os problemas encontrados também.
+Como por exemplo, na tabela devem ser listados os problemas encontrados também.
 
 ## Reprojeto do sistema
 
@@ -102,7 +102,7 @@ Neste item, os avaliadores apresentarão as gravações realizadas durante os te
 ## Referências Bibliográficas
 
 > 1. BARBOSA, Simone Diniz Junqueira et al. Interação humano-computador e experiência do usuário. 1. ed. Rio de Janeiro: Simone Diniz Junqueira Barbosa, 2021. Capítulo 11: Planejamento da Avaliação de IHC Autopublicação. ISBN: 978-65-00-19677-1.
-> 2. ROSA, José Guilherme Santa. Avaliação e Projeto No Deisng de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade.
+> 2. ROSA, José Guilherme Santa. Avaliação e Projeto No Design de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade.
 > 3. MACIEL, Cristiano; NOGUEIRA, José; CIUFFO, Leandro; GARCIA, Ana. Avaliação Heurística de Sítios na Web. 2003. Disponível em: https://marcelohsantos.com/aulas/include/2022-1/projeto_Interface_Usuario/Aula7_artigo.pdf. Acesso em: 25 jan. 2025.
 > 4. BARBOSA, Simone Diniz Junqueira et al. Interação humano-computador e experiência do usuário. 1. ed. Rio de Janeiro: Simone Diniz Junqueira Barbosa, 2021. Capítulo 12: Métodos de Avaliação de IHC, página 282. ISBN: 978-65-00-19677-1.
 
@@ -111,7 +111,7 @@ Neste item, os avaliadores apresentarão as gravações realizadas durante os te
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
 | 1.0 | 14/01/2025 |  [Necivaldo Amaral](https://github.com/junioramaral22) | Criação do documento | 14/01/2025 | [Weverton Rodrigues](https://github.com/vevetin) |
-| 1.0 | 25/01/2025 |  [Paulo Henrique](https://github.com/paulomh) | Adcionando template avaliação heurística | 25/01/2025 | [Necivaldo Amaral](https://github.com/junioramaral22) |
+| 1.1 | 25/01/2025 |  [Paulo Henrique](https://github.com/paulomh) | Adicionando template avaliação heurística | 25/01/2025 | [Necivaldo Amaral](https://github.com/junioramaral22) |
 
 
 

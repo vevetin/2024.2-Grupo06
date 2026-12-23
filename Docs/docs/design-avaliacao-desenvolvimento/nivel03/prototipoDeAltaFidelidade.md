@@ -59,7 +59,7 @@ Ambas as opções redirecionam o usuário para a página do e-SIC. Nesta página
 
 </center>
 
-Clicando no botão "Realizar Pedido", aparecerá três opções de pedido: "Pedido Anônimo", "Entrar com uma conta" ou "Cadastrar um novo usuário".
+Clicando no botão "Realizar Pedido", aparecerão três opções de pedido: "Pedido Anônimo", "Entrar com uma conta" ou "Cadastrar um novo usuário".
 
 <center>
 
@@ -95,7 +95,7 @@ Com o formulário de pedido anônimo devidamente preenchido e clicando em "Cadas
 
 </center>
 
-Pela figura 4, Se o usuário optar por "Entrar com uma conta", será redirecionado para a página de login, onde poderá acessar sua conta e realizar um pedido identificado.
+Pela Figura 4, se o usuário optar por "Entrar com uma conta", será redirecionado para a página de login, onde poderá acessar sua conta e realizar um pedido identificado.
 
 <center>
 
@@ -119,7 +119,7 @@ Por fim, pela figura 4, ao clicar em "Cadastrar um novo usuário", o usuário se
 
 </center>
 
-Tanto a figura 7 e 8, após o login ou cadastro, o usuário será redirecionado para a página de formulário de pedido identificado, onde poderá preencher as informações necessárias para realizar o pedido.
+Tanto na Figura 7 quanto na Figura 8, após o login ou cadastro, o usuário será redirecionado para a página de formulário de pedido identificado, onde poderá preencher as informações necessárias para realizar o pedido.
 
 <center>
 
@@ -231,7 +231,7 @@ Caso o usuário opte por excluir o agendamento, um modal de confirmação é exi
 
 
 ### Protótipo de Alta Fidelidade 3 - Busca por licitação fracassada
-Ao clicar na seção "licitações Fracassadas" na página inicial, o usuário é redirecionado para apágina de licitações
+Ao clicar na seção "licitações Fracassadas" na página inicial, o usuário é redirecionado para a página de licitações
 
 <center>
 
@@ -259,7 +259,7 @@ Aqui é possível visualizar as informações e os formatos disponíveis para do
 
 <center>
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 19</b> - Download Concluído </p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 20</b> - Download Concluído </p>
 
 ![lista de licitações](./assets/rodrigo_4.png)
 
@@ -275,7 +275,7 @@ Na tela inicial o usuário pode optar por 2 botões para prosseguir com a tarefa
 
 <center>
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 20</b> - tela inicial nota fiscal </p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 21</b> - Tela inicial de nota fiscal </p>
 
 ![tela inicial nota fiscal](./assets/inicialNota.png)
 
@@ -287,7 +287,7 @@ Redirecionado para a tela de login, o usuário deve inserir suas credenciais par
 
 <center>
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 21</b> - tela login nota fiscal </p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 22</b> - Tela de login de nota fiscal </p>
 
 ![tela inicial nota fiscal](./assets/loginNota.png)
 
@@ -299,7 +299,7 @@ Na tela de notas fiscais, o usuário deverá preencher as informações do prest
 
 <center>
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 22</b> - tela formulário de nota fiscal </p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 23</b> - Tela de formulário de nota fiscal </p>
 
 ![tela inicial nota fiscal](./assets/formNota.png)
 
@@ -311,7 +311,7 @@ Após o envio da nota fiscal, o usuário receberá um modal com o número do pro
 
 <center>
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 23</b> - confirmação de nota fiscal </p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 24</b> - Confirmação de nota fiscal </p>
 
 ![tela inicial nota fiscal](./assets/notaGerada.png)
 

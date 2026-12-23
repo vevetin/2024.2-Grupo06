@@ -14,7 +14,7 @@ O Guia de Estilo tem como objetivo assegurar a consistência, a qualidade e a us
 
 O guia está estruturado para ser uma ferramenta prática e acessível, a qual pode ser consultada a qualquer momento durante o desenvolvimento e também para futuras atualizações ou melhorias no sistema. Seu conteúdo inclui diretrizes sobre layout, tipografia, cores, símbolos, interação, vocabulário e muito mais, fornecendo os fundamentos necessários para criar uma experiência de usuário intuitiva, eficiente e agradável.
 
-### Público-alvo do guia de estilos
+### Público-alvo do guia de estilo
 
 O público-alvo deste guia inclui os membros da equipe de design, desenvolvedores, gerentes de projeto e qualquer outro profissional envolvido no processo de criação e manutenção do site. Ao seguir as recomendações deste guia, o time de desenvolvimento estará apto a entregar um produto consistente, que atenda às necessidades dos usuários e que seja fácil de manter e expandir.
 
@@ -49,9 +49,8 @@ Os acessos ao site ocorrem, predominantemente, em ambientes domiciliares ou prof
 - 24 px gutter (espaçamento entre colunas)<br/>
 - 40 px margins (margem extra)<br/>
 
-Se tratando de um portal .gov ele deve seguir diretivas e estilos de design definidos no Padrão Digital do Governo Disponível em: https://www.gov.br/ds/fundamentos-visuais/grid.
+Tratando-se de um portal .gov ele deve seguir diretivas e estilos de design definidos no Padrão Digital do Governo Disponível em: https://www.gov.br/ds/fundamentos-visuais/grid.
 
-<!-- ### Janelas -->
 <!-- Descrever o uso de janelas ou painéis, como elas devem ser estruturadas e quando devem ser usadas. --> 
  
 ### Tipografia
@@ -100,47 +99,27 @@ As cores utilizadas no design do site da Prefeitura Municipal de Nova Iorque for
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 5</b> - Cores Utilizadas no Design do Site</p>
     <center>
-        ![tipografia](../analise-de-requisitosII/assets/cores.jfif)
+        ![Paleta de cores](../analise-de-requisitosII/assets/cores.jfif)
     </center>
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin) | Fonte: Figma, 2024</p>
 
 
 ## Elementos de Interação
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 6</b> - Botões e Caixas de Texto Utilizadas no Design do Site</p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 6</b> - Botões e Caixas de Texto Utilizados no Design do Site</p>
     <center>
-        ![tipografia](../analise-de-requisitosII/assets/botoes-e-caixas-de-texto.jfif)
+        ![Botões e caixas de texto](../analise-de-requisitosII/assets/botoes-e-caixas-de-texto.jfif)
     </center>
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor:  [Rodrigo Wendrel](https://github.com/rodwendrel) | Fonte: Figma, 2024</p>
-
-
-<!-- ### Estilos de interação
-<!-- Explicar os tipos de interação disponíveis no site (clique, toque, arrastar, etc.) e como eles devem ser implementados. -->
-
-<!-- ### Seleção de um estilo -->
-<!-- Determinar qual estilo de interação será adotado para ações como navegação, preenchimento de formulários, etc. -->
-
-<!-- ### Aceleradores (teclas de atalho) -->
-<!-- Se for pertinente, listar as teclas de atalho que podem ser usadas para otimizar a navegação no site. -->
-
-<!-- ## Elementos de Ação -->
-
-<!-- ### Preenchimento de campos -->
-<!-- Instruções sobre como os campos de formulários devem ser estruturados e como o usuário deve interagir com eles. -->
-
-<!-- ### Seleção -->
-<!-- Definir as regras para selecionar opções, como menus suspensos ou caixas de seleção. -->
-
-<!-- ### Ativação -->
-<!-- Descrever como os botões de ação devem ser utilizados para ativar funções, como envio de formulários ou navegação entre páginas. -->
-
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Rodrigo Wendrel](https://github.com/rodwendrel) | Fonte: Figma, 2024</p>
 
 ## Exemplo de uso de Cores
 <p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 7</b> - Uso de cores dentro do site</p>
     <center>
-        ![uso de cores](../analise-de-requisitosII/assets/uso-de-cores.svg)
+        ![Uso de cores](../analise-de-requisitosII/assets/uso-de-cores.svg)
     </center>
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor:  [Rodrigo Wendrel](https://github.com/rodwendrel) | Fonte: Figma, 2024</p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Rodrigo Wendrel](https://github.com/rodwendrel) | Fonte: Figma, 2024</p>
+
+## Vocabulário e Padrões de Telas
 
 ### Terminologia 
 
@@ -185,5 +164,5 @@ Em suma, este documento oferece uma base sólida para orientar o design e o dese
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
 | 1.0 | 28/11/2024 | [Weverton Rodrigues](https://github.com/vevetin) | criação do documento | 02/12/2024 | [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo) |
-| 1.1 | 30/11/2024 | [Weverton Rodrigues](https://github.com/vevetin) | adição dos subtópicos tipografia, símbolos não tipográficos e cores | 02/12/2024 | [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo) | 
-| 1.1 | 30/11/2024 | [Rodrigo Wendrel](https://github.com/rodwendrel) | Numeração das figuras, grid e layout, exemplo de uso de cores, atualização das bibliografia | 03/12/2024 | [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo) | 
+| 1.1 | 30/11/2024 | [Weverton Rodrigues](https://github.com/vevetin) | Adição dos subtópicos tipografia, símbolos não tipográficos e cores | 02/12/2024 | [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo) |
+| 1.2 | 30/11/2024 | [Rodrigo Wendrel](https://github.com/rodwendrel) | Numeração das figuras, grid e layout, exemplo de uso de cores e atualização da bibliografia | 03/12/2024 | [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo) | 

@@ -6,13 +6,13 @@ sidebar_position: 3
 
 ## Introdução
 
-O presente documento tem como objetivo apresentar a execcução da verificação do artefato relacionado aos Princípios Gerais do projeto do grupo 07.
+O presente documento tem como objetivo apresentar a execução da verificação do artefato relacionado aos Princípios Gerais do projeto do grupo 07.
 
 ## Lista de Verificação
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Lista de Verificação Cenários</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Lista de Verificação Princípios Gerais</p>
 
-| Categoria         | Questão | Resposta | Versão, Data e hora da avaliação | Sugestão | Obervação |
+| Categoria         | Questão | Resposta | Versão, Data e hora da avaliação | Sugestão | Observação |
 |-------------------|---------|----------|----------------------------------|-------|-----------|
 | Princípios Gerais | 1. Uma página dedicada para os princípios gerais do projeto? |Conforme|v1.0, 03/02/2025 - 12:59| -| -|
 | Princípios Gerais | 2. Dos princípios gerais abordados, possui um tópico de correspondência com as expectativas do usuário? |Não Conforme |v1.0, 03/02/2025 - 12:59| Adicionar um tópico de correspondência com as expectativas do usuário. |-|
@@ -23,7 +23,7 @@ O presente documento tem como objetivo apresentar a execcução da verificação
 | Princípios Gerais | 7. Dos princípios gerais abordados, possui um tópico sobre antecipação das necessidades do usuário? |Não Conforme|v1.0, 03/02/2025 - 13:02|Adicionar um tópico sobre antecipação das necessidades do usuário.|-|
 | Princípios Gerais | 8. Dos princípios gerais abordados, possui um tópico sobre visibilidade e reconhecimento? |Conforme|v1.0, 03/02/2025 - 13:02|-|-|
 | Princípios Gerais | 9. Dos princípios gerais abordados, possui um tópico sobre conteúdo relevante e expressão adequada? |Conforme|v1.0, 03/02/2025 - 13:03|-|-|
-| Princípios Gerais | 10. Dos princípios gerais abordados, possui um tópico sobre projeto para erros? |Não Conforme|v1.0, 03/02/2025 - 13:03|Adicionar um tópico sobrer projeto para erros. |-|
+| Princípios Gerais | 10. Dos princípios gerais abordados, possui um tópico sobre projeto para erros? |Não Conforme|v1.0, 03/02/2025 - 13:03|Adicionar um tópico sobre projeto para erros. |-|
 
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh) </p>
@@ -32,7 +32,7 @@ O presente documento tem como objetivo apresentar a execcução da verificação
 
 A verificação do artefato relacionado aos Princípios Gerais foi realizada e alguns itens da lista de verificação não estão em conformidade. Os itens não conformes são: 2, 5, 7 e 10. Todos os itens não conformes possuem sugestões de melhoria.
 
-## Video da Verificação
+## Vídeo da Verificação
 
 <center>
 
@@ -51,4 +51,4 @@ A verificação do artefato relacionado aos Princípios Gerais foi realizada e a
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 | 03/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 03/02/2025 | [Rodrigo Ferreira](https://github.com/rodwendrel)|
+| 1.0 | 03/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 03/02/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel)|

@@ -1,8 +1,12 @@
+---
+sidebar_position: 1
+---
+
 # Entrega 01
 
 ## Introdução
 
-O presente documento tem como objetivo disponibilizar o vídeo da primeira apresentação do projeto de Interação Humano Computador.
+O presente documento tem como objetivo disponibilizar o vídeo da primeira apresentação do projeto de Interação Humano-Computador.
 
 ## Vídeo da apresentação
 <center>

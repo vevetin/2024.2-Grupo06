@@ -56,15 +56,15 @@ Para a avaliação do protótipo de alta fidelidade, serão utilizados três mé
 
 A entrevista semiestruturada será utilizada para avaliar o aspecto da apropriação da tecnologia. Esse método permitirá captar dados qualitativos importantes sobre a usabilidade, a compreensão do protótipo e as motivações para sua adoção ou rejeição.
 
-Já o teste de usabilidade será empregado para avaliar a eficácia, eficiência e satisfação do usuário ao interagir com o protótipo de alta fidelidade. Esse método permitirá identificar problemas na interação e interface, bem como avaliar a experiência do usuário ao utilizar o site proposto. Nesse tipo de teste, o foco está no comportamento obserável do usuário, permitindo identificar problemas de usabilidade e interação<sup>[6](./planejamentoAvaliacaoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>.
+Já o teste de usabilidade será empregado para avaliar a eficácia, eficiência e satisfação do usuário ao interagir com o protótipo de alta fidelidade. Esse método permitirá identificar problemas na interação e interface, bem como avaliar a experiência do usuário ao utilizar o site proposto. Nesse tipo de teste, o foco está no comportamento observável do usuário, permitindo identificar problemas de usabilidade e interação<sup>[6](./planejamentoAvaliacaoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>.
 
-Da avaliação heurística, por outro lado, será empregada para avaliar os objetivos definidos. Essa análise ajudará a identificar falhas de design que podem comprometer a eficiência, a satisfação e a experiência do usuário com o protótipo de alta fidelidade.
+A avaliação heurística, por outro lado, será empregada para avaliar os objetivos definidos. Essa análise ajudará a identificar falhas de design que podem comprometer a eficiência, a satisfação e a experiência do usuário com o protótipo de alta fidelidade.
 
-Ambos os métodos foram escolhidos por serem complementares e manter uma eficácia na obtenção de feedback detalhado e qualitativo, explorando profundamente a dinâmicas de uso do protótipo de alta fidelidade..
+Esses métodos foram escolhidos por serem complementares e manter uma eficácia na obtenção de feedback detalhado e qualitativo, explorando profundamente a dinâmicas de uso do protótipo de alta fidelidade.
 
 ## I - Identificar e administrar as questões práticas da avaliação
 
-A identificação e administração das questões práticas são fundamentais para garantir que a avaliação do protótipo ocorra de forma eficiente, respeitando as limitações de recursos, tempo e logística. A seguir, são detalhadas as questões práticas relacionadas ao planejamento do teste, organização dos materiais, preparação do local, recrutamento de usuários, condução do teste, análise de reultados e correção do site,  segundo Badre (2002).
+A identificação e administração das questões práticas são fundamentais para garantir que a avaliação do protótipo ocorra de forma eficiente, respeitando as limitações de recursos, tempo e logística. A seguir, são detalhadas as questões práticas relacionadas ao planejamento do teste, organização dos materiais, preparação do local, recrutamento de usuários, condução do teste, análise de resultados e correção do site,  segundo Badre (2002).
 
 ### Recrutamento
 
@@ -75,8 +75,8 @@ Os participantes serão selecionados com base no [perfil de usuário](../../anal
 A preparação para a avaliação do protótipo de alta fidelidade envolve a organização dos materiais e recursos necessários para os dois métodos de avaliação: a entrevista semiestruturada e a avaliação heurística.  
 
 > **Entrevista Semiestruturada:**  
-Ferramentas: Notebook para gravação do audio, vídeo e captura da tela;    
-Materiais: Protótipos de alta fidelidade e roteiros de avaliação, no qual será especificada por cada membro da equipe a serem realizadas;    
+Ferramentas: Notebook para gravação do áudio, vídeo e captura da tela;    
+Materiais: Protótipos de alta fidelidade e roteiros de avaliação, no qual serão especificadas as tarefas a serem realizadas por cada membro da equipe;    
 Ambiente: A entrevista ocorrerá presencialmente em local combinado com os participantes ou, em último caso, de forma remota;
 
 > **Avaliação Heurística:**  
@@ -116,7 +116,7 @@ Os entrevistadores deverão garantir que os materiais estejam prontos com antece
 
 ## D - Decidir como lidar com as questões éticas
 
-Tendo como base o [termo de consentimento geral](../../analise-de-requisitos/aspectosEticos.md#termo-de-consentimento), os participantes serão informados sobre a natureza da avaliação, os objetivos da pesquisa, os procedimentos envolvidos, os riscos e benefícios, a garantia de anonimato e confidencialidade, e a liberdade de retirar o consentimento a qualquer momento. Dessa forma, o termo de consentimento será lido pelo entrevistador no início da gravação da entrevista. Além disso, será assegurado que os dados coletados serão utilizados apenas para fins de pesquisa e que a gravação dos participantes serão utilizadas apenas para propósito da pesquisa.
+Tendo como base o [termo de consentimento geral](../../analise-de-requisitos/aspectosEticos.md#termo-de-consentimento), os participantes serão informados sobre a natureza da avaliação, os objetivos da pesquisa, os procedimentos envolvidos, os riscos e benefícios, a garantia de anonimato e confidencialidade, e a liberdade de retirar o consentimento a qualquer momento. Dessa forma, o termo de consentimento será lido pelo entrevistador no início da gravação da entrevista. Além disso, será assegurado que os dados coletados serão utilizados apenas para fins de pesquisa e que a gravação dos participantes será utilizada apenas para propósito da pesquisa.
 
 ## E - Avaliar, interpretar e apresentar os dados
 
@@ -153,9 +153,9 @@ O teste piloto foi realizado com sucesso, sendo possível identificar pontos de 
 
 > 4. BARBOSA, Simone Diniz Junqueira et al. Interação humano-computador e experiência do usuário. 1. ed. Rio de Janeiro: Simone Diniz Junqueira Barbosa, 2021. Capítulo 11: Planejamento da Avaliação de IHC. Páginas 264. Autopublicação. ISBN: 978-65-00-19677-1.
 
-> 5. ROSA, José Guilherme Santa. Avaliação e Projeto No Deisng de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade. Páginas 144-180.
+> 5. ROSA, José Guilherme Santa. Avaliação e Projeto No Design de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade. Páginas 144-180.
 
-> 6. ROSA, José Guilherme Santa. Avaliação e Projeto No Deisng de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade. Página 144.
+> 6. ROSA, José Guilherme Santa. Avaliação e Projeto No Design de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade. Página 144.
 
 ## Histórico de Versão
 

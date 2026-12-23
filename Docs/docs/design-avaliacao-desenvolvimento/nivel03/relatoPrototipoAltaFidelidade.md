@@ -70,7 +70,7 @@ de ideias e alternativas de design, conformidade com um padrão e problemas na i
 | Conformidade com um padrão         | 5. Os termos na interface seguem convenções estabelecidas no domínio?                                                                               | Sim.                                                                                                                                                                                                                                                                                           |
 | Conformidade com um padrão         | 6. A interface segue algum padrão pré-estabelecido?                                                                                                 | Sim, o protótipo segue as diretrizes do guia de estilo e os padrões de design pré-estabelecidos.                                                                                                                                                                                               |
 | Problemas na Interação e Interface | 7. Os usuários conseguem operar o protótipo de alta fidelidade? Eles atingem seus objetivos de maneira eficiente? Com que frequência cometem erros? | Todos os participantes conseguiram operar a tarefa designada no protótipo de alta fidelidade com eficiência e sem erros.                                                                                                                                                                       |
-| Problemas na Interação e Interface | 8. Que parte da interface do protótipo de alta fidelidade deixa os usuários insatisfeitos ou causa confusão?                                        | Não houveram partes na tarefa que deixaram os usuários insatisfeitos ou confusos.                                                                                                                                                                                                              |
+| Problemas na Interação e Interface | 8. Que parte da interface do protótipo de alta fidelidade deixa os usuários insatisfeitos ou causa confusão?                                        | Não houve partes na tarefa que deixaram os usuários insatisfeitos ou confusos.                                                                                                                                                                                                              |
 | Problemas na Interação e Interface | 9. Os usuários entendem claramente o que cada elemento do protótipo de alta fidelidade significa e o que devem fazer em seguida?                    | Sim, todos os participantes entenderam claramente os elementos presentes no protótipo.                                                                                                                                                                                                         |
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh) </p>
@@ -89,7 +89,7 @@ A avaliação heurística teve como objetivo identificar problemas de usabilidad
 
 **Resultados**
 
-Controle do usuário e liberdade: durante a avaliação não foram identificados problemas significativos. A formulário utilizado para enviar o pedido no e-SIC permite que os usuários corrijam facilmente erros e desfaçam ações indesejadas, garantindo uma experiência de uso satisfatória.
+Controle do usuário e liberdade: durante a avaliação não foram identificados problemas significativos. O formulário utilizado para enviar o pedido no e-SIC permite que os usuários corrijam facilmente erros e desfaçam ações indesejadas, garantindo uma experiência de uso satisfatória.
 
 Prevenção de erros: a interface do protótipo apresentou um bom desempenho. A execução da tarefa não apresenta riscos significativos de erros, e os usuários conseguem completar a ação de forma eficiente e sem dificuldades.
 
@@ -108,7 +108,7 @@ Design estético e minimalista: a interface do protótipo apresentou um design l
 | Entrevistado(s) | Tempo de execução (s) | Taxa de sucesso (%) | Taxa de erro (%) | Observações Qualitativas                                          |
 | :-------------: | :-------------------: | :-----------------: | :--------------: | ----------------------------------------------------------------- |
 |      João       |          64s          |        100%         |        0%        | Simples, tarefa bem direcionada, definida e clara para o usuário. |
-|     Danilo      |          67s          |        100%         |        0%        | Tarefa bem direcionada e fluída.                                  |
+|     Danilo      |          67s          |        100%         |        0%        | Tarefa bem direcionada e fluida.                                  |
 |     Arthur      |         125s          |        100%         |        0%        | Tarefa bem explícita visualmente.                                 |
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh)</p>
@@ -117,7 +117,7 @@ Design estético e minimalista: a interface do protótipo apresentou um design l
 
 ### Registro da avaliação
 
-A seguir, são apresentados os registros em vídeo dos testes de usabilidade realizados com os três participantes. Cada vídeo captura a interação do usuário com o protótipo de alta fidelidade, permitindo uma análise mais detalhada do comportamento durante o processo de uso.
+A seguir, são apresentados os registros em vídeo dos testes de usabilidade realizados com os dois participantes. Cada vídeo captura a interação do usuário com o protótipo de alta fidelidade, permitindo uma análise mais detalhada do comportamento durante o processo de uso.
 
 **Entrevista 01: João**
 
@@ -164,11 +164,11 @@ A seguir, o roteiro utilizado durante a avaliação.
     > UF: MA  
     > Especialidade: Cardiologia  
     > Horário: 10:30   
-    > Data Desejada> 24 de janeiro de 2025    
+    > Data Desejada: 24 de janeiro de 2025    
 - Passo 3: Salvar o agendamento  
 
 
-A tabela a seguir apresenta as perguntas feitas pós entrevista e avaliação do rotótipo de alta fidelidade, abordando alternativas de design, conformidade com padrões e usabilidade.
+A tabela a seguir apresenta as perguntas feitas pós entrevista e avaliação do protótipo de alta fidelidade, abordando alternativas de design, conformidade com padrões e usabilidade.
 
 <center>
 
@@ -253,7 +253,7 @@ A tabela a seguir apresenta o desempenho de cada entrevistado durante o teste de
 
 ### Registro da avaliação
 
-A seguir, são apresentados os registros em vídeo dos testes de usabilidade realizados com os três participantes. Cada vídeo captura a interação do usuário com o protótipo de alta fidelidade, permitindo uma análise mais detalhada do comportamento durante o processo de uso.
+A seguir, são apresentados os registros em vídeo dos testes de usabilidade realizados com os dois participantes. Cada vídeo captura a interação do usuário com o protótipo de alta fidelidade, permitindo uma análise mais detalhada do comportamento durante o processo de uso.
 
 **Entrevista 01: João (Início no minuto `3:28`)**
 
@@ -283,7 +283,7 @@ A seguir, são apresentados os registros em vídeo dos testes de usabilidade rea
 
 ### Seleção dos participantes
 
-Os participantes selecionados para a avaliação do protótipo de alta fidelidade da funcionalidade de buscar por licitação fracassada foram escolhidos com base no perfil de usuário conforme descrito no Planejamento da Avaliação dos Protótipos de Alta Fidelidade. Foram entrevistados 3 participantes, número recomendado por Krug1, com experiência intermediária/avançada em tecnologia.
+Os participantes selecionados para a avaliação do protótipo de alta fidelidade da funcionalidade de buscar por licitação fracassada foram escolhidos com base no perfil de usuário conforme descrito no Planejamento da Avaliação dos Protótipos de Alta Fidelidade. Foram entrevistados 3 participantes, número recomendado por Krug<sup>[1](./relatoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>, com experiência intermediária/avançada em tecnologia.
 
 A seguir, o roteiro utilizado durante a avaliação.
 
@@ -341,7 +341,7 @@ Apenas a heurística de Consistência e Padronização foi violada por um erro d
 
 <p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 3</b> - Tabela Consistência e padronização</p>
 
-![Reconhecimento em vez de Memorização - Identificação de Problema no Mapa](./assets/heuristica-rodrigo.png)
+![Avaliação Heurística - Busca por licitação fracassada](./assets/heuristica-rodrigo.png)
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Rodrigo Wendrel](https://github.com/rodwendrel)</p>
 
@@ -367,7 +367,7 @@ Apenas a heurística de Consistência e Padronização foi violada por um erro d
 
 ### Registro da avaliação
 
-A seguir, são apresentados os registros em vídeo dos testes de usabilidade realizados com os três participantes. Cada vídeo captura a interação do usuário com o protótipo de alta fidelidade, permitindo uma análise mais detalhada do comportamento durante o processo de uso.
+A seguir, são apresentados os registros em vídeo dos testes de usabilidade realizados com os dois participantes. Cada vídeo captura a interação do usuário com o protótipo de alta fidelidade, permitindo uma análise mais detalhada do comportamento durante o processo de uso.
 
 <center>
 
@@ -384,37 +384,6 @@ A seguir, são apresentados os registros em vídeo dos testes de usabilidade rea
 <iframe width="560" height="315" src="https://www.youtube.com/embed/y7IWZoKPXEI?si=sUdRX7aXyqexBWBP" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 </center>
-
- <!--
-## Resultado da Avaliação - Envio de Nota Fiscal de Serviço
-
-### Seleção dos participantes
-
-### Avaliação Heurística
-
-**Objetivo e método**
-
- Heurísticas 
-
-**Resultados**
-
-tabela com: heurística violada, verificação (pergunta), descrição do problema, grau de severidade, natureza do problema, perspectiva do usuário, perspectiva da tarefa, perspectiva do projeto, correção possível 
- caso não tenha sido violada, adicionar na tabela a linha ex: | Resultado |(X) Não violada - "A interface segue padrões consistentes". (mudar texto para corresponder à heurística)| 
-
- Imagem do erro 
-
-### Teste de Usabilidade
-
-**Métricas de Desempenho e Observações Qualitativas**
-
-tabela com: tempo de execução, taxa de sucesso, taxa de erros, observacoes 
-
- obs: Análise do comportamento do usuário, incluindo pontos de confusão,
- dificuldades em usar a interface, ou áreas em que o usuário teve dificuldades de compreender a funcionalidade. 
-
-### Registro da avaliação
- 
- -->
 
 ## Resultado da Avaliação - Envio de Nota Fiscal
 
@@ -438,7 +407,7 @@ Foram entrevistados 2 participantes, número recomendado por Krug<sup>[1](./rela
 
 <center>
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 7</b> - Respostas para Avaliação do Protótipo de Alta Fidelidade</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 8</b> - Respostas para Avaliação do Protótipo de Alta Fidelidade</p>
 
 | Objetivo                            | Pergunta                                                                                                                                            | Respostas                                                                                                     |
 | ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
@@ -477,7 +446,7 @@ Apenas a heurística de Consistência e Padronização foi violada por um erro d
 
 <p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 4</b> - Tabela Consistência e padronização</p>
 
-![Reconhecimento em vez de Memorização - Identificação de Problema no Mapa](./assets/tabelaNecivaldo.png)
+![Avaliação Heurística - Envio de Nota Fiscal de Serviço](./assets/tabelaNecivaldo.png)
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Necivaldo Amaral](https://github.com/junioramaral22)</p>
 
@@ -489,7 +458,7 @@ Apenas a heurística de Consistência e Padronização foi violada por um erro d
 
 <center>
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 8</b> - Comparação de desempenho por usuário</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 9</b> - Comparação de desempenho por usuário</p>
 
 | Entrevistado(s) | Tempo de execução (s) | Taxa de sucesso (%) | Taxa de erro (%) | Observações Qualitativas                                                                     |
 | :-------------: | :-------------------: | :-----------------: | :--------------: | -------------------------------------------------------------------------------------------- |
@@ -502,7 +471,7 @@ Apenas a heurística de Consistência e Padronização foi violada por um erro d
 
 ### Registro da avaliação
 
-A seguir, são apresentados os registros em vídeo dos testes de usabilidade realizados com os três participantes. Cada vídeo captura a interação do usuário com o protótipo de alta fidelidade, permitindo uma análise mais detalhada do comportamento durante o processo de uso.
+A seguir, são apresentados os registros em vídeo dos testes de usabilidade realizados com os dois participantes. Cada vídeo captura a interação do usuário com o protótipo de alta fidelidade, permitindo uma análise mais detalhada do comportamento durante o processo de uso.
 
 <center>
 
@@ -526,14 +495,14 @@ A tabela complementa as informações apresentadas no gráfico, fornecendo um re
 
 <center>
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 9</b> - Dados de Média e Desvio Padrão do Tempo de Execução, Taxa de Sucesso e Taxa de Erro</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 10</b> - Dados de Média e Desvio Padrão do Tempo de Execução, Taxa de Sucesso e Taxa de Erro</p>
 
 | Funcionalidade | Tempo de execução (s) - média | Tempo de execução (s) - desvio padrão | Taxa de sucesso (%) - média |Taxa de sucesso (%) - desvio padrão | Taxa de erros (%) - média | Taxa de erros (%) - desvio padrão |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|
 |Fazer um pedido no e-SIC|85.33|34.39|100|0|0|0|
 |Agendamento de consulta médica|58|4.58|100|0|0|0|
 |Busca por licitação fracassada|92|29.46|100|0|0|0|
-|Envio de Nota Fiscal de Serviçi|26|1|100|0|0|0|
+|Envio de Nota Fiscal de Serviço|26|1|100|0|0|0|
 
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin)</p>
@@ -545,7 +514,7 @@ A tabela complementa as informações apresentadas no gráfico, fornecendo um re
 
 <center>
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 4</b> - Gráfico de Comparação de Tempo de Execução, Taxa de Sucesso e Taxa de Erro</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 5</b> - Gráfico de Comparação de Tempo de Execução, Taxa de Sucesso e Taxa de Erro</p>
 
 ![gráfico](./assets/gráfico-results.jfif)
 
@@ -560,6 +529,15 @@ O gráfico de barras apresenta a comparação entre o tempo de execução, a tax
 Os resultados obtidos indicam uma alta usabilidade das funcionalidades testadas. A taxa de sucesso de 100% e a taxa de erro de 0% para todas as tarefas demonstram que os usuários conseguiram realizar as ações propostas sem dificuldades. Contudo, o tempo de execução e a variação entre os participantes, especialmente para a funcionalidade "Fazer um pedido no e-SIC", sugerem que há oportunidades de melhoria na agilidade de algumas funcionalidades, em especial nas tarefas que exigem mais interações. O gráfico em radar também pode ser útil para ilustrar a comparação global entre as funcionalidades, facilitando a visualização das diferenças no desempenho.
 
 ## Planejamento de reprojeto
+
+Com base nos problemas identificados nas avaliações dos protótipos de alta fidelidade, ficam planejadas as seguintes ações de reprojeto para a próxima iteração do protótipo no Figma:
+
+| Funcionalidade | Problema Identificado | Ação de Reprojeto Planejada |
+|---|---|---|
+| Fazer um pedido no e-SIC | Tempo médio mais elevado (85,3s) e botão "Cadastrar Pedido" ainda ambíguo | Simplificar etapas do formulário, restaurar menu superior e renomear CTA para "Enviar Pedido" |
+| Agendamento de Consulta Médica | Seleção de UBS no mapa pouco intuitiva; mapa exibindo região incorreta (Gama-DF) e ausência de rótulos `<label>` | Substituir pelo mapa de Nova Iorque (MA), tornar pinos/lista de UBS claramente selecionáveis e adicionar `<label>` com alto contraste |
+| Busca por Licitação Fracassada | Filtros não interativos no protótipo e textos placeholder (`Lorem ipsum`) | Tornar filtros clicáveis/selecionáveis, substituir placeholders por dados realistas e ajustar contraste do botão "Detalhes" |
+| Envio de Nota Fiscal de Serviço | Baixo contraste nos campos do formulário (dificuldade de leitura reportada por participante) | Aumentar contraste de textos, bordas e labels conforme WCAG 2.1 AA (≥ 4,5:1) e adicionar overlay ao modal de confirmação |
 
 ## Referências Bibliográficas
 

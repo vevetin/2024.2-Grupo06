@@ -6,7 +6,7 @@ sidebar_position: 1
 
 ## Introdução
 
-O planejamento da verificação  dos itens do desenvolvimento do projeto norteiam o avaliador para que os artefatos produzidos na etapa sejam verificados e sua qualidade seja mantida. Nesta fase, são verificados os artefatos produzidos ao longo do projeto, assegurando que atendam aos requisitos estabelecidos e estejam livres de defeitos. A verificação é essencial para identificar e corrigir problemas precocemente, evitando retrabalho.
+O planejamento da verificação dos itens do desenvolvimento do projeto norteia o avaliador para que os artefatos produzidos na etapa sejam verificados e sua qualidade seja mantida. Nesta fase, são verificados os artefatos produzidos ao longo do projeto, assegurando que atendam aos requisitos estabelecidos e estejam livres de defeitos. A verificação é essencial para identificar e corrigir problemas precocemente, evitando retrabalho.
 
 ## Objetivo
 
@@ -48,7 +48,7 @@ O objetivo deste documento é apresentar o planejamento da verificação dos ite
 
 ## Referência Bibliográfica
 
-> \- SALES, André. Plano de Ensino da disciplina Interação Humano Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+> \- SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
 
 
 ## Histórico de Versão

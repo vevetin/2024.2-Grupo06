@@ -4,8 +4,7 @@ sidebar_position: 3
 
 # Ata da reunião do dia 10/01/2025
 
-## <a>1. Data, Horário, Duração e Local</a>
-
+## 1. Data, Horário, Duração e Local
 As informações sobre data, horário, duração e local estão detalhadas a seguir:
 
 - **Data:** 10/01/2025
@@ -14,8 +13,7 @@ As informações sobre data, horário, duração e local estão detalhadas a seg
 - **Local:** Online, Microsoft Teams
 
 
-## <a>2. Participantes</a>
-
+## 2. Participantes
 Segue abaixo na tabela 1 a relação de presença dos participantes.
 
 <center>
@@ -32,21 +30,18 @@ Segue abaixo na tabela 1 a relação de presença dos participantes.
 </center>
 
 
-## <a>3. Pontos de Discussão Importantes</a>
-
+## 3. Pontos de Discussão Importantes
 Foi discutido sobre os artefatos necessários para a entrega 06, sendo eles: 
     - Relato dos resultados da avaliação do protótipo de papel;
-    - Planejamento da avaliação do protótipo de alta-fidelidade;
-    - Relato dos resultados da avaliação do protótipo de alta-fidelidade;
+    - Planejamento da avaliação do protótipo de alta fidelidade;
+    - Relato dos resultados da avaliação do protótipo de alta fidelidade;
     - Protótipo de alta fidelidade.
-Além disso, ressaltou-se que o último artefato não estava presente no cronograma planejado, sendo necessário a inclusão do mesmo no cronograma executado.
+Além disso, ressaltou-se que o último artefato não estava presente no cronograma planejado, sendo necessária a sua inclusão no cronograma executado.
 
-## <a>4. Decisões</a>
+## 4. Decisões
+Foi decidido que será criado um único protótipo de alta fidelidade incluindo todas as funcionalidades dos demais membros, para que seja possível realizar a avaliação do protótipo de alta fidelidade de forma unificada e prática. Fora isso, os membros seguirão para a realização de suas respectivas tarefas seguindo como base o cronograma executado.
 
-Foi decidido que será criado um único protótipo de alta-fidelidade incluindo todas as funcionalidades dos demais membros, para que seja possível realizar a avaliação do protótipo de alta-fidelidade de forma unificada e prática. Fora isso, os membros seguirão para a realização de suas respectivas tarefas seguindo como base o cronograma executado.
-
-## <a>5. Gravação da Reunião</a>
-
+## 5. Gravação da Reunião
 <center>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/sOaHbwxbMmQ?si=Q8C5xPb1NkLjayHb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </center>

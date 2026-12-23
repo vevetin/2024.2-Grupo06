@@ -6,7 +6,7 @@ sidebar_position: 2
 
 ## Introdução
 
-O presente documento tem como objetivo apresentar a exucução da verificação interna do artefato relacionado aos Protótipo de Alta Fidelidade.
+O presente documento tem como objetivo apresentar a execução da verificação interna do artefato relacionado aos Protótipo de Alta Fidelidade.
 
 
 ## Lista de Verificação
@@ -27,7 +27,7 @@ O presente documento tem como objetivo apresentar a exucução da verificação 
 
 ## Resultados
 
-A tabela apresentada reflete uma avaliação detalhada dos protótitpos de alta fidelidade desenvolvidos pelo grupo, com todos os itens sendo considerados conforme. Isso indica que os protótipos apresentam uma interface clara, contextualizada e de fácil aprendizagem.
+A tabela apresentada reflete uma avaliação detalhada dos protótipos de alta fidelidade desenvolvidos pelo grupo, com todos os itens sendo considerados conformes. Isso indica que os protótipos apresentam uma interface clara, contextualizada e de fácil aprendizagem.
 
 <center>
 <p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 1</b> - Comparativo de Conformidade e Melhoria nas Diferentes Fases de Verificação</p>
@@ -39,7 +39,7 @@ A tabela apresentada reflete uma avaliação detalhada dos protótitpos de alta 
 </center>
 
 
-## Video da Verificação 
+## Vídeo da Verificação 
 <center>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/qyN-BQfu_ZQ?si=m-oND_NGOyIrqizU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -53,4 +53,4 @@ A tabela apresentada reflete uma avaliação detalhada dos protótitpos de alta 
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 | 02/02/2025 | [Necivaldo Amaral](https://github.com/junioramaral22) | Criação do documento | 02/02/2025 |[Weverton Rodrigues](https://github.com/vevetin)|
+| 1.0 | 10/02/2025 | [Necivaldo Amaral](https://github.com/junioramaral22) | Criação do documento | 10/02/2025 |[Weverton Rodrigues](https://github.com/vevetin)|

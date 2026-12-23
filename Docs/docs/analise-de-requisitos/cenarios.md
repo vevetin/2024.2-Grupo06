@@ -11,7 +11,7 @@ import TabItem from '@theme/TabItem';
 
 De acordo com Rosson e Carroll (2002)<sup>[1](../analise-de-requisitos/cenarios.md#referência-bibliográfica)</sup>, cenários são narrativas que descrevem pessoas realizando atividades em um determinado contexto. Eles representam histórias detalhadas sobre o uso de uma aplicação, envolvendo os usuários, seus objetivos, os processos que executam e os dados com os quais interagem. Essas narrativas podem ser textuais ou pictóricas, e têm como propósito capturar requisitos, entender a atividade do usuário, explorar soluções de design e avaliar a eficácia de um produto.
 
-Os cenários são fundamentais em diversas fases do processo de design, pois oferecem uma maneira de descrever e entender como os usuários interagem com um sistema, permitindo que a equipe de design tome decisões informadas sobre funcionalidades e usabilidade. Além disso, os cenários são ferramentas mais acessíveis e econômicas em comparação com protótipos complexos, tornando-os um recurso valioso em projetos de Interação Humano Computador (IHC).
+Os cenários são fundamentais em diversas fases do processo de design, pois oferecem uma maneira de descrever e entender como os usuários interagem com um sistema, permitindo que a equipe de design tome decisões informadas sobre funcionalidades e usabilidade. Além disso, os cenários são ferramentas mais acessíveis e econômicas em comparação com protótipos complexos, tornando-os um recurso valioso em projetos de Interação Humano-Computador (IHC).
 
 ## Metodologia
 
@@ -67,7 +67,7 @@ A combinação desses dois modelos resultou em uma estrutura abrangente, que inc
 
    <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin)</p>
   </TabItem>
-  <TabItem value="C02" label="Cenário 02" default>
+  <TabItem value="C02" label="Cenário 02">
     <p style={{ textAlign: 'center', fontSize: '20px' }}><b>Tabela 3</b> - Consulta e Download de Editais de Licitação para Leonardo Almeida</p>
         
         |Elemento| Descrição |                     
@@ -76,17 +76,17 @@ A combinação desses dois modelos resultou em uma estrutura abrangente, que inc
         | Contexto/Ambiente | Leonardo está em seu escritório, usando um computador com acesso à internet. Ele acessa o site oficial da prefeitura de Nova Iorque-MA durante uma pausa entre reuniões com sua equipe. |
         | Recursos | - Computador com acesso à internet;<br/>- Site da prefeitura (seção de licitações e contratos)|
         | Ator(es)    | 		Leonardo Almeida, empresário do setor de varejo, com habilidades intermediárias em tecnologia e conhecimento básico sobre licitações.                                        |
-        | Episódios/Planejamento | 1. Leonardo abre o navegador e acessa o site da prefeitura.;<br/>2. Ele procura pela seção de licitações e editais;<br/>3. Identifica os documentos relacionados a fornecimento de bens ou serviços para sua área.<br/>4. Utiliza dos filtros disponiveis para buscar o edital desejado<br/>5. Realiza o download dos arquivos selecionados para análise detalhada. <br/>  |
+        | Episódios/Planejamento | 1. Leonardo abre o navegador e acessa o site da prefeitura;<br/>2. Ele procura pela seção de licitações e editais;<br/>3. Identifica os documentos relacionados a fornecimento de bens ou serviços para sua área.<br/>4. Utiliza dos filtros disponíveis para buscar o edital desejado<br/>5. Realiza o download dos arquivos selecionados para análise detalhada. <br/>  |
         | Ações | - Acessa o site oficial (https://www.novaiorque.ma.gov.br/);<br/>- Navega pelo menu principal até localizar "Licitações e Contratos";<br/>- Filtra os editais por data ou categoria. <br/>- Clica em um botão de download para salvar os arquivos em PDF no computador. |
-        | Eventos | -Leonardo encontra uma lista de editais com descrições.;<br/>- Leonardo encontra um edital relevante e consegue realizar o download.;<br/>- O edital é armazenado no dispositivo de Leonardo.|
+        | Eventos | - Leonardo encontra uma lista de editais com descrições;<br/>- Leonardo encontra um edital relevante e consegue realizar o download;<br/>- O edital é armazenado no dispositivo de Leonardo.|
         | Restrições| - O sistema deve ser responsivo e acessível, permitindo ajustes de tamanho de fonte e alto contraste;<br/>- A conexão com o site pode prejudicar o download do edital; <br/> Editais podem estar organizados de maneira confusa ou em formatos não compatíveis com os softwares que Leonardo utiliza.|
-        | Exceção | -  O site pode estar fora do ar ou apresentar erro ao acessar a seção de licitações.;<br/>- O edital pode não conter informações claras ou estar com links quebrados para download;<br/>|
+        | Exceção | -  O site pode estar fora do ar ou apresentar erro ao acessar a seção de licitações;<br/>- O edital pode não conter informações claras ou estar com links quebrados para download;<br/>|
         | Avaliação | Leonardo confirma o sucesso da interação ao verificar que os editais foram baixados corretamente e contêm informações claras sobre as condições e prazos da licitação. |
 
    <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Necivaldo Amaral](https://github.com/junioramaral22)</p>
   </TabItem>
-  <TabItem value="C03" label="Cenário 03" default>
-    <p style={{ textAlign: 'center', fontSize: '20px' }}><b>Tabela 4</b> - Reclamação sobre coleta de lixo para João Da Silva</p>
+  <TabItem value="C03" label="Cenário 03">
+    <p style={{ textAlign: 'center', fontSize: '20px' }}><b>Tabela 4</b> - Reclamação sobre coleta de lixo para João da Silva</p>
 
       | Elemento | Descrição |
       |:---:|---|
@@ -101,9 +101,9 @@ A combinação desses dois modelos resultou em uma estrutura abrangente, que inc
       | Exceção | - João tenta acessar o site em um horário de manutenção ou enfrenta lentidão;<br/>- O canal de atendimento no rodapé também não responde.                                                                         |
       | Avaliação | João considera a experiência frustrante e conclui que o site não atende às suas necessidades, deixando de registrar sua reclamação.                                                                              |
 
-  <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [ Pedro Luiz](https://github.com/pedroluizfo)</p>
+  <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Pedro Luiz](https://github.com/pedroluizfo)</p>
   </TabItem>
-<TabItem value="C04" label="Cenário 04" default>
+<TabItem value="C04" label="Cenário 04">
     <p style={{ textAlign: 'center', fontSize: '20px' }}><b>Tabela 5</b> - Utilização do e-SIC</p>
         <a id="tabela5-utilizacao-esic"></a>
         |Elemento| Descrição |                     
@@ -117,7 +117,7 @@ A combinação desses dois modelos resultou em uma estrutura abrangente, que inc
         | Eventos | - A necessidade de buscar transparência governamental. |
         | Restrições| - O sistema deve ser responsivo e acessível, permitindo ajustes de tamanho de fonte e alto contraste. |
         | Exceção | - Perda de conexão com a rede do João Ricardo;<br/>- Servidor onde o site está hospedado não responder. |
-        | Avaliação | O objetivo foi alcançado por João mas com algumas dificuldades relacionas à organização dos componentes do site, deixando-o confuso em diversos momentos. |
+        | Avaliação | O objetivo foi alcançado por João mas com algumas dificuldades relacionadas à organização dos componentes do site, deixando-o confuso em diversos momentos. |
 
    <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh)<br/></p>
   </TabItem>
@@ -126,14 +126,14 @@ A combinação desses dois modelos resultou em uma estrutura abrangente, que inc
         <a id="tabela6-busca-licitacao"></a>
         |Elemento| Descrição |                     
         |:---:|---|
-        | Objetivo | Acessar a lista de licitações desertas ou fracassadas, fazer uma busca pelo ano e filtrando por Modalidade, Status, Unidade, Número do Processo ou Número do Instrumento. Após encontrada, detalhar os dados da licitação, buscar por seus documentos e realizar o download no formado PDF.  |
-        | Contexto/Ambiente | Um funcionário da Secretaria Municipal de Educação de Nova Iorque deseja verificar os detalhes de uma licitação acerca de um registro de preços para aquisição de materiais de escritório para demanda interna e salvar as informações para um arquivo PDF para anexá-las à um email.  |
+        | Objetivo | Acessar a lista de licitações desertas ou fracassadas, fazer uma busca pelo ano e filtrando por Modalidade, Status, Unidade, Número do Processo ou Número do Instrumento. Após encontrada, detalhar os dados da licitação, buscar por seus documentos e realizar o download no formato PDF.  |
+        | Contexto/Ambiente | Um funcionário da Secretaria Municipal de Educação de Nova Iorque deseja verificar os detalhes de uma licitação acerca de um registro de preços para aquisição de materiais de escritório para demanda interna e salvar as informações para um arquivo PDF para anexá-las a um e-mail.  |
         | Recursos | - Computador com acesso à internet;<br/>- Site da prefeitura;<br/> - Informações sobre a licitação  |
-        | Ator(es)    | Antônio Freitas, 28 anos, Funcionario da Secretaria Municipal de Educação |
-        | Episódios/Planejamento | 1. Antônio acessa o site da prefeitura municipal de Nova Iorque;<br/>2. Na página inicial, passa o mouse sobre a seção "Licitações e Contratos" no menu de navegação carrossel ;<br/>3. Procura na lista de opções o campo "Destas ou Fracassadas";<br/>4. Antônio visualiza a página de licitações e com o mouse, seleciona o ano de 2023;<br/>5. Uma lista de licitações é exibida na página;<br/>6. Antônio aplica o filtro de modalidade e número do processo obtendo o resultado exato que buscava; <br/>7. Ao clicar no botão "Detalhar", Antônio é redirecionado para a página com os detalhes sobre a licitação;<br/>8. Ele identifica campos sem preenchimento ou com mensagens de erro do sistema;<br/>9. Antônio rola a visualização para baixo e encontra o botão escrito "PDF". Após clicar, ele é redirecionado para uma nova aba com o arquivo, conseguindo realizar o download corretamente.  |
+        | Ator(es)    | Antônio Freitas, 28 anos, Funcionário da Secretaria Municipal de Educação |
+        | Episódios/Planejamento | 1. Antônio acessa o site da prefeitura municipal de Nova Iorque;<br/>2. Na página inicial, passa o mouse sobre a seção "Licitações e Contratos" no menu de navegação carrossel;<br/>3. Procura na lista de opções o campo "Desertas ou Fracassadas";<br/>4. Antônio visualiza a página de licitações e com o mouse, seleciona o ano de 2023;<br/>5. Uma lista de licitações é exibida na página;<br/>6. Antônio aplica o filtro de modalidade e número do processo obtendo o resultado exato que buscava; <br/>7. Ao clicar no botão "Detalhar", Antônio é redirecionado para a página com os detalhes sobre a licitação;<br/>8. Ele identifica campos sem preenchimento ou com mensagens de erro do sistema;<br/>9. Antônio rola a visualização para baixo e encontra o botão escrito "PDF". Após clicar, ele é redirecionado para uma nova aba com o arquivo, conseguindo realizar o download corretamente.  |
         | Ações | - Navegar até a seção correta do site;<br/>- Filtrar os resultados pelos campos desejados;<br/>- Clicar no botão de Detalhar;<br/> - Navegar até o botão de PDF e baixar o arquivo; |
         | Eventos | - Necessidade de informações acerca de uma licitação;<br/>- Busca pela licitação através de campos de filtro;<br/>- O arquivo desejado é baixado no formato PDF. |
-        | Restrições| - Informações de busca fornecidas à Antônio estarem incorretas |
+        | Restrições| - Informações de busca fornecidas a Antônio estarem incorretas |
         | Exceção | - Perda de conexão com a internet. |
         | Avaliação | O objetivo foi alcançado ao realizar o download do arquivo com as informações necessárias. |
 

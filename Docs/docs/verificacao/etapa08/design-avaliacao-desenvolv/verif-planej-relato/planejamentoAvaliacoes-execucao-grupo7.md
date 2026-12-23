@@ -36,7 +36,7 @@ O presente documento tem como objetivo apresentar a execução da verificação 
 
 Os resultados da avaliação foram satisfatórios, com exceção da questão 2, que necessita de alinhamento com os objetivos definidos no livro, e da questão 7, que necessita de adição do relato do storyboard.
 
-## Video da Verificação
+## Vídeo da Verificação
 
 <center>
 
@@ -57,4 +57,4 @@ Os resultados da avaliação foram satisfatórios, com exceção da questão 2, 
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 | 10/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 10/02/2025 | [Weverton Rodrigues](https://github.com/vevetin) 
+| 1.0 | 10/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 10/02/2025 | [Weverton Rodrigues](https://github.com/vevetin) |

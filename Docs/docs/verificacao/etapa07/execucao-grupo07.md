@@ -9,7 +9,7 @@ sidebar_position: 3
 O presente documento tem como objetivo apresentar a Lista de Verificação (disponibilizada no plano de ensino da disciplina e complementada com itens adicionais desenvolvidos pelo próprio grupo) dos Itens do Desenvolvimento do Projeto do Grupo 07.
 
 <center>
-**Video da Verificação do Grupo 07**
+**Vídeo da Verificação do Grupo 07**
 <iframe width="560" height="315" src="https://www.youtube.com/embed/oGhAirW00ME?si=Tdc9EuT7sckaDEHE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </center>
 
@@ -19,21 +19,21 @@ O presente documento tem como objetivo apresentar a Lista de Verificação (disp
 
 | O github pages possui: | Resposta  | Versão, Data e hora da avaliação  | Observação |
 |---|---|---|---|
-| 1 – O histórico de versão padronizado?  |nao|v1.0, 27/01/2025, 15:45| |
-| 2 – O(s) autor(es) e o(s) revisor(es) para cada artefato?  |nao|v1.0, 27/01/2025, 15:45| |
-| 3 – Referências bibliográficas e/ou bibliografia em todos os artefatos?    |nao|v1.0, 27/01/2025, 15:46| |
-| 4 – As tabelas e imagens possuem legenda e fonte e elas são chamadas dentro do texto? |nao|v1.0, 27/01/2025, 15:46| |
-| 5 – Um texto fazendo uma introdução dos artefatos? |nao|v1.0, 27/01/2025, 15:47| |
-| 7 – Ata(s) da(s) reuniões (com data, horário de início e do final, participantes, objetivo, atividades definidas etc). |nao|v1.0, 27/01/2025, 15:47| |
-| 8 – A gravação da reunião do grupo. |nao|v1.0, 27/01/2025, 15:48| |
-| 9 – Vídeo de apresentação na categoria “não listado” no YouTube?  |nao|v1.0, 27/01/2025, 15:48| |
-| 10 - Os métodos de avaliação a serem utilizados? |nao|v1.0, 27/01/2025, 15:40| |
-| 11 - Os problemas encontrados durante o teste de usabilidade estão listados e descritos de forma detalhada (local onde ocorreu, descrição e justificativa, discussão, indicando os fatores de usabilidade prejudicados e sugestões de solução)? |nao|v1.0, 27/01/2025, 15:49| |
-| 12 - Os dados coletados nos testes de usabilidade foram analisados qualitativa e quantitativamente?|nao|v1.0, 27/01/2025, 15:49| |
-| 13 - O relato detalha as tarefas que foram executadas pelos participantes durante o teste, incluindo a sequência de ações e o desempenho dos participantes? |nao|v1.0, 27/01/2025, 15:50| |
-| 14 - Sugestões específicas fornecidas pelos participantes que foram documentadas no relato? |nao|v1.0, 27/01/2025, 15:50| | 
-| 15 - Registro das avaliações, como vídeos das interações e áudios contendo os comentários dos participantes? |nao|v1.0, 27/01/2025, 15:52| |
-| 16 - Dados quantitativos representados por meio de tabelas ou gráficos para facilitar a análise e a interpretação dos resultados?|nao|v1.0, 27/01/2025, 15:52| |
+| 1 – O histórico de versão padronizado?  | Não |v1.0, 27/01/2025, 15:45| |
+| 2 – O(s) autor(es) e o(s) revisor(es) para cada artefato?  | Não |v1.0, 27/01/2025, 15:45| |
+| 3 – Referências bibliográficas e/ou bibliografia em todos os artefatos?    | Não |v1.0, 27/01/2025, 15:46| |
+| 4 – As tabelas e imagens possuem legenda e fonte e elas são chamadas dentro do texto? | Não |v1.0, 27/01/2025, 15:46| |
+| 5 – Um texto fazendo uma introdução dos artefatos? | Não |v1.0, 27/01/2025, 15:47| |
+| 7 – Ata(s) da(s) reuniões (com data, horário de início e do final, participantes, objetivo, atividades definidas etc). | Não |v1.0, 27/01/2025, 15:47| |
+| 8 – A gravação da reunião do grupo. | Não |v1.0, 27/01/2025, 15:48| |
+| 9 – Vídeo de apresentação na categoria “não listado” no YouTube?  | Não |v1.0, 27/01/2025, 15:48| |
+| 10 - Os métodos de avaliação a serem utilizados? | Não |v1.0, 27/01/2025, 15:40| |
+| 11 - Os problemas encontrados durante o teste de usabilidade estão listados e descritos de forma detalhada (local onde ocorreu, descrição e justificativa, discussão, indicando os fatores de usabilidade prejudicados e sugestões de solução)? | Não |v1.0, 27/01/2025, 15:49| |
+| 12 - Os dados coletados nos testes de usabilidade foram analisados qualitativa e quantitativamente?| Não |v1.0, 27/01/2025, 15:49| |
+| 13 - O relato detalha as tarefas que foram executadas pelos participantes durante o teste, incluindo a sequência de ações e o desempenho dos participantes? | Não |v1.0, 27/01/2025, 15:50| |
+| 14 - Sugestões específicas fornecidas pelos participantes que foram documentadas no relato? | Não |v1.0, 27/01/2025, 15:50| | 
+| 15 - Registro das avaliações, como vídeos das interações e áudios contendo os comentários dos participantes? | Não |v1.0, 27/01/2025, 15:52| |
+| 16 - Dados quantitativos representados por meio de tabelas ou gráficos para facilitar a análise e a interpretação dos resultados?| Não |v1.0, 27/01/2025, 15:52| |
 
 ## Bibliografia
 

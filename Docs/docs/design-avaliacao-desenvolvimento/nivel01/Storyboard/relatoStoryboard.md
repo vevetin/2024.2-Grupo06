@@ -12,7 +12,7 @@ O presente documento tem como objetivo relatar os resultados obtidos durante a a
 
 ### Objetivo e âmbito da avaliação
 
-O objetivo da avaliação do storyboard proposto visa buscar se a tarefa de fazer um pedido no e-SIC é claro e intuitivo para o usuário. A avaliação abrange a compreensão do fluxo de interação proposto, a identificação de possíveis problemas e a sugestão de melhorias para aprimorar a experiência do usuário. O storyboard utilizado nessa avaliação pode ser acessado aqui: [Storyboard 1 - Fazer um pedido no e-SIC](./storyboards.md#storyboard-1---fazer-um-pedido-no-e-sic).
+O objetivo da avaliação do storyboard proposto visa buscar se a tarefa de fazer um pedido no e-SIC é clara e intuitiva para o usuário. A avaliação abrange a compreensão do fluxo de interação proposto, a identificação de possíveis problemas e a sugestão de melhorias para aprimorar a experiência do usuário. O storyboard utilizado nessa avaliação pode ser acessado aqui: [Storyboard 1 - Fazer um pedido no e-SIC](./storyboards.md#storyboard-1---fazer-um-pedido-no-e-sic).
 
 ### Método de avaliação
 
@@ -39,9 +39,9 @@ Além disso, foi utilizado um questionário com 8 perguntas variadas entre quest
 | Objetivo | Pergunta | Resposta |
 |---|---|---|
 | Apropriação da Tecnologia | 1. Os usuários compreendem o objetivo de cada interação representada no storyboard? | Sim |
-| Apropriação da Tecnologia | 2. Os fluxos propostos são claros e intuitivos? | Sim, porém, o quarto quadrante ficou um pouco por parecer que era a prefeitura interagindo com o ator e não a transição para o site da prefeitura |
+| Apropriação da Tecnologia | 2. Os fluxos propostos são claros e intuitivos? | Sim, porém, o quarto quadrante ficou um pouco confuso por parecer que era a prefeitura interagindo com o ator e não a transição para o site da prefeitura |
 | Apropriação da Tecnologia | 3. Há evidências de que os usuários conseguiriam utilizar o sistema com base no que foi apresentado? | Sim |
-| Apropriação da Tecnologia | 4. Quais aspectos dos fluxos apresentados no storyboard podem impedir os usuários de adotarem o sistema em suas rotinas diárias? | No caso do usuário tiver dificuldades em utilizar dispositivos eletrônicos, no caso, um analfabeto tecnológico. |
+| Apropriação da Tecnologia | 4. Quais aspectos dos fluxos apresentados no storyboard podem impedir os usuários de adotarem o sistema em suas rotinas diárias? | Caso o usuário tenha dificuldades em utilizar dispositivos eletrônicos, no caso, um analfabeto tecnológico. |
 | Identificação de Problemas de Interação e Interface | 5. Existem elementos confusos ou difíceis de interpretar nos storyboards? | Não |
 | Identificação de Problemas de Interação e Interface | 6. Quais barreiras de interação podem surgir para os usuários ao realizarem as tarefas propostas? | Falta de acesso à internet, defeito no dispositivo utilizado e eventos externos que estão fora do controle do usuário. |
 | Identificação de Problemas de Interação e Interface | 7. A sequência de interações está clara, ou os usuários têm dificuldades em entender o que fazer a seguir? | Sim, está clara. Porém, no quadrante de realização do pedido, seria ideal disponibilizar uma espécie de protocolo para que o usuário consiga verificar o andamento do seu pedido.  |
@@ -61,7 +61,7 @@ Com base no questionário aplicado, foi possível identificar os seguintes probl
 
 - Falta de clareza na transição entre o ator usando o computador e acessando o site da prefeitura.
 
-- No quadrante de realização do pedido, há a falta de um protocole que mostre o andamento do pedido do usuário.
+- No quadrante de realização do pedido, há a falta de um protocolo que mostre o andamento do pedido do usuário.
 
 ### Sugestões de melhorias
 
@@ -89,7 +89,7 @@ A avaliação teve como objetivo analisar o [Storyboard 2 - Agendamento de Consu
 
 ### Método de avaliação
 
-O método de avaliação utilizado foi a entrevista semiestruturada, acordado com o [Planejamento da Avaliação do Storyboard](./planejamentoAvaliacaoStoryboard.md). Os dados relativos ao cronograma executado durante a entrevista está apresentado na Tabela 3:
+O método de avaliação utilizado foi a entrevista semiestruturada, acordado com o [Planejamento da Avaliação do Storyboard](./planejamentoAvaliacaoStoryboard.md). Os dados relativos ao cronograma executado durante a entrevista estão apresentados na Tabela 3:
 
 <center>
 
@@ -158,7 +158,7 @@ A avaliação teve como objetivo analisar o [Storyboard 5: Busca por licitação
 
 ### Método de avaliação
 
-O método de avaliação utilizado foi a entrevista semiestruturada, acordado com o [Planejamento da Avaliação do Storyboard](./planejamentoAvaliacaoStoryboard.md). Os dados relativos ao cronograma executado durante a entrevista está apresentado na Tabela 5:
+O método de avaliação utilizado foi a entrevista semiestruturada, acordado com o [Planejamento da Avaliação do Storyboard](./planejamentoAvaliacaoStoryboard.md). Os dados relativos ao cronograma executado durante a entrevista estão apresentados na Tabela 5:
 
 <center>
 
@@ -185,7 +185,7 @@ Além disso, foi utilizado um questionário com 8 perguntas variadas entre quest
 | Apropriação da Tecnologia | 2. Os fluxos propostos são claros e intuitivos? | Sim, bem simples |
 | Apropriação da Tecnologia | 3. Há evidências de que os usuários conseguiriam utilizar o sistema com base no que foi apresentado? | Sim |
 | Apropriação da Tecnologia | 4. Quais aspectos dos fluxos apresentados no storyboard podem impedir os usuários de adotarem o sistema em suas rotinas diárias? | Na página inicial não há muitas informações |
-| Identificação de Problemas de Interação e Interface | 5. Existem elementos confusos ou difíceis de interpretar nos storyboards? | Filtros no quarto quadro do styoryboard. Não há como saber o tipo de filtro |
+| Identificação de Problemas de Interação e Interface | 5. Existem elementos confusos ou difíceis de interpretar nos storyboards? | Filtros no quarto quadro do storyboard. Não há como saber o tipo de filtro |
 | Identificação de Problemas de Interação e Interface | 6. Quais barreiras de interação podem surgir para os usuários ao realizarem as tarefas propostas? | Não foram identificadas barreiras. |
 | Identificação de Problemas de Interação e Interface | 7. A sequência de interações está clara, ou os usuários têm dificuldades em entender o que fazer a seguir? | Sim, mas acredita que as licitações fracassadas podem ter cores diferentes |
 | Identificação de Problemas de Interação e Interface | 8. Os usuários têm acesso a todas as informações necessárias para concluir as tarefas ou há falta de clareza nas instruções? | Sim, possuem bons detalhes. |
@@ -225,7 +225,7 @@ A avaliação teve como objetivo analisar o [Storyboard 3: Emissão de Nota Fisc
 
 ### Método de avaliação
 
-O método de avaliação utilizado foi a entrevista semiestruturada, acordado com o [Planejamento da Avaliação do Storyboard](./planejamentoAvaliacaoStoryboard.md). Os dados relativos ao cronograma executado durante a entrevista está apresentado na Tabela 7:
+O método de avaliação utilizado foi a entrevista semiestruturada, acordado com o [Planejamento da Avaliação do Storyboard](./planejamentoAvaliacaoStoryboard.md). Os dados relativos ao cronograma executado durante a entrevista estão apresentados na Tabela 7:
 
 <center>
 
@@ -286,7 +286,7 @@ A avaliação foi registrada por meio da gravação da entrevista, disponível l
 ## Planejamento de reprojeto
 
 <center>
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 2</b> - Cronograma do Reprojeto.</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 9</b> - Cronograma do Reprojeto.</p>
 
 | Executador | Horário de Início | Horário de fim | Data |
 |:---:|:---:|---|---|
@@ -298,7 +298,7 @@ A avaliação foi registrada por meio da gravação da entrevista, disponível l
 
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 |  28/12/2024 | [Paulo Henrique](https://github.com/paulomh) | Criação do docummento do relato dos resultados da avaliação do storyboarrd e adição do relato da avaliação do storyboard - realizar um pedido no e-SIC  | 28/12/2024 | [Rodrigo Wendrel](https://github.com/rodwendrel) |
+| 1.0 |  28/12/2024 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento do relato dos resultados da avaliação do storyboard e adição do relato da avaliação do storyboard - realizar um pedido no e-SIC  | 28/12/2024 | [Rodrigo Wendrel](https://github.com/rodwendrel) |
 | 1.1 |  02/01/2025 | [Weverton Rodrigues](https://github.com/vevetin)  | adição do relato da avaliação do storyboard - agendamento de consulta médica para dona Lúcia | 02/01/2025 | [Paulo Henrique](https://github.com/paulomh) |
 | 1.2 |  05/01/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel)  | Adição do relato da avaliação do storyboard - busca por licitação fracassada | 05/01/2025 | [Weverton Rodrigues](https://github.com/vevetin) |
 | 1.3 |  05/01/2025 | [Necivaldo Amaral](https://github.com/junioramaral22)  | Adição do relato da avaliação do storyboard - envio de nota fiscal de serviço | 05/01/2025 | [Pedro Luiz](https://github.com/pedroluizfo) |

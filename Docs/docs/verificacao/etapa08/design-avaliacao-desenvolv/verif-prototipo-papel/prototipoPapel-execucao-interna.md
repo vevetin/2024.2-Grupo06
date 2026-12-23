@@ -10,11 +10,11 @@ O presente documento tem como objetivo apresentar a execução da verificação 
 
 ## Lista de Verificação
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Lista de Verificação Cenários</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Lista de Verificação Protótipo de Papel</p>
 
 | Categoria          | Questão | Resposta | Versão, Data e hora da avaliação | Sugestão | Observação |
 |--------------------|---------|----------|----------------------------------|-------|-----------|
-| Protótipo de Papel | 1. Uma página dedicada explicando os prótipo de papel?        |Conforme|v1.0, 10/02/2025 - 17:10|-|-|
+| Protótipo de Papel | 1. Uma página dedicada explicando os protótipos de papel?        |Conforme|v1.0, 10/02/2025 - 17:10|-|-|
 | Protótipo de Papel | 2. O(s) protótipo(s) de papel foram feitos à mão ou utilizando ferramentas digitais apropriadas? Ex: Marvel App. |Conforme|v1.0, 10/02/2025 - 17:10|-|-|
 | Protótipo de Papel | 3. São simples e objetivos?         |Conforme|v1.0, 10/02/2025 - 17:11|-|-|
 | Protótipo de Papel | 4. O(s) protótipo(s) de papel são apenas esboços conceituais?         |Conforme|v1.0, 10/02/2025 - 17:12|-|-|
@@ -28,7 +28,7 @@ O presente documento tem como objetivo apresentar a execução da verificação 
 
 Os resultados da avaliação foram satisfatórios, com todas as questões respondidas como "Conforme".
 
-## Video da Verificação
+## Vídeo da Verificação
 
 <center>
 
@@ -48,4 +48,4 @@ Os resultados da avaliação foram satisfatórios, com todas as questões respon
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 | 10/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 10/02/2025 | [Rodrigo Ferreira](https://github.com/rodwendrel)|
+| 1.0 | 10/02/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 10/02/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel)|

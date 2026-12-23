@@ -10,7 +10,7 @@ O presente documento tem como objetivo apresentar a execução da verificação 
 
 ## Lista de Verificação
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Lista de Verificação Perfil do Uuuário</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Lista de Verificação Perfil do Usuário</p>
 
 | Categoria        | Questão                                                                                  | Resposta | Versão, Data e hora da avaliação | Sugestão | Observação |
 |------------------|------------------------------------------------------------------------------------------|----------|----------------------------------|----------|------------|
@@ -27,10 +27,10 @@ O presente documento tem como objetivo apresentar a execução da verificação 
 
 ## Resultados
 
-O resultados foram em sua maioria positivos, com exceção da iteratividade da evolução de perfil do usuário onde a análise
+Os resultados foram em sua maioria positivos, com exceção da iteratividade da evolução de perfil do usuário onde a análise
 só foi realizada uma vez dentro do escopo da disciplina. 
 
-## Video da Verificação 
+## Vídeo da Verificação 
 <center>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/H07XQjP4kAQ?si=oJx_sWsYJWiV0X-6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

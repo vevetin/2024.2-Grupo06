@@ -27,20 +27,17 @@ Execução da verificação dos itens do desenvolvimento do projeto feita pelo m
 | 13 - As questões práticas da avaliação (sobre o recrutamento dos usuários que participarão da avaliação (onde e o perfil), quantos usuários participarão da avaliação e a razão dessa quantidade, presencial real ou remota; a preparação e o uso dos equipamentos necessários, os prazos; o orçamento; recursos de mão-de-obra necessária para conduzir a avaliação)? |Sim|v1.0, 28/12/2024, 15:10||
 | 14 - As questões éticas ( se os participantes da avaliação devem ser respeitados e não podem ser prejudicados direta ou indiretamente, nem durante os experimentos, nem após a divulgação dos resultados da avaliação.)? |Sim|v1.0, 28/12/2024, 15:11||
 | 15 - A estrutura do relatório do resultado da avaliação (os objetivos da avaliação; uma breve descrição do método de prototipação em papel; o número e o perfil de avaliadores e dos participantes; as tarefas executadas pelos participantes; lista de problemas encontrados etc)? |Sim|v1.0, 28/12/2024, 15:15||
-| 16 - Um cronograma (data e horário) e local para realização da avaliação do StoryBoard e da Análise das Tarefas? |Incompleto|v1.0, 28/12/2024, 15:16| As tabelas poderiam ter alguns horários, participantes e datas
- pré-definidas, depois apresentariam um cronograma executado após a
- realização das análises.|
-| 17 - Cada desenho do StoryBoard está relacionado uma especificação do artefato da Análise de Tarefas? |Sim|v1.0, 28/12/2024, 15:17||
-| 18 - quantidade de storyboards é igual a quantidade de integrantes do grupo?|Sim|v1.0, 28/12/2024, 15:16||
-| 19 - A definição do teste piloto e data para realização do teste piloto antes da avaliação? |Incompleto|v1.0, 28/12/2024, 15:17|O teste piloto poderia ter informações sobre quem vai realizar, data e
- horário.|
+| 16 - Um cronograma (data e horário) e local para realização da avaliação do Storyboard e da Análise das Tarefas? | Incompleto | v1.0, 28/12/2024, 15:16 | As tabelas poderiam ter alguns horários, participantes e datas pré-definidas, depois apresentariam um cronograma executado após a realização das análises. |
+| 17 - Cada desenho do Storyboard está relacionado a uma especificação do artefato da Análise de Tarefas? | Sim | v1.0, 28/12/2024, 15:17 | |
+| 18 - A quantidade de storyboards é igual à quantidade de integrantes do grupo? | Sim | v1.0, 28/12/2024, 15:16 | |
+| 19 - A definição do teste piloto e data para realização do teste piloto antes da avaliação? | Incompleto | v1.0, 28/12/2024, 15:17 | O teste piloto poderia ter informações sobre quem vai realizar, data e horário. |
 | 20 - O resultado do teste piloto não será apresentado no resultado da avaliação? |Não|v1.0, 28/12/2024, 15:17||
 | 21 - Os itens que o avaliador deve realizar/anotar durante a avaliação (listar os problemas encontrados, priorizar a correção dos problemas não resolvidos)? |Sim|v1.0, 28/12/2024, 15:17||
 
 
 ## Referências Bibliográficas
 
-> \- SALES, André. Plano de Ensino da disciplina Interação Humano Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+> \- SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
 
 ## Histórico de Versão
 ---

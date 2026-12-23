@@ -56,7 +56,7 @@ O entrevistador deve registrar de forma detalhada as sugestões e propostas de m
 Essas propostas devem ser objetivas e focadas em melhorar a usabilidade e atender às necessidades dos usuários de maneira eficaz.
 
 ### Registro da avaliação:
-A seção Registro da Avaliação tem como foco documentar todas as evidências coletadas durante o processo de avaliação, garantindo que as observações feitas pelos avaliadores sejam registradas de maneira precisa e confiável. Esta etapa incui as gravações tanto dos testes-piloto quanto a da avaliações junto aos usuários. A qualidade do registro deve ser priorizada, incluindo áudio, vídeo e anotações detalhadas sempre que possível. 
+A seção Registro da Avaliação tem como foco documentar todas as evidências coletadas durante o processo de avaliação, garantindo que as observações feitas pelos avaliadores sejam registradas de maneira precisa e confiável. Esta etapa inclui as gravações tanto dos testes-piloto quanto as das avaliações junto aos usuários. A qualidade do registro deve ser priorizada, incluindo áudio, vídeo e anotações detalhadas sempre que possível. 
 
 ### Planejamento de reprojeto:
 O planejamento de reprojeto tem como principal objetivo incorporar as melhorias necessárias no sistema com base nos resultados obtidos durante a avaliação. Essa etapa é essencial para validar o artefato junto aos usuários reais, garantindo que as mudanças implementadas atendam às necessidades identificadas e promovam uma experiência de uso mais eficiente e satisfatória. Durante o reprojeto, busca-se resolver os problemas apontados na avaliação, priorizando os ajustes mais críticos para assegurar que os usuários consigam realizar suas tarefas de forma eficiente, sem dificuldades ou obstáculos. É fundamental que, ao longo do processo, seja preservada a essência do projeto original, mantendo intactas as características fundamentais que sustentam o propósito do sistema, ao mesmo tempo em que são feitas somente as alterações necessárias e relevantes para o contexto.
@@ -77,9 +77,9 @@ A Tabela 2 apresenta um cronograma sugerido para o reprojeto, com início planej
 
 ## Bibliografia
 
-> \- Planejamento do Relato dos Resultados - Storyboard. Repositório do grupo Bilheteria Digial da disciplina de Interação Humano Computador da Universidade de Brasília, 2023. Disponível em: https://interacao-humano-computador.github.io/2023.1-BilheteriaDigital/analise-de-requisitos/principios/. Acesso em: 10 de dezembro 2024.
+> \- Planejamento do Relato dos Resultados - Storyboard. Repositório do grupo Bilheteria Digital da disciplina de Interação Humano Computador da Universidade de Brasília, 2023. Disponível em: https://interacao-humano-computador.github.io/2023.1-BilheteriaDigital/analise-de-requisitos/principios/. Acesso em: 10 de dezembro de 2024.
 
-> \- Planejamento do relato de resultados. Repositório do Grupo Dominio-Publico da disciplina de Interação Humano Computador da Universidade de Brasília, 2023. Disponível em: https://interacao-humano-computador.github.io/2023.2-Dominio-Publico/design_avalaiacao_desenvolvimento/nivel1/storyboard/planejamento_relato/. Acesso em: 10 de dezembro 2024.
+> \- Planejamento do relato de resultados. Repositório do Grupo Dominio-Publico da disciplina de Interação Humano Computador da Universidade de Brasília, 2023. Disponível em: https://interacao-humano-computador.github.io/2023.2-Dominio-Publico/design_avalaiacao_desenvolvimento/nivel1/storyboard/planejamento_relato/. Acesso em: 10 de dezembro de 2024.
 
 ## Referências Bibliográficas
 

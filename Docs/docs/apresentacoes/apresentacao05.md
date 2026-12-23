@@ -1,8 +1,12 @@
+---
+sidebar_position: 5
+---
+
 # Entrega 05
 
 ## Introdução
 
-O presente documento tem como objetivo disponibilizar o vídeo da quinta apresentação do projeto de Interação Humano Computador.
+O presente documento tem como objetivo disponibilizar o vídeo da quinta apresentação do projeto de Interação Humano-Computador.
 
 ## Vídeo da apresentação
 <center>

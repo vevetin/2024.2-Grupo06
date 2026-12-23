@@ -6,7 +6,7 @@ sidebar_position: 6
 
 ## Introdução
 
-No contexto das atividades avaliativas propostas na disciplina de Interação Humano Computador (IHC)<sup>[1](../planejamento/sitesAvaliados.md#referências-bibliográficas)</sup>, o grupo foi encarregado de realizar uma avaliação preliminar de cinco sites governamentais, com o objetivo de escolher um para uma análise mais aprofundada. A ideia inicial era que cada membro do grupo fizesse uma análise individual de um site, utilizando o framework DECIDE para o planejamento e as heurísticas de Nielsen para a execução. A avaliação foi dividida em duas etapas: a Atividade Avaliativa 1, que consistia na elaboração do planejamento da avaliação, e a Atividade Avaliativa 2, focada na execução do planejamento elaborado.
+No contexto das atividades avaliativas propostas na disciplina de Interação Humano-Computador (IHC)<sup>[1](../planejamento/sitesAvaliados.md#referências-bibliográficas)</sup>, o grupo foi encarregado de realizar uma avaliação preliminar de cinco sites governamentais, com o objetivo de escolher um para uma análise mais aprofundada. A ideia inicial era que cada membro do grupo fizesse uma análise individual de um site, utilizando o framework DECIDE para o planejamento e as heurísticas de Nielsen para a execução. A avaliação foi dividida em duas etapas: a Atividade Avaliativa 1, que consistia na elaboração do planejamento da avaliação, e a Atividade Avaliativa 2, focada na execução do planejamento elaborado.
 
 ## Sites Avaliados
 
@@ -27,7 +27,7 @@ _Observação: Este site foi considerado, mas não possui planejamento e execuç
 
 **Fundação Casa de Rui Barbosa**<sup>[5](../planejamento/sitesAvaliados.md#referências-bibliográficas)</sup>**:**  
 Dedicado à disseminação cultural, de pesquisa e do ensino sobre a história e a cultura brasileira.    
-Considerado por [Rodrigo Ferreira](https://github.com/rodwendrel "Github Rodrigo Ferreira")  
+Considerado por [Rodrigo Wendrel](https://github.com/rodwendrel "Github Rodrigo Wendrel")  
 _Observação: Este site foi considerado, mas não possui planejamento e execução documentados._
 
 **Nota Legal**<sup>[6](../planejamento/sitesAvaliados.md#referências-bibliográficas)</sup>**:**  
@@ -37,17 +37,17 @@ Considerado por [Weverton Rodrigues](https://github.com/vevetin "Github Weverton
 
 ## Referências Bibliográficas
 
-> \- BRASIL. Departamento de Trânsito do Distrito Federal. Detran-DF. Disponível em: https://www.detran.df.gov.br/. Acesso em: 25 out. 2024.  
+> 1. SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UnB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
 
-> \- BRASIL. Fundação Hemocentro de Brasília. Governo do Distrito Federal. Disponível em: https://www.fhb.df.gov.br/. Acesso em: 25 out. 2024. 
+> 2. BRASIL. Departamento de Trânsito do Distrito Federal. Detran-DF. Disponível em: https://www.detran.df.gov.br/. Acesso em: 25 out. 2024.
 
-> \- BRASIL. Prefeitura Municipal de Nova Iorque. Prefeitura Municipal de Nova Iorque. Disponível em: https://www.novaiorque.ma.gov.br/. Acesso em: 25 out. 2024.   
+> 3. BRASIL. Fundação Hemocentro de Brasília. Governo do Distrito Federal. Disponível em: https://www.fhb.df.gov.br/. Acesso em: 25 out. 2024.
 
-> \- BRASIL. Ministério da Cultura. Fundação Casa de Rui Barbosa. Disponível em: http://antigo.casaruibarbosa.gov.br/. Acesso em: 25 out. 2024.  
+> 4. BRASIL. Prefeitura Municipal de Nova Iorque. Portal da Prefeitura Municipal de Nova Iorque (MA). Disponível em: https://www.novaiorque.ma.gov.br/. Acesso em: 25 out. 2024.
 
-> \- BRASIL. Secretaria de Fazenda do Distrito Federal. Nota Legal. Disponível em: https://www.notalegal.df.gov.br/. Acesso em: 25 out. 2024.
+> 5. BRASIL. Ministério da Cultura. Fundação Casa de Rui Barbosa. Disponível em: http://antigo.casaruibarbosa.gov.br/. Acesso em: 25 out. 2024.
 
-> \- SALES, André. Plano de Ensino da disciplina Interação Humano Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+> 6. BRASIL. Secretaria de Fazenda do Distrito Federal. Nota Legal. Disponível em: https://www.notalegal.df.gov.br/. Acesso em: 25 out. 2024.
 
 ## Histórico de Versão
 ---

@@ -6,7 +6,7 @@ sidebar_position: 1
 
 ## Introdução
 
-O presente documento tem como objetivo apresentar o planejamento da verificação do artefato relacionado à Características da Plataforma.
+O presente documento tem como objetivo apresentar o planejamento da verificação do artefato relacionado às Características da Plataforma.
 
 ## Lista de Verificação
 
@@ -17,13 +17,13 @@ A tabela a seguir apresenta a lista de verificação das Características da Pla
 | Categoria | Questão | Resposta | Versão, Data e hora da avaliação | Fonte | Autor(es) |
 |-----------|---------|----------|----------------------------------|-------|-----------|
 | Objetivos | 1. A plataforma possui objetivos claramente definidos que atendem às necessidades dos usuários?|          |          |  Figuras [G.1](./caracteristicasPlataforma.md#apêndice-g---características-da-plataforma)(Apêndice G - Características da Plataforma) |   [Necivaldo Amaral](https://github.com/junioramaral22) e [Weverton Rodrigues](https://github.com/vevetin)   |
-| Objetivos | 2. A plataforma tem um modelo conceitual que o usuário consegue apreender rapidamente?|          |          |  Figuras [G.2](./caracteristicasPlataforma.md#apêndice-g---características-da-plataforma)(Apêndice G - Características da Plataforma) |   [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel) |
+| Objetivos | 2. A plataforma tem um modelo conceitual que o usuário consegue apreender rapidamente?|          |          |  Figuras [G.2](./caracteristicasPlataforma.md#apêndice-g---características-da-plataforma)(Apêndice G - Características da Plataforma) |   [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel) |
 | Design da Interface e Interação | 3. A interface da plataforma utiliza uma linguagem familiar ao usuário?|          |          |  Figuras [G.3](./caracteristicasPlataforma.md#apêndice-g---características-da-plataforma)(Apêndice G - Características da Plataforma) |     [Necivaldo Amaral](https://github.com/junioramaral22) |
-| Design da Interface e Interação | 4. A plataforma fornece instruções claras sobre como utilizar suas funcionalidades?|          |          |  Figuras [G.4](./caracteristicasPlataforma.md#apêndice-g---características-da-plataforma)(Apêndice G - Características da Plataforma) |     [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Ferreira](https://github.com/rodwendrel)|
+| Design da Interface e Interação | 4. A plataforma fornece instruções claras sobre como utilizar suas funcionalidades?|          |          |  Figuras [G.4](./caracteristicasPlataforma.md#apêndice-g---características-da-plataforma)(Apêndice G - Características da Plataforma) |     [Necivaldo Amaral](https://github.com/junioramaral22), [Paulo Henrique](https://github.com/paulomh) e [Rodrigo Wendrel](https://github.com/rodwendrel)|
 | Design da Interface e Interação | 5. A navegação na plataforma é intuitiva e eficiente?|          |          |  Figuras [G.5](./caracteristicasPlataforma.md#apêndice-g---características-da-plataforma)(Apêndice G - Características da Plataforma) | [Weverton Rodrigues](https://github.com/vevetin) |
-| Design da Interface e Interação | 6. A plataforma previne erros de interação e oferece mecanismos de recuperação?|          |          |  Figuras [G.6](./caracteristicasPlataforma.md#apêndice-g---características-da-plataforma)(Apêndice G - Características da Plataforma) | [Rodrigo Ferreira](https://github.com/rodwendrel) |
+| Design da Interface e Interação | 6. A plataforma previne erros de interação e oferece mecanismos de recuperação?|          |          |  Figuras [G.6](./caracteristicasPlataforma.md#apêndice-g---características-da-plataforma)(Apêndice G - Características da Plataforma) | [Rodrigo Wendrel](https://github.com/rodwendrel) |
 | Contexto e Uso da Plataforma | 7. A plataforma é adaptável aos diferentes níveis de conhecimento dos usuários?|          |          |  Figuras [G.7](./caracteristicasPlataforma.md#apêndice-g---características-da-plataforma)(Apêndice G - Características da Plataforma) | [Paulo Henrique](https://github.com/paulomh)   |
-| Contexto e Uso da Plataforma | 8. A plataforma monitora o feedback dos usuários para identificar oportunidades de melhoria?|          |          |  Figuras [G.8](./caracteristicasPlataforma.md#apêndice-g---características-da-plataforma)(Apêndice G - Características da Plataforma) | [Rodrigo Ferreira](https://github.com/rodwendrel) e [Necivaldo Amaral](https://github.com/junioramaral22)   |
+| Contexto e Uso da Plataforma | 8. A plataforma monitora o feedback dos usuários para identificar oportunidades de melhoria?|          |          |  Figuras [G.8](./caracteristicasPlataforma.md#apêndice-g---características-da-plataforma)(Apêndice G - Características da Plataforma) | [Rodrigo Wendrel](https://github.com/rodwendrel) e [Necivaldo Amaral](https://github.com/junioramaral22)   |
 
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Necivaldo Amaral](https://github.com/junioramaral22) </p>
@@ -112,7 +112,7 @@ Os resultados obtidos através da aplicação da inspeção da lista de verifica
 <center>
 <p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura G.7 </b>Nível de Conhecimento Usuários</p>
 
-![Nível de Conhecimento Usúarios](../../assets/caracteristicasPlataforma6.png)
+![Nível de Conhecimento Usuários](../../assets/caracteristicasPlataforma6.png)
 
 <p style={{ textAlign: 'center', fontSize: '18px' }}><b>Fonte:</b> BARBOSA (2021, p. 221, Capítulo 9)</p>
 

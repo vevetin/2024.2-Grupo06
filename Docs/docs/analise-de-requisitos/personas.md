@@ -31,7 +31,7 @@ Ao integrar essas representações no processo de design, as personas tornam-se 
 |  Nome  |   João Ricardo   |
 |  Foto  |   ![persona1](../analise-de-requisitos/assets/persona1.png) Imagem:  persona 1 |
 | Descrição | João Ricardo, 35 anos, Professor da rede municipal de ensino | 
-| Relacionamentos |  Familiares, amigas, e Henrique colega de profissão|
+| Relacionamentos |  Familiares, amigas e Henrique, colega de profissão|
 | Tipo| Persona primária |
 | Informações | João é formado em História e trabalha na rede municipal, lecionando para turmas do ensino médio. Ele é comprometido com a educação pública e busca constantemente formas de inovar suas aulas, utilizando ferramentas digitais e metodologias ativas. Nos momentos livres, João participa de eventos culturais e encontros pedagógicos.|
 | Objetivos |  Facilitar o acesso a materiais de ensino, acompanhar informações sobre eventos educacionais e se manter atualizado com as mudanças nas políticas educacionais municipais.  |
@@ -43,14 +43,14 @@ Ao integrar essas representações no processo de design, as personas tornam-se 
 
 <p align="center"> Autor: [Necivaldo Amaral](https://github.com/junioramaral22)</p>
 
-### Carmen Lucia
+### Carmen Lúcia
 <p align="center">Tabela 2: Segunda persona.</p>
 
 
 |    |    |
 | :----: | :---------------------: |
-|  Nome  |   Camern Lucia   |
-|  Foto  |   ![persona1](../analise-de-requisitos/assets/persona2.png) Imagem:  persona 2 |
+|  Nome  |   Carmen Lúcia   |
+|  Foto  |   ![persona2](../analise-de-requisitos/assets/persona2.png) Imagem: persona 2 |
 | Descrição |  Dona Lúcia, 68 anos, aposentada e moradora de um bairro residencial |
 | Relacionamentos | Familiares, vizinhos e grupos da comunidade local | 
 | Tipo| Persona primária |
@@ -71,10 +71,10 @@ Ao integrar essas representações no processo de design, as personas tornam-se 
 |    |    |
 | :----: | :---------------------: |
 |  Nome  |   Leonardo Almeida     |
-|  Foto  |   ![persona1](../analise-de-requisitos/assets/persona3.png) Imagem: persona 3 |
+|  Foto  |   ![persona3](../analise-de-requisitos/assets/persona3.png) Imagem: persona 3 |
 | Descrição | Leonardo Almeida, 60 anos, empresário do setor de varejo |
 | Relacionamentos | Sócios, funcionários e contatos da prefeitura local | 
-| Tipo| Persona Secundaria |
+| Tipo| Persona secundária |
 | Informações | Leonardo é dono de uma loja de roupas e precisa acessar informações sobre tributos, licitações e regulamentações para manter seu negócio em conformidade. Ele é focado em resultados e valoriza a praticidade. Seu dia a dia é corrido, dividido entre gerenciar a equipe, atender clientes e acompanhar as finanças da empresa.|
 | Objetivos |   Facilitar o acesso a documentos e informações necessárias para regularizar e expandir seu negócio, como editais de licitação e guias de pagamento de impostos. |
 | Habilidades | Familiaridade intermediária com tecnologia, utilizando planilhas e softwares de gestão empresarial. |
@@ -95,7 +95,7 @@ Ao integrar essas representações no processo de design, as personas tornam-se 
 | Nome  | Carlos Eduardo |
 | Foto | ![persona4](../analise-de-requisitos/assets/CarlosEduardo.png) Imagem: antipersona |
 | Descrição | Carlos Eduardo, 42 anos, empresário do setor financeiro |
-| Relacionamentos | Sócios, clientes corporativos, e associações do setor financeiro |
+| Relacionamentos | Sócios, clientes corporativos e associações do setor financeiro |
 | Tipo | Antipersona |
 | Informações | Carlos é dono de uma empresa de investimentos e, embora tenha uma grande experiência em tecnologia, seu interesse é restrito ao setor financeiro. Ele raramente acessa sites de prefeituras ou plataformas públicas, já que suas necessidades estão concentradas em ferramentas especializadas para negócios e finanças. Carlos não utiliza os serviços oferecidos por prefeituras e não tem interesse em atividades comunitárias ou eventos sociais. |
 | Objetivos | Maximizar os lucros de sua empresa e gerenciar seus investimentos, sem interesse por eventos ou serviços oferecidos pela prefeitura. |
@@ -110,10 +110,9 @@ Ao integrar essas representações no processo de design, as personas tornam-se 
 
 
 ## Referências Bibliográficas
-> \- COOPER, Alan; REIMANN, Robert; CRONIN, Dave. About Face 3: The Essentials of Interaction Design. 3. ed. Indianapolis: Wiley Publishing, 2007. Acesso em 28 nov. 2024  p. 104
+> \- COOPER, Alan; REIMANN, Robert; CRONIN, Dave. **About Face 3: The Essentials of Interaction Design**. 3. ed. Indianapolis: Wiley Publishing, 2007. p. 104.
 
-## Bibliografia
-> \- COOPER, Alan; REIMANN, Robert; CRONIN, Dave. About Face 3: The Essentials of Interaction Design. 3. ed. Indianapolis: Wiley Publishing, 2007. Acesso em 28 nov. 2024
+> \- COURAGE, Catherine; BAXTER, Kathy. **Understanding Your Users: A Practical Guide to User Requirements Methods, Tools, and Techniques**. San Francisco: Morgan Kaufmann, 2005.
 
 
 ## Histórico de Versão

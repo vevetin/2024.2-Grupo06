@@ -75,10 +75,10 @@ A avaliação será realizada conforme a tabela abaixo, com a definição dos re
 
 | Entrevistador | Entrevistado(a) | Horário Início | Horário Fim | Data | Local |
 |---|---|:---:|:---:|:---:|---|
-| [Necivaldo Amaral](https://github.com/junioramaral22) | 17:10 | 17:20 | Lago Sul | 31/12/2024 | Presencialmente |
+| [Necivaldo Amaral](https://github.com/junioramaral22) | Lucas de Souza | 17:10 | 17:20 | 31/12/2024 | Lago Sul (presencialmente) |
 | [Paulo Henrique](https://github.com/paulomh)| Igor Abreu | 10:10 | 10:20 | 19/12/2024 | Campus UnB Gama |
 | [Pedro Luiz](https://github.com/pedroluizfo) | A definir | A definir | A definir | 17/12/2024 - 09/01/2025 | Presencialmente | 
-| [Rodrigo Ferreira](https://github.com/rodwendrel) | Moyses Carvalho | 13:00 | 13:30 | 03/01/2025 | Biblioteca Nacional de Brasília | 
+| [Rodrigo Wendrel](https://github.com/rodwendrel) | Moyses Carvalho | 13:00 | 13:30 | 03/01/2025 | Biblioteca Nacional de Brasília | 
 | [Weverton Rodrigues](https://github.com/vevetin) | Vanessa Oliveira | 13:40 | 13:50 | 27/12/2024 | Casa da entrevistada |
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin)</p>
@@ -93,9 +93,9 @@ Baseado no [termo de consentimento geral](../../../analise-de-requisitos/aspecto
 
 ### Termo de Consentimento (Adaptado)
 
-Somos o Grupo 06 da que está participando do projeto do site da Prefeitura Municipal de Nova Iorque para a disciplina de Interação Humano-Computador, ministrada pelo Prof. André Barros de Sales na Faculdade de Ciências e Tecnologias em Engenharia da Universidade de Brasília (FCTE - UnB) no período de 2024.2. Nessa etapa do projeto, buscamos avaliar a qualidade de uso dos storyboards desenvolvidos para o site. Para decidir sobre o seu consentimento, é importante que você conheça as seguintes informações sobre a pesquisa:  <br/>
+Somos o Grupo 06, que está participando do projeto do site da Prefeitura Municipal de Nova Iorque para a disciplina de Interação Humano-Computador, ministrada pelo Prof. André Barros de Sales na Faculdade de Ciências e Tecnologias em Engenharia da Universidade de Brasília (FCTE - UnB) no período de 2024.2. Nessa etapa do projeto, buscamos avaliar a qualidade das análises de tarefas desenvolvidas para o site. Para decidir sobre o seu consentimento, é importante que você conheça as seguintes informações sobre a pesquisa:  <br/>
 - Os dados coletados durante a entrevista destinam-se estritamente a atividades de análise e desenvolvimento do
-site da Prefeitura Municiapl de Nova Iorque.
+site da Prefeitura Municipal de Nova Iorque.
 -  Nossa equipe tem o compromisso de divulgar os resultados de nossas pesquisas para o entrevistado. A divulgação
 desses resultados pauta-se no respeito à sua privacidade, e o anonimato dos participantes será preservado em
 quaisquer documentos que elaborarmos.
@@ -120,7 +120,7 @@ O teste piloto consiste em uma execução prévia da avaliação, com o objetivo
 **Detalhes:**  
 - Data: 17/12/2024
 - Horário: 11:00 às 11:20
-- Integrantes responsáveis: Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Ferreira, Weverton Rodrigues
+- Integrantes responsáveis: Paulo Henrique, Pedro Luiz, Necivaldo Amaral, Rodrigo Wendrel, Weverton Rodrigues
 - Local: Campus UnB Gama (presencialmente)
 
 ## Resultado do Teste Piloto
@@ -131,9 +131,9 @@ Como dito no [planejamento da avaliação do storyboard](../Storyboard/planejame
 <iframe width="560" height="315" src="https://www.youtube.com/embed/pevPKX113NY?si=FB_INRkd9nhfEqdI&amp;start=265" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </center>
 
-Da parte da avaliação da análise de tarefas, foi identificado uma falta de clareza nas perguntas feitas, o que dificultou a compreensão do entrevistado. Além disso, ainda sobre o termo de consentimento, o teste piloto evidenciou a necessidade de uma maior clareza e objetividade no que será feito durante a realização da entrevista no termo de consentimento.
+Da parte da avaliação da análise de tarefas, foi identificada uma falta de clareza nas perguntas feitas, o que dificultou a compreensão do entrevistado. Além disso, ainda sobre o termo de consentimento, o teste piloto evidenciou a necessidade de uma maior clareza e objetividade no que será feito durante a realização da entrevista no termo de consentimento.
 
-Feita essas reflexões, os erros identificados serão corrigidos para que a entrevista seja realizada de forma mais eficiente e eficaz.
+Feitas essas reflexões, os erros identificados serão corrigidos para que a entrevista seja realizada de forma mais eficiente e eficaz.
 
 ## Referências Bibliográficas
 

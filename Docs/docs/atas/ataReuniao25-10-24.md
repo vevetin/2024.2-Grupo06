@@ -4,8 +4,7 @@ sidebar_position: 1
 
 # Ata da reunião do dia 25/10/2024
 
-## <a>1. Data, Horário, Duração e Local</a>
-
+## 1. Data, Horário, Duração e Local
 As informações sobre data, horário, duração e local estão detalhadas a seguir:
 
 - **Data:** 25/10/2024
@@ -14,8 +13,7 @@ As informações sobre data, horário, duração e local estão detalhadas a seg
 - **Local:** Microsoft Teams, Online
 
 
-## <a>2. Participantes</a>
-
+## 2. Participantes
 Segue abaixo na tabela 1 a relação de presença dos participantes.
 
 <center>
@@ -33,16 +31,13 @@ Segue abaixo na tabela 1 a relação de presença dos participantes.
 </center>
 
 
-## <a>3. Pontos de Discussão Importantes</a>
-
+## 3. Pontos de Discussão Importantes
 Foi realizada uma discussão acerca dos sites avaliados por cada membro, em que cada integrante apresentou sua respectiva avaliação do site escolhido. Após a apresentação de cada membro, foi realizada uma votação para decidir qual site seria escolhido para a análise de escopo.
 
-## <a>4. Decisões</a>
+## 4. Decisões
+Com base na votação realizada, o site escolhido para a análise de escopo foi o site da [Prefeitura Municipal de Nova Iorque](https://www.novaiorque.ma.gov.br). Além disso, os membros Paulo Henrique e Weverton Rodrigues ficaram encarregados de montar o cronograma do projeto para dar início ao desenvolvimento do projeto na disciplina.
 
-Com base na votação realizada, o site escolhido para a análise de escopo foi o site da [Prefeitura Municipal de Nova Iorque](https://www.novaiorque.ma.gov.br). Além disso, os membros Paulo Henrique e Weverton Rodrigues ficaram encarregados de montar o cronograma do projeto para dar início ao desenvolvimento do projeto na discplina.
-
-## <a>5. Gravação da Reunião</a>
-
+## 5. Gravação da Reunião
 <iframe width="560" height="315" src="https://www.youtube.com/embed/_53UYUBQ3L0?si=HdIzCpf0IQzuvLDg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 

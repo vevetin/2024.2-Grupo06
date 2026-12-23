@@ -6,7 +6,7 @@ sidebar_position: 1
 
 ## Introdução
 
-O planejamento da verificação dos itens do desenvolvimento do projeto norteiam o avaliador para que os artefatos produzidos na etapa sejam verificados e sua qualidade seja mantida. Nesta fase, são verificados os artefatos produzidos ao longo do projeto, assegurando que atendam aos requisitos estabelecidos e estejam livres de defeitos. A verificação é essencial para identificar e corrigir problemas precocemente, evitando retrabalho.
+O planejamento da verificação dos itens do desenvolvimento do projeto norteia o avaliador para que os artefatos produzidos na etapa sejam verificados e sua qualidade seja mantida. Nesta fase, são verificados os artefatos produzidos ao longo do projeto, assegurando que atendam aos requisitos estabelecidos e estejam livres de defeitos. A verificação é essencial para identificar e corrigir problemas precocemente, evitando retrabalho.
 
 ## Objetivo
 
@@ -37,13 +37,13 @@ O objetivo deste documento é apresentar o planejamento da verificação dos ite
 | 17 – Foram utilizadas no mínimo duas técnicas para coletar dados e levantar os requisitos dos usuários (quanto mais melhor)?                      |          |                                  |            |
 | 18 – Os Cenários?                                                                                                                                 |          |                                  |            |
 | 19 – A análise de tarefas?                                                                                                                        |          |                                  |            |
-| 20 – Uma atividade para cada integrante do grupo que deve estar modelizado em ao menos duas técnicas para especificar as tarefas?                 |          |                                  |            |
+| 20 – Uma atividade para cada integrante do grupo que deve estar modelada em ao menos duas técnicas para especificar as tarefas?                 |          |                                  |            |
 | 21 – Utilizaram alguma técnica para especificar as tarefas?                                                                                       |          |                                  |            |
 
 
-# Lista de Verificação (Itens Membros do Grupo)
+## Lista de Verificação (Itens Membros do Grupo)
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Itens do Desenvolvimento do Projeto (Membros)</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 2</b> - Itens do Desenvolvimento do Projeto (Membros)</p>
 
 | O GitHub Pages possui:                                                                                       | Resposta  | Versão, Data e Hora da Avaliação | Observação   | Autor(es)  |
 |-------------------------------------------------------------------------------------------------------------|-----------|----------------------------------|--------------|------------|
@@ -66,7 +66,7 @@ O objetivo deste documento é apresentar o planejamento da verificação dos ite
 
 ## Referências Bibliográficas
 
-> 1. SALES, André. Plano de Ensino da disciplina Interação Humano Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+> 1. SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
 
 ## Histórico de Versão
 
@@ -74,5 +74,5 @@ O objetivo deste documento é apresentar o planejamento da verificação dos ite
 
 | Versão |    Data    | Autor(es)                                    | Descrição                                                                   | Data de Revisão | Revisor(es)                                      |
 | :----: | :--------: | -------------------------------------------- | --------------------------------------------------------------------------- | :-------------: | ------------------------------------------------ |
-|  1.0   | 12/11/2024 | [Paulo Henrique](https://github.com/paulomh) | Criação do planejamento dos itens do desenvolvimento do projeto da etapa 01 |   12/11/2024    | [Weverton Rodrigues](https://github.com/vevetin) |
+|  1.0   | 12/11/2024 | [Paulo Henrique](https://github.com/paulomh) | Criação do planejamento dos itens do desenvolvimento do projeto da etapa 02 |   12/11/2024    | [Weverton Rodrigues](https://github.com/vevetin) |
 |  1.1   | 12/11/2024 | [Pedro Luiz](https://github.com/pedroluizfo) | Preenchimento da tabela e linkagem das respectivas páginas                  |   12/11/2024    | [Weverton Rodrigues](https://github.com/vevetin) |

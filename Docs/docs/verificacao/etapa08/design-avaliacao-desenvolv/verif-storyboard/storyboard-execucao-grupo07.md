@@ -28,9 +28,9 @@ O presente documento tem como objetivo apresentar a execução da verificação 
 
 ## Resultados
 
-Os resultados foram conformes em sua maioria com exceção do quinto item onde a terceira tarefa não está devidamente descrita. Também foi encontrado um pequeno de formatação a partir deste ponto do texto.
+Os resultados foram conformes em sua maioria com exceção do quinto item onde a terceira tarefa não está devidamente descrita. Também foi encontrado um pequeno erro de formatação a partir deste ponto do texto.
 
-## Video da Verificação 
+## Vídeo da Verificação 
 <center>
 <iframe width="560" height="315" src="https://www.youtube.com/embed/N754XqbMIeU?si=kkbYCfyokkImWoqo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

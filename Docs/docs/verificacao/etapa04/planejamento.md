@@ -6,7 +6,7 @@ sidebar_position: 1
 
 ## Introdução
 
-O planejamento da verificação  dos itens do desenvolvimento do projeto norteiam o avaliador para que os artefatos produzidos na etapa sejam verificados e sua qualidade seja mantida. Nesta fase, são verificados os artefatos produzidos ao longo do projeto, assegurando que atendam aos requisitos estabelecidos e estejam livres de defeitos. A verificação é essencial para identificar e corrigir problemas precocemente, evitando retrabalho.
+O planejamento da verificação dos itens do desenvolvimento do projeto norteia o avaliador para que os artefatos produzidos na etapa sejam verificados e sua qualidade seja mantida. Nesta fase, são verificados os artefatos produzidos ao longo do projeto, assegurando que atendam aos requisitos estabelecidos e estejam livres de defeitos. A verificação é essencial para identificar e corrigir problemas precocemente, evitando retrabalho.
 
 ## Objetivo
 
@@ -34,15 +34,15 @@ O objetivo deste documento é apresentar o planejamento da verificação dos ite
 | 14 - As questões éticas ( se os participantes da avaliação devem ser respeitados e não podem ser prejudicados direta ou indiretamente, nem durante os experimentos, nem após a divulgação dos resultados da avaliação.)? ||||
 | 15 - A estrutura do relatório do resultado da avaliação (os objetivos da avaliação; uma breve descrição do método de prototipação em papel; o número e o perfil de avaliadores e dos participantes; as tarefas executadas pelos participantes; lista de problemas encontrados etc)? ||||
 | 16 - Um cronograma (data e horário) e local para realização da avaliação do StoryBoard e da Análise das Tarefas? ||||
-| 17 - Cada desenho do StoryBoard está relacionado uma especificação do artefato da Análise de Tarefas? ||||
-| 18 - quantidade de storyboards é igual a quantidade de integrantes do grupo?||||
+| 17 - Cada desenho do StoryBoard está relacionado a uma especificação do artefato da Análise de Tarefas? ||||
+| 18 - quantidade de storyboards é igual à quantidade de integrantes do grupo?||||
 | 19 - A definição do teste piloto e data para realização do teste piloto antes da avaliação? |||![2](../assets/teste-piloto.jfif)  BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.276  cap 11, 2022.|
 | 20 - O resultado do teste piloto não será apresentado no resultado da avaliação? ||||
 | 21 - Os itens que o avaliador deve realizar/anotar durante a avaliação (listar os problemas encontrados, priorizar a correção dos problemas não resolvidos)? ||||
 
-# Lista de Verificação (Itens Membros do Grupo)
+## Lista de Verificação (Itens Membros do Grupo)
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Itens do Desenvolvimento do Projeto (Membros)</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 2</b> - Itens do Desenvolvimento do Projeto (Membros)</p>
 
 | O github pages possui: | Resposta  | Versão, Data e hora da avaliação | Observação | Autor(es) |                               
 |--- |---|---|---|---|  
@@ -64,7 +64,7 @@ O objetivo deste documento é apresentar o planejamento da verificação dos ite
 
 > \- BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, 2022. Disponível em: https://leanpub.com/ihc-ux. Acesso em: 09 dez. 2024.
 
-> \- SALES, André. Plano de Ensino da disciplina Interação Humano Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+> \- SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
 
 
 ## Histórico de Versão
