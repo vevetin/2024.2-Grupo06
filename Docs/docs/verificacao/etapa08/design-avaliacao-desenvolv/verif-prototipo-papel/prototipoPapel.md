@@ -24,7 +24,7 @@ A tabela a seguir apresenta a lista de verificação dos Protótipo de Papel. Va
 | Protótipo de Papel | 6. A quantidade de protótipos é igual ao número de membros?        |          |                                  |       | [Necivaldo Amaral](https://github.com/junioramaral22) e [Weverton Rodrigues](https://github.com/vevetin) |
 
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulohm) </p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh) </p>
 
 ## Resultados
 
@@ -32,7 +32,7 @@ Os resultados obtidos através da aplicação da inspeção da lista de verifica
 
 ## Referências Bibliográficas
 
-> \- PREECE, Jenny; ROGERS, Yvonne; SHARP, Helen. Interaction design: beyond human-computer interaction. 1. ed. New York: J. Wiley & Sons, 2002. Capítulo 08: Design, Prototipação e Construção. Disponível em: libgen.li/file.php?md5=02236874c9b62b7d9aed9ec21639968a. Acesso em: 02 jan. 2025.
+> \- PREECE, Jenny; ROGERS, Yvonne; SHARP, Helen. Interaction design: beyond human-computer interaction. 1. ed. New York: J. Wiley & Sons, 2002. Capítulo 08: Design, Prototipação e Construção.
 
 ## Apêndice A - Protótipo de Papel
 

@@ -26,7 +26,7 @@ O presente documento tem como objetivo apresentar a execcução da verificação
 | Princípios Gerais | 10. Dos princípios gerais abordados, possui um tópico sobre projeto para erros? |Não Conforme|v1.0, 03/02/2025 - 13:03|Adicionar um tópico sobrer projeto para erros. |-|
 
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulohm) </p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh) </p>
 
 ## Resultados
 
@@ -38,7 +38,7 @@ A verificação do artefato relacionado aos Princípios Gerais foi realizada e a
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/yR7XVHkZeaQ?si=ZGtOvBqYyBkt5Fhg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulohm) </p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh) </p>
 
 </center>
 

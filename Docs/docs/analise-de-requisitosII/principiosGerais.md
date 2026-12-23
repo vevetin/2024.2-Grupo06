@@ -143,14 +143,15 @@ No caso da página 'Fale Conosco' do site da Prefeitura, ao se deparar com um er
 
 ## Referências
 
-> <a id="REF1" href="#anchor_1">1.</a> BARBOSA, S. D. J.; SILVA, B. S. Interação Humano-Computador. Rio de Janeiro: Elsevier, 2011.
+> 1. BARBOSA, S. D. J.; SILVA, B. S. Interação Humano-Computador. Rio de Janeiro: Elsevier, 2010.
 >
-> <a id="REF2" href="#anchor_2">2.</a> Norman, D.A. & Draper, S.W. User Centered System Design. Hillsdale, NJ: Lawrence Erlbaum, 1986.
+> 2. NORMAN, D. A.; DRAPER, S. W. User Centered System Design. Hillsdale, NJ: Lawrence Erlbaum, 1986.
 
 ## Bibliografia
 
-> > \-  Universidade de Brasília (UnB), Campus UnB Gama: Faculdade de Ciências e Tecnologias em Engenharia. Documentação do projeto de Interação Humano-Computador: Dominio Publico. Semestre 2023.2, Universidade de Brasília, Gama, 2023. Disponível em: https://interacao-humano-computador.github.io/2023.2-Dominio-Publico/analise_de_requisitos/principios_gerais/ Acesso em: 02 dez. 2024.  
+> \- Universidade de Brasília (UnB), Campus UnB Gama: Faculdade de Ciências e Tecnologias em Engenharia. Documentação do projeto de Interação Humano-Computador: Domínio Público. Semestre 2023.2, Universidade de Brasília, Gama, 2023. Disponível em: https://interacao-humano-computador.github.io/2023.2-Dominio-Publico/analise_de_requisitos/principios_gerais/. Acesso em: 02 dez. 2024.
 
+## Histórico de Versão
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|

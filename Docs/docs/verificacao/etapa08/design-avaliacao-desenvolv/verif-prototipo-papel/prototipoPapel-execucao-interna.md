@@ -22,7 +22,7 @@ O presente documento tem como objetivo apresentar a execução da verificação 
 | Protótipo de Papel | 6. A quantidade de protótipos é igual ao número de membros?        |Conforme|v1.0, 10/02/2025 - 17:13|-|-|
 
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulohm) </p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh) </p>
 
 ## Resultados
 
@@ -41,7 +41,7 @@ Os resultados da avaliação foram satisfatórios, com todas as questões respon
 
 ## Bibliografia
 
-> \- PREECE, Jenny; ROGERS, Yvonne; SHARP, Helen. Interaction design: beyond human-computer interaction. 1. ed. New York: J. Wiley & Sons, 2002. Disponível em: libgen.li/file.php?md5=02236874c9b62b7d9aed9ec21639968a. Acesso em: 02 jan. 2025.
+> \- PREECE, Jenny; ROGERS, Yvonne; SHARP, Helen. Interaction design: beyond human-computer interaction. 1. ed. New York: J. Wiley & Sons, 2002.
 
 
 ## Histórico de Versão

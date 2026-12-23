@@ -1,8 +1,8 @@
 ---
-sidebar_position: 2
+sidebar_position: 3
 ---
 
-# Perfil do Usuário - Execução da Verificação Interna Grupo 07
+# Perfil do Usuário - Execução da Verificação Grupo 07
 
 ## Introdução
 

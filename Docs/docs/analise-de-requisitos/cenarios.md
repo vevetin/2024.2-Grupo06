@@ -121,9 +121,9 @@ A combinação desses dois modelos resultou em uma estrutura abrangente, que inc
 
    <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh)<br/></p>
   </TabItem>
-  <TabItem value="C05" label="Cenário 05" default>
+  <TabItem value="C05" label="Cenário 05">
     <p style={{ textAlign: 'center', fontSize: '20px' }}><b>Tabela 6</b> - Busca por licitações</p>
-        <a id="tabela5-utilizacao-esic"></a>
+        <a id="tabela6-busca-licitacao"></a>
         |Elemento| Descrição |                     
         |:---:|---|
         | Objetivo | Acessar a lista de licitações desertas ou fracassadas, fazer uma busca pelo ano e filtrando por Modalidade, Status, Unidade, Número do Processo ou Número do Instrumento. Após encontrada, detalhar os dados da licitação, buscar por seus documentos e realizar o download no formado PDF.  |
@@ -142,7 +142,7 @@ A combinação desses dois modelos resultou em uma estrutura abrangente, que inc
 </Tabs>
 
 
-# Referência Bibliográfica
+## Referência Bibliográfica
 > \- BARBOSA, Simone, et al. Interação Humano-Computador. 1. ed. Rio de Janeiro: Elsevier, 2010. 
 
 > \- Rosson, M.B. & Carroll, J.M. Scenario-Based Development of Human-Computer Interaction. San Francisco, CA: Morgan Kaufmann Publishers, 2002.
@@ -150,7 +150,7 @@ A combinação desses dois modelos resultou em uma estrutura abrangente, que inc
 > \-  Universidade de Brasília (UnB), Campus UnB Gama: Faculdade de Ciências e Tecnologias em Engenharia. Documentação do projeto de Interação Humano-Computador: Banco Central. Semestre 2023.1, Universidade de Brasília, Gama, 2023. Disponível em: https://interacao-humano-computador.github.io/2023.1-BancoCentral/#/. Acesso em: 6 nov. 2024.  
 
 
-# Bibliografia
+## Bibliografia
 > \- BARBOSA, Simone, et al. Interação Humano-Computador. 1. ed. Rio de Janeiro: Elsevier, 2010. 
 
 

@@ -120,7 +120,7 @@ Tendo como base o [termo de consentimento geral](../../analise-de-requisitos/asp
 
 ## E - Avaliar, interpretar e apresentar os dados
 
-A avaliação dos dados coletados será conduzida de acordo com as etapas descritas no documento [Planejamento do Relato do Protótipo de Alta Fidelidade](./planejamentoDoRelatoAvaliacaoProtipoAltaFidelidade.md).
+A avaliação dos dados coletados será conduzida de acordo com as etapas descritas no documento [Planejamento do Relato do Protótipo de Alta Fidelidade](./planejamentoDoRelatoAvaliacaoPrototipoAltaFidelidade.md).
 
 Os dados das entrevistas semiestruturadas e da avaliação heurística serão organizados, codificados e analisados para identificar padrões, dificuldades e oportunidades de melhoria. Os resultados serão apresentados de forma estruturada, destacando problemas encontrados, sugestões de melhoria e lições aprendidas, com base nas análises dos feedbacks dos participantes e dos problemas de interface identificados.
 

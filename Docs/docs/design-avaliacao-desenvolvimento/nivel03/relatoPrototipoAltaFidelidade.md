@@ -6,7 +6,7 @@ sidebar_position: 4
 
 ## Introdução
 
-O presente documento tem como objetivo relatar os resultados obtidos durante a avaliação dos Protótipos de Alta Fidelidade do sistema proposto. A avaliação foi conduzida com o intuito de identificar as alternativas de design, verificar a conformidade com os padrões estabelecidos e apontar problemas na interação e na interface do usuário. A análise foi realizada com base no [Planejamento da Avaliação dos Protótipos de Alta Fidelidade](./planejamentoAvaliacaoPrototipoAltaFidelidade.md), que descreve as abordagens e métodos adotados para a avaliação, e a organização dos dados segue as diretrizes descritas no [Planejamento do Relato dos Protótipos de Alta Fidelidade](./planejamentoDoRelatoAvaliacaoProtipoAltaFidelidade.md).
+O presente documento tem como objetivo relatar os resultados obtidos durante a avaliação dos Protótipos de Alta Fidelidade do sistema proposto. A avaliação foi conduzida com o intuito de identificar as alternativas de design, verificar a conformidade com os padrões estabelecidos e apontar problemas na interação e na interface do usuário. A análise foi realizada com base no [Planejamento da Avaliação dos Protótipos de Alta Fidelidade](./planejamentoAvaliacaoPrototipoAltaFidelidade.md), que descreve as abordagens e métodos adotados para a avaliação, e a organização dos dados segue as diretrizes descritas no [Planejamento do Relato dos Protótipos de Alta Fidelidade](./planejamentoDoRelatoAvaliacaoPrototipoAltaFidelidade.md).
 
 ## Cronograma Executado
 
@@ -25,8 +25,8 @@ O presente documento tem como objetivo relatar os resultados obtidos durante a a
 |[Rodrigo Wendrel](https://github.com/rodwendrel) | Luis | 14:50 | 15:00 | 24/01/2025  | [Busca por licitação fracassada](./prototipoDeAltaFidelidade.md#protótipo-de-alta-fidelidade-3---busca-por-licitação-fracassada) | Campus UnB Gama, conteiner EJ |
 |[Rodrigo Wendrel](https://github.com/rodwendrel) |Willian| 15:00 | 15:10 | 24/01/2025 | [Busca por licitação fracassada](./prototipoDeAltaFidelidade.md#protótipo-de-alta-fidelidade-3---busca-por-licitação-fracassada) | Campus UnB Gama, conteiner EJ  |
 |[Rodrigo Wendrel](https://github.com/rodwendrel) |Rafael| 15:10 | 15:20 | 24/01/2025 |  [Busca por licitação fracassada](./prototipoDeAltaFidelidade.md#protótipo-de-alta-fidelidade-3---busca-por-licitação-fracassada) | Campus UnB Gama, conteiner EJ |
-|[Necivaldo Amaral](https://github.com/junioramaral22) |Lucas| 16:10 | 16:20 | 04/02/2025 |  [Envio de Nota Fiscal de Serviço](./prototipoDeAltaFidelidade.md#protótipo-de-alta-fidelidade-4---envio-de-nota-fiscal-de-serviço---busca-por-licitação-fracassada) | Residência do entrevistado |
-|[Necivaldo Amaral](https://github.com/junioramaral22) |Layner| 16:10 | 16:20 | 04/02/2025 |  [Envio de Nota Fiscal de Serviço](./prototipoDeAltaFidelidade.md#protótipo-de-alta-fidelidade-4---envio-de-nota-fiscal-de-serviço---busca-por-licitação-fracassada) | Residência do entrevistado |
+|[Necivaldo Amaral](https://github.com/junioramaral22) |Lucas| 16:10 | 16:20 | 04/02/2025 |  [Envio de Nota Fiscal de Serviço](./prototipoDeAltaFidelidade.md#protótipo-de-alta-fidelidade-4---envio-de-nota-fiscal-de-serviço) | Residência do entrevistado |
+|[Necivaldo Amaral](https://github.com/junioramaral22) |Layner| 16:10 | 16:20 | 04/02/2025 |  [Envio de Nota Fiscal de Serviço](./prototipoDeAltaFidelidade.md#protótipo-de-alta-fidelidade-4---envio-de-nota-fiscal-de-serviço) | Residência do entrevistado |
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin)</p>
 
@@ -561,15 +561,13 @@ Os resultados obtidos indicam uma alta usabilidade das funcionalidades testadas.
 
 ## Planejamento de reprojeto
 
-## Bibliografia
+## Referências Bibliográficas
 
 > 1. BARBOSA, Simone Diniz Junqueira et al. Interação humano-computador e experiência do usuário. 1. ed. Rio de Janeiro: Simone Diniz Junqueira Barbosa, 2021. Capítulo 12: Métodos de Avaliação de IHC. Páginas 301-304. Autopublicação. ISBN: 978-65-00-19677-1.
 
-> 2. ROSA, José Guilherme Santa. Avaliação e Projeto No Deisng de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade.
+> 2. ROSA, José Guilherme Santa. Avaliação e Projeto no Design de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade.
 
 > 3. BARBOSA, Simone Diniz Junqueira et al. Interação humano-computador e experiência do usuário. 1. ed. Rio de Janeiro: Simone Diniz Junqueira Barbosa, 2021. Capítulo 12: Métodos de Avaliação de IHC, página 282. ISBN: 978-65-00-19677-1.
-
-## Referências Bibliográficas
 
 ## Histórico de Versão
 
@@ -578,5 +576,5 @@ Os resultados obtidos indicam uma alta usabilidade das funcionalidades testadas.
 |  1.0   | 24/01/2025 | [Weverton Rodrigues](https://github.com/vevetin) | Criação do documento                             |   25/01/2025    | [Paulo Henrique](https://github.com/paulomh)          |
 |  1.1   | 26/01/2025 | [Paulo Henrique](https://github.com/paulomh)     | Adicionando Resultado - Fazer um pedido no e-SIC |   26/01/2025    | [Necivaldo Amaral](https://github.com/junioramaral22) |
 |  1.2   | 26/01/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel) | Adicionando - Licitação Fracassada               |  26/01/2025     |  [Weverton Rodrigues](https://github.com/vevetin) |
-|  1.3   | 07/02/2025 | [Necivaldo Amaral](https://github.com/junioramral22) | Adicionando - Envio de nota fiscal              |  07/02/2025     |  [Rodrigo Wendrel](https://github.com/rodwendrel) |
+|  1.3   | 07/02/2025 | [Necivaldo Amaral](https://github.com/junioramaral22) | Adicionando - Envio de nota fiscal              |  07/02/2025     |  [Rodrigo Wendrel](https://github.com/rodwendrel) |
 

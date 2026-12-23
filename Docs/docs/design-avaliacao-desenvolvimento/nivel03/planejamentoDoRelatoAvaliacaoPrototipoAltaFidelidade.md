@@ -1,5 +1,5 @@
 ---
-sidebar_position: 2
+sidebar_position: 3
 ---
 
 # Planejamento do Relato dos Protótipos de Alta Fidelidade
@@ -49,7 +49,7 @@ O relatório também incluirá as seguintes informações:
 * Lista de participantes presentes na avaliação.
 * Link para acessar o protótipo de alta fidelidade avaliado.
 
-Para a avaliação heurística, os protótipos serão avaliados com base nos princípios heurísticos de Nielsen, explicitados por Barbosa e Silva<sup>[4](./planejamentoDoRelatoAvaliacaoProtipoAltaFidelidade.md#referências-bibliográficas)</sup>, que incluem os seguintes critérios:
+Para a avaliação heurística, os protótipos serão avaliados com base nos princípios heurísticos de Nielsen, explicitados por Barbosa e Silva<sup>[4](./planejamentoDoRelatoAvaliacaoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>, que incluem os seguintes critérios:
 
 - Visibilidade do status do sistema
 - Correspondência entre o sistema e o mundo real
@@ -69,7 +69,7 @@ Para eventuais violações, o avaliador especificará com uma imagem da parte do
 
 ![tela principal agendamento de consulta](./assets/formAvaliacaoHeuristica.png)
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Fonte: (MACIEL et al. 2003, pág. 12)<sup>[3](./planejamentoDoRelatoAvaliacaoProtipoAltaFidelidade.md#bibliografia)</sup></p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Fonte: (MACIEL et al. 2003, pág. 12)<sup>[3](./planejamentoDoRelatoAvaliacaoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup></p>
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh)</p>
 
 </center>

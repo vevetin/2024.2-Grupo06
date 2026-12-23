@@ -6,7 +6,7 @@ sidebar_position: 2
 
 ## Introdução
 
-Feito o [planejamento da verificação dos itens do desenvolvimento do projeto](../etapa03/planejamento.md), o presente documento tem como objetivo apresentar a execução do planejamento de verificação dos artefatos do próprio grupo, com base em uma lista de verificação disponibilizada no plano de ensino da disciplina<sup>[1](../etapa01/execucao-interna.md#referências-bibliográficas)</sup>.
+Feito o [planejamento da verificação dos itens do desenvolvimento do projeto](../etapa03/planejamento.md), o presente documento tem como objetivo apresentar a execução do planejamento de verificação dos artefatos do próprio grupo, com base em uma lista de verificação disponibilizada no plano de ensino da disciplina<sup>[1](./execucao-interna.md#bibliografia)</sup>.
 
 <p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Itens do Desenvolvimento do Projeto</p>
 

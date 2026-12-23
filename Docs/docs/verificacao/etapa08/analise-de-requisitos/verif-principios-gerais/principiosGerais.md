@@ -28,7 +28,7 @@ A tabela a seguir apresenta a lista de verificação dos Princípios Gerais do p
 | Princípios Gerais | 10. Dos princípios gerais abordados, possui um tópico sobre projeto para erros? |          |                                  |  Figura [F.12](./principiosGerais.md#apêndice-f---princípios-gerais) |[Necivaldo Amaral](https://github.com/junioramaral22) e [Weverton Rodrigues](https://github.com/vevetin)|
 
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulohm) </p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh) </p>
 
 ## Resultados
 

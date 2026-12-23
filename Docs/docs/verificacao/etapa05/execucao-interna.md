@@ -36,7 +36,7 @@ Feito o [planejamento da verificação dos itens do desenvolvimento do projeto](
 | 19 -  O usuário é capaz de navegar facilmente entre as diferentes partes do protótipo sem confusão ou erro?|Sim|05/01/2025, 17:28|![4](../assets/etapa5-q19.jfif)  BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.318  cap 12, 2022.|
 | 20 - Todos os problemas graves de usabilidade foram identificados e priorizados para correção?|Sim|05/01/2025, 17:28|![5](../assets/etapa5-q20.jfif)  BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.318  cap 12, 2022.|
 | 21 - A definição do teste piloto e data para realização do teste piloto antes da avaliação? |Não|05/01/2025, 17:28 | Não foi possível reunir os integrantes do grupo nem encontrar participantes fora do grupo que estivessem disponíveis durante esse período. |
-| 22 - Os itens que o avaliador deve realizar/anotar durante a avaliação (listar os problemas encontrados, priorizar a correção dos problemas não resolvidos)? | Sim | 05/01/2025, 17:31 |![7](../assets/etapa5-q20.jfif)  BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.319  cap 12, 2022.|
+| 22 - Os itens que o avaliador deve realizar/anotar durante a avaliação (listar os problemas encontrados, priorizar a correção dos problemas não resolvidos)? | Sim | 05/01/2025, 17:31 |![7](../assets/etapa5-q22.jfif)  BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.319  cap 12, 2022.|
 
 ## Resultado
 

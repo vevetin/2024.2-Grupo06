@@ -10,7 +10,7 @@ O planejamento da verificação  dos itens do desenvolvimento do projeto norteia
 
 ## Objetivo
 
-O objetivo deste documento é apresentar o planejamento da verificação dos itens do desenvolvimento do projeto, verificando se os artefatos produzidos durante a etapa estão de acordo com uma lista de verificação disponibilizada no plano de ensino da disciplina<sup>[1](../etapa05/planejamento.md#referências-bibliográficas)</sup>, complementada com itens adicionais desenvolvidos pelo próprio grupo.
+O objetivo deste documento é apresentar o planejamento da verificação dos itens do desenvolvimento do projeto, verificando se os artefatos produzidos durante a etapa estão de acordo com uma lista de verificação disponibilizada no plano de ensino da disciplina<sup>[1](./planejamento.md#referência-bibliográfica)</sup>, complementada com itens adicionais desenvolvidos pelo próprio grupo.
 
 ## Lista de Verificação
 
@@ -39,7 +39,7 @@ O objetivo deste documento é apresentar o planejamento da verificação dos ite
 | 19 -  O usuário é capaz de navegar facilmente entre as diferentes partes do protótipo sem confusão ou erro?|||![3](../assets/etapa5-q19.jfif)  BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.318  cap 12, 2022.|
 | 20 - Todos os problemas graves de usabilidade foram identificados e priorizados para correção?|||![4](../assets/etapa5-q20.jfif)  BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.318  cap 12, 2022.|
 | 21 - A definição do teste piloto e data para realização do teste piloto antes da avaliação? |||![5](../assets/teste-piloto.jfif)  BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.276  cap 11, 2022.|
-| 22 - Os itens que o avaliador deve realizar/anotar durante a avaliação (listar os problemas encontrados, priorizar a correção dos problemas não resolvidos)? |||![6](../assets/etapa5-q20.jfif)  BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.319  cap 12, 2022.|
+| 22 - Os itens que o avaliador deve realizar/anotar durante a avaliação (listar os problemas encontrados, priorizar a correção dos problemas não resolvidos)? |||![6](../assets/etapa5-q22.jfif)  BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.319  cap 12, 2022.|
 
 
 ## Bibliografia

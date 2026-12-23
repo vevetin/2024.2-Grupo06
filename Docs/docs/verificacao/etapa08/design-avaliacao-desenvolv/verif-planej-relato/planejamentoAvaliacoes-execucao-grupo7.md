@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1
+sidebar_position: 3
 ---
 
 # Planejamento da Avaliação e do Relato dos Resultados - Execução (Grupo 07)

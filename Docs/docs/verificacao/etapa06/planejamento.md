@@ -10,7 +10,7 @@ O planejamento da verificação  dos itens do desenvolvimento do projeto norteia
 
 ## Objetivo
 
-O objetivo deste documento é apresentar o planejamento da verificação dos itens do desenvolvimento do projeto, verificando se os artefatos produzidos durante a etapa estão de acordo com uma lista de verificação disponibilizada no plano de ensino da disciplina<sup>[1](../etapa06/planejamento.md#referências-bibliográficas)</sup>, complementada com itens adicionais desenvolvidos pelo próprio grupo.
+O objetivo deste documento é apresentar o planejamento da verificação dos itens do desenvolvimento do projeto, verificando se os artefatos produzidos durante a etapa estão de acordo com uma lista de verificação disponibilizada no plano de ensino da disciplina<sup>[1](./planejamento.md#referência-bibliográfica)</sup>, complementada com itens adicionais desenvolvidos pelo próprio grupo.
 
 ## Lista de Verificação
 

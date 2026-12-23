@@ -41,7 +41,7 @@ O método de avaliação utilizado foi a entrevista semiestruturada com base no 
 
 | Objetivo | Pergunta | Resposta |
 |---|---|---|
-| Ideias e Alternativas de Design | 1. Qual das alternativas de design do protótipo de papel é mais eficiente e fácil de aprender? | O entrevistado optou por seguir o fluxo de acessar o e-SIC através do ícone que encontrava-se no carrosel no centro da página inicial do protótipo ([figura 03](./prototipoDePapel.md#figura03)), visto que a opção de buscar pelo "mapa do site" exigia um esforço maior. | 
+| Ideias e Alternativas de Design | 1. Qual das alternativas de design do protótipo de papel é mais eficiente e fácil de aprender? | O entrevistado optou por seguir o fluxo de acessar o e-SIC através do ícone que encontrava-se no carrosel no centro da página inicial do protótipo ([figura 03](./prototipoDePapel.md#protótipo-de-papel-1---fazer-um-pedido-no-e-sic)), visto que a opção de buscar pelo "mapa do site" exigia um esforço maior. | 
 | Ideias e Alternativas de Design | 2. Qual alternativa de design os usuários preferem? Por quê? | Como mencionado anteriormente, ele preferiu acessar a página do e-sic pelo ícone presente no carrosel por ser uma opção mais rápida e eficiente.|
 | Ideias e Alternativas de Design | 3. Qual alternativa de design se espera que tenha um impacto negativo menor ao ser adotada? | Durante a avaliação, o usuário não percebeu que o ícone estava presente em um carrosel no protótipo. Portanto, substituir o carrosel por um componente estático com as funcionalidades mais acessadas do site na página principal, deixando claro e evidente os botões de acesso.|
 | Problemas na Interação e Interface | 4. Os usuários conseguem operar o protótipo de papel? Eles atingem seus objetivos de maneira eficiente? Com que frequência cometem erros?| Sim, o usuário conseguiu operar o protótipo de papel com certa maestria, atingindo seu objetivo de realizar um pedido no e-sic com demasiada eficiência sem cometer erros.| 
@@ -69,7 +69,7 @@ Das heurísticas analisadas, o fluxo de acessar a página do e-sic pelo "mapa do
 
 ### Seleção dos participantes
 
-Por motivos pessoais, o participante selecionado no [planejamento da avaliação](./planejamentoAvaliacaoPrototipoDePapel.md#cronogramaEntrevista) não pôde participar, sendo o seu substituto o entrevistado João Arthur. O participante selecionado foi o João Artur, de 21 anos, que se enquadra no grupo de [Cidadãos em Geral (faixa etária predominante: 18 a 60 anos)](../../analise-de-requisitos/perfilDeUsuario.md#conclusão). João possui experiência uma boa experiência com tecnologia, representando um usuário dessa faixa etária com familiaridade intermediária a avançada em usar interfaces digitais.
+Por motivos pessoais, o participante selecionado no [planejamento da avaliação](./planejamentoAvaliacaoPrototipoDePapel.md#prazos) não pôde participar, sendo o seu substituto o entrevistado João Arthur. O participante selecionado foi o João Artur, de 21 anos, que se enquadra no grupo de [Cidadãos em Geral (faixa etária predominante: 18 a 60 anos)](../../analise-de-requisitos/perfilDeUsuario.md#conclusão). João possui experiência uma boa experiência com tecnologia, representando um usuário dessa faixa etária com familiaridade intermediária a avançada em usar interfaces digitais.
 
 ### Sugestões de melhorias
 

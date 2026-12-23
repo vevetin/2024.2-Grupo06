@@ -204,7 +204,7 @@ Navegando pelo carrossel de ícones:
 O usuário identifica o carrossel na página principal e localiza o ícone da ouvidoria visualmente.
 <p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 13</b> - Página principal </p>
     <center>
-        ![pp4](./assets//pp4.jpg)
+        ![pp4](./assets/pp4.jpg)
     </center>
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Pedro Luiz](https://github.com/pedroluizfo)</p>
 
@@ -212,7 +212,7 @@ Posicionando o mouse diretamente sobre o ícone da ouvidoria:
 Quando o usuário encontra o ícone da ouvidoria diretamente, uma descrição é exibida ao passar o mouse, indicando a funcionalidade antes de clicar.
 <p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 14</b> - Menu suspenso </p>
     <center>
-        ![PP004](./assets//PP004.jpg)
+        ![PP004](./assets/PP004.jpg)
     </center>
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Pedro Luiz](https://github.com/pedroluizfo)</p>
 
@@ -224,7 +224,7 @@ O usuário, já familiarizado com o site, localiza rapidamente o link "Canal Ele
 Ao acessar a seção da ouvidoria virtual, o usuário tem a opção de preencher uma nova solicitação ou acompanhar uma solicitação existente.
 <p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 15</b> - Página da ouvidoria </p>
     <center>
-        ![pp04](./assets//pp04.jpg)
+        ![pp04](./assets/pp04.jpg)
     </center>
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Pedro Luiz](https://github.com/pedroluizfo) </p>
 Nova solicitação:
@@ -256,7 +256,7 @@ Uma mensagem de confirmação é exibida com o código de acompanhamento gerado 
 O código pode ser anotado para acompanhamento futuro.
 <p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 16</b> - Página da ouvidoria </p>
     <center>
-        ![PP0004](./assets//PP0004.jpg)
+        ![PP0004](./assets/PP0004.jpg)
     </center>
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Pedro Luiz](https://github.com/pedroluizfo) </p>
 
@@ -377,22 +377,22 @@ Após o envio do formulário é notificado ao usuário a emissão com possibilid
 
 ## Referências Bibliográficas
 
-> 1. PREECE, Jenny; ROGERS, Yvonne; SHARP, Helen. Interaction design: beyond human-computer interaction. 1. ed. New York: J. Wiley & Sons, 2002. Capítulo 08: Design, Prototipação e Construção. Página 261. Disponível em: [libgen.li/file.php?md5=02236874c9b62b7d9aed9ec21639968a](https://libgen.li/file.php?md5=02236874c9b62b7d9aed9ec21639968a). Acesso em: 02 jan. 2025.
+> 1. PREECE, Jenny; ROGERS, Yvonne; SHARP, Helen. Interaction design: beyond human-computer interaction. 1. ed. New York: J. Wiley & Sons, 2002. Capítulo 08: Design, Prototipação e Construção. Página 261.
 
-> 2. PREECE, Jenny; ROGERS, Yvonne; SHARP, Helen. Interaction design: beyond human-computer interaction. 1. ed. New York: J. Wiley & Sons, 2002. Capítulo 08: Design, Prototipação e Construção. Página 261. Disponível em: [libgen.li/file.php?md5=02236874c9b62b7d9aed9ec21639968a](https://libgen.li/file.php?md5=02236874c9b62b7d9aed9ec21639968a). Acesso em: 02 jan. 2025.
+> 2. PREECE, Jenny; ROGERS, Yvonne; SHARP, Helen. Interaction design: beyond human-computer interaction. 1. ed. New York: J. Wiley & Sons, 2002. Capítulo 08: Design, Prototipação e Construção. Página 261.
 
-> 3. PREECE, Jenny; ROGERS, Yvonne; SHARP, Helen. Interaction design: beyond human-computer interaction. 1. ed. New York: J. Wiley & Sons, 2002. Capítulo 08: Design, Prototipação e Construção. Página 262-263. Disponível em: [libgen.li/file.php?md5=02236874c9b62b7d9aed9ec21639968a](https://libgen.li/file.php?md5=02236874c9b62b7d9aed9ec21639968a). Acesso em: 02 jan. 2025.
+> 3. PREECE, Jenny; ROGERS, Yvonne; SHARP, Helen. Interaction design: beyond human-computer interaction. 1. ed. New York: J. Wiley & Sons, 2002. Capítulo 08: Design, Prototipação e Construção. Página 262-263.
 
 ## Histórico de Versão
 
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
 | 1.0 | 02/01/2025 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 02/01/2025 | [Weverton Rodrigues](https://github.com/vevetin)  |
-| 1.1 | 05/01/2025 | [Paulo Henrique](https://github.com/paulomh) | Protótipo - Realizar pedido no e-SIC | 05/01/2025 | [Rodrigo Wendrel](https://github.com/junioramaral22)  |
-| 1.2 | 05/01/2025 | [Pedro Luiz](https://github.com/pedroluizfo) | Protótipo - Registrar chamado na ouvidoria | 05/01/2025 | [Rodrigo Wendrel](https://github.com/junioramaral22)  |
+| 1.1 | 05/01/2025 | [Paulo Henrique](https://github.com/paulomh) | Protótipo - Realizar pedido no e-SIC | 05/01/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel)  |
+| 1.2 | 05/01/2025 | [Pedro Luiz](https://github.com/pedroluizfo) | Protótipo - Registrar chamado na ouvidoria | 05/01/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel)  |
 | 1.3 | 05/01/2025 | [Paulo Henrique](https://github.com/paulomh) | Imagens do protótipo - Realizar pedido no e-SIC | 05/01/2025 | [Pedro Luiz](https://github.com/pedroluizfo)  |
 | 1.4 | 05/01/2025 | [Weverton Rodrigues](https://github.com/vevetin) | Protótipo - Agendamento de Consulta Médica | 05/01/2025 | [Paulo Henrique](https://github.com/paulomh) |
 | 1.5 | 05/01/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel) | Imagens do protótipo - Buscar por licitação fracassada | 05/01/2025 | [Paulo Henrique](https://github.com/paulomh)  |
-| 1.6 | 14/01/2025 | [Necivaldo Amaral](https://github.com/junioramaral) | Imagens do protótipo - Envio de Nota Fiscal de Serviço | 05/01/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel)  |
+| 1.6 | 14/01/2025 | [Necivaldo Amaral](https://github.com/junioramaral22) | Imagens do protótipo - Envio de Nota Fiscal de Serviço | 05/01/2025 | [Rodrigo Wendrel](https://github.com/rodwendrel)  |
 
 

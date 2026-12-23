@@ -1,27 +1,17 @@
 // @ts-check
-// `@type` JSDoc annotations allow editor autocompletion and type checking
-// (when paired with `@ts-check`).
-// There are various equivalent ways to declare your Docusaurus config.
-// See: https://docusaurus.io/docs/api/docusaurus-config
-
 import {themes as prismThemes} from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Prefeitura Municipal de Nova Iorque',
-  tagline: 'Dinosaurs are cool',
+  tagline: 'Avaliação e Reprojeto de IHC — Prefeitura Municipal de Nova Iorque (MA)',
   favicon: 'img/favicon.ico',
 
-  // Set the production url of your site here
   url: 'https://vevetin.github.io',
-  // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/2024.2-Grupo06/',
 
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'vevetin', // Usually your GitHub org/user name.
-  projectName: '2024.2-Grupo06', // Usually your repo name.
+  organizationName: 'vevetin',
+  projectName: '2024.2-Grupo06',
   deploymentBranch: 'gh-pages',
 
   onBrokenLinks: 'throw',
@@ -31,12 +21,9 @@ const config = {
     },
   },
 
-  // Even if you don't use internationalization, you can use this field to set
-  // useful metadata like html lang. For example, if your site is Chinese, you
-  // may want to replace "en" with "zh-Hans".
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en'],
+    defaultLocale: 'pt-BR',
+    locales: ['pt-BR'],
   },
 
   presets: [
@@ -46,8 +33,6 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
         },
         blog: false,
         theme: {
@@ -60,12 +45,11 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      // Replace with your project's social card
-      image: 'img/docusaurus-social-card.jpg',
+      image: 'img/ny-logo.png',
       navbar: {
         title: 'Prefeitura Municipal de Nova Iorque',
         logo: {
-          alt: 'My Site Logo',
+          alt: 'Logo da Prefeitura Municipal de Nova Iorque',
           src: 'img/logo.svg',
         },
         items: [
@@ -84,7 +68,7 @@ const config = {
       },
       footer: {
         style: 'dark',
-        copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+        copyright: `Copyright © ${new Date().getFullYear()} Prefeitura Municipal de Nova Iorque — Projeto IHC (Grupo 06). Construído com Docusaurus.`,
       },
       prism: {
         theme: prismThemes.github,

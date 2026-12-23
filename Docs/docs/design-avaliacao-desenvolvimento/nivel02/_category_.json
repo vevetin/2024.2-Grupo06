@@ -1,8 +1,8 @@
 {
-    "label": "Nível 2",
-    "position": 2,
-    "link": {
-      "type": "generated-index",
-      "description": "Registro dos artefatos Protótipos de Papel, Planejamento da Avaliação do Protótipo de Papel, Planejamento do Relato dos Resultados da Avaliação do Protótipo de Papel"
-    }
+  "label": "Nível 2",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Registro dos Protótipos de Papel, Planejamento da Avaliação, Planejamento do Relato e Relato dos Resultados do Protótipo de Papel."
+  }
 }

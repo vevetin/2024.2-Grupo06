@@ -35,7 +35,7 @@ O presente documento tem como objetivo apresentar a Lista de Verificação (disp
 | 19 -  O usuário é capaz de navegar facilmente entre as diferentes partes do protótipo sem confusão ou erro?| Não | v1.0, 06/01/2025 - 21:14 |![3](../assets/etapa5-q19.jfif)  BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.318  cap 12, 2022.|
 | 20 - Todos os problemas graves de usabilidade foram identificados e priorizados para correção?| Não| v1.0, 06/01/2025 - 21:14 |![4](../assets/etapa5-q20.jfif)  BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.318  cap 12, 2022.|
 | 21 - A definição do teste piloto e data para realização do teste piloto antes da avaliação? | Não | v1.0, 06/01/2025 - 21:14 |![5](../assets/teste-piloto.jfif)  BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.276  cap 11, 2022.|
-| 22 - Os itens que o avaliador deve realizar/anotar durante a avaliação (listar os problemas encontrados, priorizar a correção dos problemas não resolvidos)? | Não | v1.0, 06/01/2025 - 21:14 |![6](../assets/etapa5-q20.jfif)  BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.319  cap 12, 2022.|
+| 22 - Os itens que o avaliador deve realizar/anotar durante a avaliação (listar os problemas encontrados, priorizar a correção dos problemas não resolvidos)? | Não | v1.0, 06/01/2025 - 21:14 |![6](../assets/etapa5-q22.jfif)  BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, p.319  cap 12, 2022.|
 
 ## Resultado
 

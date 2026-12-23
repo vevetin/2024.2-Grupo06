@@ -67,7 +67,7 @@ Clicando no botão "Realizar Pedido", aparecerá três opções de pedido: "Pedi
 
 ![opções de pedido no e-sic](./assets/opcoes-de-pedido-esic.png)
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github/paulomh)</p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh)</p>
 
 </center>
 
@@ -79,7 +79,7 @@ Ao clicar em "Pedido Anônimo", o usuário será redirecionado para a página de
 
 ![formulario de pedido anonimo no e-sic](./assets/formulario-pedido-anonimo-esic.png)
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github/paulomh)</p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh)</p>
 
 </center>
 
@@ -91,7 +91,7 @@ Com o formulário de pedido anônimo devidamente preenchido e clicando em "Cadas
 
 ![feedback de sucesso no e-sic](./assets/feedback-sucesso-esic-anom.png)
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github/paulomh)</p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh)</p>
 
 </center>
 
@@ -103,7 +103,7 @@ Pela figura 4, Se o usuário optar por "Entrar com uma conta", será redireciona
 
 ![pagina de login no e-sic](./assets/pagina-login-esic.png)
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github/paulomh)</p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh)</p>
 
 </center>
 
@@ -115,7 +115,7 @@ Por fim, pela figura 4, ao clicar em "Cadastrar um novo usuário", o usuário se
 
 ![pagina de cadastro no e-sic](./assets/pagina-cadastro-esic.png)
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github/paulomh)</p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh)</p>
 
 </center>
 
@@ -127,7 +127,7 @@ Tanto a figura 7 e 8, após o login ou cadastro, o usuário será redirecionado 
 
 ![formulario de pedido identificado no e-sic](./assets/formulario-pedido-identificado-esic.png)
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github/paulomh)</p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh)</p>
 
 </center>
 
@@ -139,7 +139,7 @@ Com o formulário de pedido identificado devidamente preenchido e clicando em "C
 
 ![feedback de sucesso no e-sic](./assets/feedback-sucesso-esic-ident.png)
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github/paulomh)</p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh)</p>
 
 </center>
 
@@ -151,7 +151,7 @@ Ao clicar em "Continuar" nas figuras 6 e 10, o usuário será redirecionado para
 
 ![pedido cadastrado no e-sic](./assets/pedido-cadastrado-esic.png)
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github/paulomh)</p>
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Paulo Henrique](https://github.com/paulomh)</p>
 
 </center>
 
@@ -321,7 +321,7 @@ Após o envio da nota fiscal, o usuário receberá um modal com o número do pro
 
 ## Referências Bibliográficas
 
-> 1. PREECE, Jenny; ROGERS, Yvonne; SHARP, Helen. Interaction Design: beyond human-computer interaction. 1. ed. New York: J. Wiley & Sons, 2002. Capítulo 08: Design, Prototipação e Construção. Páginas 265-266. Disponível em: https://libgen.li/file.php?md5=02236874c9b62b7d9aed9ec21639968a. Acesso em: 10 jan. 2025.
+> 1. PREECE, Jenny; ROGERS, Yvonne; SHARP, Helen. Interaction Design: beyond human-computer interaction. 1. ed. New York: J. Wiley & Sons, 2002. Capítulo 08: Design, Prototipação e Construção. Páginas 265-266.
 
 > 2. ROSA, José; MORAES, Anamaria. Avaliação e projeto no design de interfaces. São Paulo: 2AB, 2010. Capítulo 09: Teste de usabilidade. Página 157.
 
