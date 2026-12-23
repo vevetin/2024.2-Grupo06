@@ -56,7 +56,7 @@ Os 5 participantes serão selecionados conforme o [perfil de usuário](../../../
 
 ### Preparação
 
-A preparação envolve a organização de todos os materiais e recursos necessários para a condução da entrevista semiestruturada e da avaliação heurística:
+A preparação envolve a organização de todos os materiais e recursos necessários para a condução da entrevista semiestruturada:
 - Ferramentas: Celular para gravação de áudio e vídeo;
 - Materiais: Termo de consentimento, roteiro de entrevistas, formulário de avaliação e material de apoio relacionado ao artefato de [análise de tarefas](../../../analise-de-requisitos/analiseTarefas.md);
 - Ambiente: A entrevista ocorrerá presencialmente em local combinado com os participantes ou, em último caso, de forma remota;

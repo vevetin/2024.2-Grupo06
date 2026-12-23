@@ -21,7 +21,7 @@ Toda tarefa pode ser definida como objetivo e, no caso de tarefas complexas, def
 
 ![Elementos da HTA](../analise-de-requisitos/assets/elementos-hta.png)
 
-Autor: [Paulo Henrique](https://github.com/paulomh) | Fonte: BARBOSA, Simone, 2010, p.179
+Autor: [Paulo Henrique](https://github.com/paulomh) | Fonte: BARBOSA; SILVA, 2010, Cap. 6, p. 193
 </center>
 
 Além disso, segundo Barbosa e Silva, uma <strong>operação</strong> é especificada pelas circunstâncias nas quais o objetivo é ativado (input ou entrada), pelas atividades ou ações (actions) que contribuem para atingi-lo e pelas condições que indicam o seu atingimento (feedback). Uma <strong>ação</strong> pode ser entendida como uma instrução para fazer algo sob certas circunstâncias, o <strong>input</strong> como estados e o <strong>feedback</strong> como testes ou avaliação do estado final. A ação pode ser vista formalmente como uma regra de transformação entre estados.<sup>[1](../analise-de-requisitos/analiseTarefas.md#referências-bibliográficas)</sup> Assim, as principais características de uma operação são as ações que devem ser desempenhadas para atingir um objetivo e as condições que indicam que o objetivo foi alcançado. (BARBOSA, Simone, 2010, p.193)
@@ -104,7 +104,17 @@ Autor: [Paulo Henrique](https://github.com/paulomh) | Fonte: BARBOSA, Simone, 20
 
 ## Metodologia
 
-Com base nos [cenários](../analise-de-requisitos/cenarios.md) desenvolvidos anteriormente, cada membro elaborou duas análises de tarefas utilizando uma das técnicas expressas nesse documento, de forma distinta, em um mesmo cenário.
+Com base nos [cenários](./cenarios.md) e no [elenco de personas](./personas.md), cada integrante aplicou **duas técnicas complementares de análise de tarefas** — **HTA (Análise Hierárquica de Tarefas)** e **CMN-GOMS detalhado** — sobre uma tarefa prioritária do portal (as demais técnicas descritas acima — KLM, CPM-GOMS e CTT — são apresentadas como fundamentação teórica comparativa).
+
+### Rastreabilidade das Tarefas Modeladas
+
+| Tarefa | Responsável | Persona / Ator | Cenário de Origem | Continuidade nos Protótipos (N1 → N2 → N3) |
+|---|---|---|---|---|
+| **Tarefa 01** — Pedido no e-SIC | Paulo Henrique | João Ricardo | Cenário 04 (*as-is*) | SB 1 → PP 1 → PAF 1 |
+| **Tarefa 02** — Agendamento de Consulta Médica | Weverton Rodrigues | Carmen Lúcia (Dona Lúcia) | Cenário 01 (*to-be*) | SB 2 → PP 2 → PAF 2 |
+| **Tarefa 03** — Licitações Desertas ou Fracassadas | Rodrigo Wendrel | Antônio Freitas (Setor Público) | Cenário 05 (*as-is*) | SB 5 → PP 4 → PAF 3 |
+| **Tarefa 04** — Consulta e Envio de NF-e | Necivaldo Amaral | Leonardo Almeida | Evolução do Cenário 02 (foco empresarial) | SB 3 → PP 5 → PAF 4 |
+| **Tarefa 05** — Manifestação na Ouvidoria Digital | Pedro Luiz | João da Silva (Cidadão) | Cenário 03 (*as-is*) | SB 4 → PP 3 *(sem PAF — saída do integrante na Etapa 6)* |
 
 ## Análise das Tarefas
 
@@ -163,15 +173,14 @@ GOAL 0: Buscar informações no e-SIC
             OP 2.5: Confirmar login ou criar nova conta
 
     GOAL 3: Preencher o formulário de solicitação
-        OP 3.1: Inserir informações básicas (nome, endereço, título da solicitação)
+        OP 3.1: Inserir dados do formulário conforme o tipo escolhido (no pedido anônimo, sem nome ou endereço pessoal; apenas dados demográficos opcionais e título/assunto)
         OP 3.2: Descrever detalhadamente a solicitação
         OP 3.3: Anexar arquivos, se necessário
 
-    GOAL 4: Cadastrar a solicitação
-        OP 4.1: Verificar se todos os campos estão preenchidos corretamente
-        OP 4.2: Clicar no botão "Cadastrar"
-        OP 4.3: Confirmar recebimento da mensagem de sucesso ou verificar mensagens de erro
-GOAL 5: Solicitação de informações enviada com sucesso
+    GOAL 4: Enviar a solicitação
+        OP 4.1: Verificar se todos os campos obrigatórios estão preenchidos corretamente
+        OP 4.2: Clicar no botão de envio ("Cadastrar" no site atual / "Enviar" no reprojeto)
+        OP 4.3: Confirmar recebimento da mensagem de sucesso com número de protocolo ou corrigir eventuais mensagens de erro
 ```
 <center>
     Autor: [Paulo Henrique](https://github.com/paulomh)
@@ -245,7 +254,7 @@ GOAL 0: Agendar consulta médica no site da prefeitura.
 	|1.1 Navegar pelo menu principal ||
 	|1.2 Usar a barra de pesquisa do site||
 	|2. Preencher o formulário de agendamento 2.1 > 2.2 | **plano:** preencher os dados obrigatórios e depois selecionar especialidade, data, horário e UBS disponíveis.  |
-	|2.1 Informar dados obrigatórios 2.1.1 > 2.1.2 | **plano:** incluir as informações necessárias manualmente **ou** revisar as preenchidas automaticamente. |
+	|2.1 Informar dados obrigatórios 2.1.1 / 2.1.2 | **plano:** incluir as informações necessárias manualmente **ou** revisar as preenchidas automaticamente. |
 	|2.1.1 Preencher campos obrigatórios (nome, CPF, endereço, número do CNS) | **input:** campos obrigatórios como nome, CPF e CNS para completar o cadastro.<br/> **feedback:** campos destacados com erros, caso estejam faltando informações.<br/> **recomendação:** fornecer validação em tempo real para os campos preenchidos. |
 	|2.1.2 Revisar preenchimento automático | **input:** sistema exibe informações cadastradas anteriormente para revisão.<br/> **feedback:** preenchimento exibido para confirmação.<br/> **recomendação:** permitir edição simples e clara dos campos automáticos. |
 	|2.2 Escolher especialidade, data, horário e UBS disponível ||
@@ -271,10 +280,10 @@ GOAL 0: Agendar consulta médica no site da prefeitura.
 | **Objetivos/Operações** | **Problemas e Recomendações** |
 |---|---|
 | 0. Acessar informações de licitações 1 > 2 > 3 | **input:** usuário acessa o sistema de licitações.<br/> **feedback:** informações acessíveis e seção de download disponível.<br/> **plano:** realizar todas as etapas em sequência.<br/> **recomendação:** simplificar o acesso à seção de licitações com um link direto na página inicial. |
-| 1. Acessar a seção de Licitações 1.1 / 1.2 | **plano:** alcançar navegando pelo menu **ou** utilizando a barra de pesquisa. |
-| 1.1 Buscar "Licitações e Contratos" | **input:** termo buscado pelo usuário.<br/> **feedback:** resultados exibidos com destaque para "Licitações e Contratos".<br/> **recomendação:** melhorar o algoritmo de busca para priorizar termos exatos. |
-| 1.2 Encontrar a opção "Desertas" | **input:** usuário navega pela seção.<br/> **feedback:** opção claramente visível na interface.<br/> **recomendação:** reorganizar as opções para maior visibilidade da seção "Desertas". |
-| 2. Filtrar resultados das licitações 2.1 > 2.4 | **plano:** aplicar filtros específicos para restringir os resultados desejados. |
+| 1. Acessar a seção de Licitações 1.1 > 1.2 | **plano:** localizar a seção "Licitações e Contratos" e em seguida selecionar a opção "Desertas ou Fracassadas". |
+| 1.1 Buscar "Licitações e Contratos" | **input:** navegação pelo menu principal ou busca pelo termo.<br/> **feedback:** seção "Licitações e Contratos" exibida em destaque.<br/> **recomendação:** dar acesso direto à seção na navegação principal sem depender do carrossel. |
+| 1.2 Encontrar a opção "Desertas ou Fracassadas" | **input:** usuário abre o submenu de licitações.<br/> **feedback:** opção claramente visível na interface.<br/> **recomendação:** reorganizar as opções para maior visibilidade da seção "Desertas ou Fracassadas". |
+| 2. Filtrar e consultar licitações 2.1 > 2.2 > 2.3 > 2.4 | **plano:** aplicar filtros específicos, abrir detalhes da licitação e navegar até a seção de documentos. |
 | 2.1 Filtrar por ano e número da licitação | **input:** critérios de filtro (ano e número).<br/> **feedback:** resultados atualizados conforme critérios aplicados.<br/> **recomendação:** adicionar exemplos nos campos de entrada para orientar o usuário. |
 | 2.2 Clicar em "Detalhar" na lista | **ação:** usuário clica na opção detalhar.<br/> **feedback:** detalhes da licitação carregados na tela.<br/> **recomendação:** incluir botão com descrição clara e destaque visual. |
 | 2.3 Visualizar informações | **input:** informações detalhadas exibidas na tela.<br/> **feedback:** informações completas e bem organizadas.<br/> **recomendação:** apresentar um resumo inicial com links para detalhes adicionais. |
@@ -342,6 +351,26 @@ Esta tarefa foi realizada com base na persona Leonardo Almeida, um empresário d
     Autor: [Necivaldo Amaral](https://github.com/junioramaral22) | Fonte: Draw.io, 2024
 </center>
 
+<center>
+<p><strong>Tabela 4:</strong> Tabela diagrama HTA: Consulta e Envio de Nota Fiscal Eletrônica</p>
+
+| **Objetivos/Operações** | **Problemas e Recomendações** |
+|---|---|
+| 0. Emitir Nota Fiscal Eletrônica (NF-e) `1 > 2 > 3 > 4` | **input:** empresário acessa o portal da prefeitura.<br/> **feedback:** NF-e emitida com sucesso e disponível para download/impressão.<br/> **plano:** executar as 4 etapas em sequência.<br/> **recomendação:** oferecer acesso direto ao portal de NF-e na página inicial. |
+| 1. Localizar o sistema NF-e `1.1 / 1.2` | **plano:** acessar pelo menu principal **ou** pela barra de pesquisa. |
+| 1.1 Navegar pelo menu principal ("Empresas" / "Nota Fiscal Eletrônica") | **problema:** opção pouco destacada na página inicial.<br/> **recomendação:** incluir atalho fixo na seção "Mais Acessados". |
+| 1.2 Usar a barra de pesquisa do site | **problema:** barra de busca da página inicial não funciona corretamente.<br/> **recomendação:** corrigir o campo de busca e indexar serviços empresariais. |
+| 2. Fazer login no sistema NF-e `2.1 / 2.2` | **plano:** inserir credenciais existentes **ou** recuperar senha cadastrada. |
+| 2.1 Inserir CNPJ e senha cadastrada | **input:** CNPJ e senha.<br/> **feedback:** autenticação confirmada com redirecionamento ao painel.<br/> **recomendação:** incluir máscara automática de CNPJ e mensagens claras de erro. |
+| 2.2 Recuperar senha | **input:** CNPJ ou e-mail cadastrado.<br/> **feedback:** instruções de redefinição enviadas.<br/> **recomendação:** manter link "Esqueceu sua senha?" visível próximo ao campo de senha. |
+| 3. Preencher os dados da Nota Fiscal `3.1 / 3.2` | **plano:** preencher os campos manualmente **ou** revisar dados pré-preenchidos. |
+| 3.1 Preencher dados do prestador, tomador, serviço e tributos | **problema:** risco de erro em alíquotas e campos obrigatórios sem rótulos claros.<br/> **recomendação:** validar campos em tempo real, usar `<label>` visível e calcular tributos automaticamente. |
+| 3.2 Revisar dados preenchidos automaticamente | **feedback:** resumo dos dados antes da emissão.<br/> **recomendação:** permitir edição rápida antes da confirmação final. |
+| 4. Emitir e salvar a Nota Fiscal | **ação:** clicar em "Emitir Nota Fiscal".<br/> **feedback:** confirmação com número/protocolo e opção de baixar PDF.<br/> **recomendação:** oferecer modal de confirmação com alto contraste e envio opcional por e-mail. |
+
+Autor: [Necivaldo Amaral](https://github.com/junioramaral22) *(tabela sistematizada na revisão de rastreabilidade)*
+</center>
+
 #### Análise CMN-GOMS detalhado
  
 ```
@@ -383,7 +412,7 @@ GOAL 0: Emitir Nota Fiscal Eletrônica no sistema NF-e.
 			OP. 3.B.2: Atualizar qualquer informação incorreta antes de prosseguir.
 
 	GOAL 4: Emitir a Nota Fiscal.
-		METHOD 4.A: Utilizar o botão de download.  
+		METHOD 4.A: Acionar a emissão da Nota Fiscal eletrônica.  
 		(SEL. RULE: Quando todas as informações estão completas e validadas.)  
 			OP. 4.A.1: Clicar no botão "Emitir Nota Fiscal".
 			OP. 4.A.2: Esperar a geração do documento em formato eletrônico.  
@@ -399,34 +428,34 @@ GOAL 0: Emitir Nota Fiscal Eletrônica no sistema NF-e.
 
 #### Análise HTA
 <center>
-    <p><strong>Figura 8:</strong> Análise da tarefa: registro de solicitação por canal digital no Site da Prefeitura</p>
+    <p><strong>Figura 9:</strong> Análise da tarefa: registro de solicitação por canal digital no Site da Prefeitura</p>
     ![analise-tarefa-hta-pedro](../analise-de-requisitos/assets/AnáliseDeTarefas.drawio.svg)
     Autor: [Pedro Luiz](https://github.com/pedroluizfo) | Fonte: Draw.io, 2024
 </center>
 
 
 <center>
-	<p><strong>Tabela 1:</strong> Tabela diagrama HTA: Registro de solicitação por meio de canal digital</p>
+	<p><strong>Tabela 5:</strong> Tabela diagrama HTA: Registro de solicitação por meio de canal digital</p>
 
 
 
-| *Objetivos/Operações*                         | *Problemas e Recomendações*                                                                                              
-|-------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|
-| 0. Abrir uma nova solicitação dentro do canal da ouvidoria virtual | *Problema: Falta de orientação inicial para usuários novos.<br/>Recomendação*: Adicionar um guia rápido ou tutorial para introdução. |
-| 1. Localizar seção da ouvidoria                 | *Problema: Ícone de ouvidoria pode ser difícil de identificar.<br/>Recomendação*: Melhorar a visibilidade e descrição do ícone. |
-| 1.1 Navegar pelo carrossel de ícones            | *Problema: Navegação por carrossel pode ser confusa para usuários iniciantes.<br/>Recomendação*: Substituir o carrossel por um menu fixo ou lista hierárquica. |
-| 1.2 Passar o mouse sobre o ícone da ouvidoria   | *input: passar o cursor sobre o ícone.<br/>feedback: exibição do nome e descrição do ícone.<br/>plano*: clicar no ícone correto. |
-| 1.3 Selecionar opção canal eletrônico de acesso | *input: clicar na opção para abrir o canal.<br/>feedback*: redirecionamento para o canal eletrônico. |
-| 2. Preencher formulário de solicitação          | *Problema: Campos obrigatórios não destacados adequadamente.<br/>Recomendação*: Usar validação em tempo real e marcadores visuais. |
-| 2.1 Preencher informações pessoais              | *input: inserir nome, email, telefone, CEP, bairro, cidade e UF.<br/>feedback*: mensagem indicando campos preenchidos corretamente. |
-| 2.2 Selecionar o tipo de manifestação           | *input: escolher entre reclamação, solicitação, sugestão e denúncia.<br/>feedback*: formulário ajustado ao tipo selecionado. |
-| 2.3 Escolher se a manifestação será pública ou privada | *input: clicar na opção desejada.<br/>feedback*: exibição da configuração selecionada no formulário. |
-| 3. Registrar código de acompanhamento           | *Problema: Código pode ser perdido por usuários.<br/>Recomendação*: Enviar o código também por email ou SMS. |
-| 3.1 Enviar a manifestação para gerar o código   | *input: clicar no botão "Enviar".<br/>feedback*: mensagem de confirmação com o código de acompanhamento. |
-| 3.2 Ir para a página de acompanhamento          | *input: clicar no link para acompanhamento.<br/>feedback*: redirecionamento para a página com detalhes do acompanhamento. |
+| **Objetivos/Operações** | **Problemas e Recomendações** |
+|---|---|
+| 0. Abrir uma nova solicitação dentro do canal da ouvidoria virtual `1 > 2 > 3` | **Problema:** falta de orientação inicial para usuários novos.<br/>**Recomendação:** adicionar um guia rápido ou tutorial para introdução. |
+| 1. Localizar seção da ouvidoria `1.1 > 1.2 > 1.3` | **Problema:** ícone de ouvidoria difícil de identificar.<br/>**Recomendação:** melhorar a visibilidade e a descrição do ícone. |
+| 1.1 Navegar pelo carrossel de ícones | **Problema:** navegação por carrossel confusa para usuários iniciantes.<br/>**Recomendação:** substituir o carrossel por um menu fixo ou lista hierárquica. |
+| 1.2 Passar o mouse sobre o ícone da ouvidoria | **input:** passar o cursor sobre o ícone.<br/>**feedback:** exibição do nome e descrição do ícone.<br/>**plano:** clicar no ícone correto. |
+| 1.3 Selecionar opção canal eletrônico de acesso | **input:** clicar na opção para abrir o canal.<br/>**feedback:** redirecionamento para o canal eletrônico. |
+| 2. Preencher formulário de solicitação `2.1 > 2.2 > 2.3` | **Problema:** campos obrigatórios não destacados adequadamente.<br/>**Recomendação:** usar validação em tempo real e marcadores visuais. |
+| 2.1 Preencher informações pessoais | **input:** inserir nome, e-mail, telefone, CEP, bairro, cidade e UF.<br/>**feedback:** mensagem indicando campos preenchidos corretamente. |
+| 2.2 Selecionar o tipo de manifestação | **input:** escolher entre reclamação, solicitação, sugestão e denúncia.<br/>**feedback:** formulário ajustado ao tipo selecionado. |
+| 2.3 Escolher se a manifestação será pública ou privada | **input:** clicar na opção desejada.<br/>**feedback:** exibição da configuração selecionada no formulário. |
+| 3. Registrar código de acompanhamento `3.1 > 3.2` | **Problema:** código pode ser perdido por usuários.<br/>**Recomendação:** enviar o código também por e-mail ou SMS. |
+| 3.1 Enviar a manifestação para gerar o código | **input:** clicar no botão "Enviar".<br/>**feedback:** mensagem de confirmação com o código de acompanhamento. |
+| 3.2 Ir para a página de acompanhamento | **input:** clicar no link para acompanhamento.<br/>**feedback:** redirecionamento para a página com detalhes do acompanhamento. |
 
 
-*Autor:* [Pedro Luiz](https://github.com/pedroluizfo)  
+*Autor:* [Pedro Luiz](https://github.com/pedroluizfo)
 
 </center>
 

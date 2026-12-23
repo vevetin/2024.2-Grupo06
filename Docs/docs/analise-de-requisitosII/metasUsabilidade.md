@@ -7,7 +7,7 @@ sidebar_position: 2
 
 Este documento define critérios essenciais de usabilidade, que são fundamentais para orientar as prioridades no design de produtos. Ele também detalha o processo de avaliação que será implementado durante o desenvolvimento do projeto relacionado ao site da prefeitura municipal de Nova Iorque, estabelecendo quais padrões são aceitáveis e quais não são. A usabilidade é medida pela capacidade de usuários específicos alcançarem objetivos em contextos determinados com eficácia, eficiência e satisfação.
 
-<sup>[1](../analise-de-requisitosII/metasUsabilidade.md#referências-bibliográficas)</sup>A utilização das metas de usabilidade durante o projeto ajuda a solucionar preocupações como a produtividade do usuário durante a utilização do sistema e motivação desse usuário para um aprendizado eficaz. Para atingir os padrões de usabilidade estabelecidos, seguiremos as 6 metas de usabilidade definidas por Jakob Nielsen. As metas incluem<sup>[2](../analise-de-requisitosII/metasUsabilidade.md#referências-bibliográficas)</sup>: 
+A definição de metas de usabilidade durante a Análise de Requisitos ajuda a orientar decisões de projeto e critérios objetivos de avaliação, buscando melhorar a produtividade, reduzir erros e facilitar o aprendizado do sistema<sup>[1](#referências-bibliográficas)</sup>. Neste projeto, adotamos as **6 metas de usabilidade propostas por Preece, Rogers e Sharp (2013)** e discutidas em **Barbosa et al. (2021)**<sup>[1](#referências-bibliográficas)</sup><sup>[2](#referências-bibliográficas)</sup> — que ampliam os 5 atributos clássicos de usabilidade definidos por Jakob Nielsen (1993: *aprendizagem, eficiência, memorização, erros e satisfação*)<sup>[3](#referências-bibliográficas)</sup>: 
 
 - <strong>Aprendizagem:</strong> referente à facilidade de aprendizado do sistema. O objetivo é que o usuário consiga aprender a utilizar o sistema rapidamente e se torne competente na realização das tarefas; 
 - <strong>Eficiência:</strong> forma como o sistema ajuda o usuário a realizar determinadas atividades de desejo do usuário. E se o caminho realizado para determinada atividade possui a menor quantidade de etapas possível;
@@ -50,7 +50,7 @@ Autor: [Paulo Henrique](https://github.com/paulomh) | Fonte: BRASIL. Prefeitura 
 
 <strong>Pergunta Chave:</strong> O site faz o que se espera que ele faça?
 
-<strong>Avaliação:</strong> O site apresenta uma eficácia moderada tendendo para baixa. A organização do site é o principal fator que afeta a meta de eficácia, pois exige um esforço maior do usuário para a realização de tarefas, mas que é possível realizá-las sem grandes problemas. No entanto, a eficácia do site poderia ser melhorada com a reorganização das informações e a simplificação da navegação.
+<strong>Avaliação:</strong> O site apresenta eficácia baixa a moderada. Embora algumas consultas simples possam ser concluídas após esforço adicional de navegação, funcionalidades críticas — como a barra de pesquisa da página inicial e o canal "Fale Conosco" (erro 404) — falham em cumprir o propósito esperado, impedindo ou dificultando que o cidadão conclua suas tarefas. Para elevar a eficácia, é necessário corrigir os fluxos quebrados e reorganizar a arquitetura de informação.
 
 ### Memorização
 
@@ -91,27 +91,48 @@ Autor: [Paulo Henrique](https://github.com/paulomh) | Fonte: BRASIL. Prefeitura 
 <strong>Avaliação:</strong> A utilidade do site é considerada baixa, pois muitas funcionalidades são ofuscadas ou encontram-se ausentes. Além disso, algumas funcionalidades não funcionam corretamente, como a barra de pesquisa, quebrando a utilidade do site. Para que essa meta seja satisfeita, é necessário corrigir as funcionalidades quebradas e reorganizar o site de modo que as funcionalidades sejam claras e acessíveis.
 
 
+## Metas de Experiência do Usuário (UX) e Critérios Verificáveis
+
+Além das metas de usabilidade (focadas no desempenho e na ausência de barreiras), Barbosa et al. (2021) e Preece, Rogers e Sharp (2013) recomendam explicitar **metas de experiência do usuário (UX)** e **critérios verificáveis** que orientem as avaliações dos protótipos:
+
+- **Confiança institucional:** interface consistente, livre de links quebrados (404) e com confirmação clara (número de protocolo/comprovante) após ações críticas;
+- **Inclusão e acessibilidade:** suporte a leitores de tela, contraste adequado (WCAG 2.1 AA ≥ 4,5:1) e linguagem simples para cidadãos com diferentes níveis de letramento digital;
+- **Satisfação e tranquilidade:** fluxo direto e previsível, reduzindo ansiedade e retrabalho em serviços públicos essenciais.
+
+| Meta Priorizada | Critério / Métrica Verificável nas Avaliações |
+|---|---|
+| **Eficácia** | Taxa de conclusão bem-sucedida ≥ 90% nas tarefas críticas testadas |
+| **Eficiência** | Conclusão das tarefas essenciais em até 4 cliques/passos a partir da página inicial e tempo compatível com o fluxo |
+| **Aprendizagem** | Novos usuários (sem treinamento prévio) conseguem localizar o serviço desejado sem auxílio do avaliador |
+| **Segurança** | 0 links críticos retornando erro 404; validação clara de campos obrigatórios e confirmação/protocolo nas submissões |
+| **Utilidade** | 100% dos serviços prioritários acessíveis na barra fixa / seção "Mais Acessados", sem ocultamento em carrossel |
+
 ## Conclusão
 
-É notório que o site da prefeitura municipal de Nova Iorque não satisfaz grande parte das metas de usabilidade de forma satisfatória. A forma como o site foi organizado, que é o principal fator que prejudica a usabilidade do site. A falta de clareza e organização das informações, além de funcionalidades quebradas, prejudicam a experiência do usuário e a eficácia do site. Para que o site atenda às metas de usabilidade, é necessário reorganizar as informações e corrigir as funcionalidades quebradas, tornando o site mais claro e acessível para o usuário.
+É notório que o site da Prefeitura Municipal de Nova Iorque não satisfaz de forma adequada a maioria das metas de usabilidade. A organização confusa das informações, somada a funcionalidades quebradas (barra de pesquisa e "Fale Conosco"), prejudica diretamente a experiência do usuário e a eficácia do portal.
 
-Assim, as metas que devem ser priorizadas, para que ele satisfaça minimamente a maioria das metas, no projeto são: aprendizagem, eficiência, segurança e utilidade. Essas metas são as que possuem uma implementação mais problemática e que devem ser priorizadas no projeto.
+Assim, as metas priorizadas para orientar o reprojeto são: **aprendizagem, eficiência, eficácia, segurança e utilidade**, complementadas pelas metas de UX de **confiança institucional e inclusão/acessibilidade**.
 
 ## Referências Bibliográficas
 
-> 1 - Diana Fournier. As 6 metas de Usabilidade. MEDIUM, 2016. Disponível em: https://medium.com/vivareal-ux-chapter/as-6-metas-de-usabilidade-9491442fd56a. Acesso em: 02 de dezembro de 2024.
+> 1. BARBOSA, Simone Diniz Junqueira et al. **Interação Humano-Computador e Experiência do Usuário**. 1. ed. Rio de Janeiro: Autopublicação, 2021. Capítulo 2 e Capítulo 8. ISBN 978-65-00-19677-1.
 
-> 2 - Metas de Usabilidade Banco Central. Disponível em: [2023.1-BancoCentral](https://interacao-humano-computador.github.io/2023.1-BancoCentral/#/analise_requisitos/metas_usabilidade). Acesso em: 02 de dezembro de 2024.
+> 2. PREECE, Jenny; ROGERS, Yvonne; SHARP, Helen. **Design de Interação: Além da Interação Humano-Computador**. 3. ed. Porto Alegre: Bookman, 2013. Capítulo 1: O que é Design de Interação?
 
-> \- BRASIL. Prefeitura Municipal de Nova Iorque. Prefeitura Municipal de Nova Iorque. Disponível em: https://www.novaiorque.ma.gov.br/. Acesso em: 03 dez. 2024.
+> 3. NIELSEN, Jakob. **Usability Engineering**. San Francisco: Morgan Kaufmann, 1993.
+
+> 4. BRASIL. Prefeitura Municipal de Nova Iorque (MA). Portal Oficial da Prefeitura Municipal de Nova Iorque. Disponível em: https://www.novaiorque.ma.gov.br/. Acesso em: 03 dez. 2024.
 
 ## Bibliografia
 
-> NIELSEN, Jakob . Designing Web Usability: The Practice of Simplicity. Peachpit Press, 1a. edição, 1999.
+> \- FOURNIER, Diana. As 6 metas de Usabilidade. Medium, 2016. Disponível em: https://medium.com/vivareal-ux-chapter/as-6-metas-de-usabilidade-9491442fd56a. Acesso em: 02 dez. 2024.
+
+> \- UNIVERSIDADE DE BRASÍLIA (UnB), Campus UnB Gama. Metas de Usabilidade — Projeto Banco Central (2023.1). Disponível em: https://interacao-humano-computador.github.io/2023.1-BancoCentral/#/analise_requisitos/metas_usabilidade. Acesso em: 02 dez. 2024.
 
 ## Histórico de Versão
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 | 02/12/2024 | [Paulo Henrique](https://github.com/paulomh) | criação do documento | 02/12/2024 | [Weverton Rodrigues](https://github.com/vevetin) |
-| 1.1 | 03/12/2024 | [Paulo Henrique](https://github.com/paulomh) | finalizando as metas de usabilidade faltantes | 03/12/2024 | [Pedro Luiz](https://github.com/pedroluizfo) |
+| 1.0 | 02/12/2024 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 02/12/2024 | [Weverton Rodrigues](https://github.com/vevetin) |
+| 1.1 | 03/12/2024 | [Paulo Henrique](https://github.com/paulomh) | Finalizando as metas de usabilidade faltantes | 03/12/2024 | [Pedro Luiz](https://github.com/pedroluizfo) |
+| 1.2 | 23/12/2026 | [Weverton Rodrigues](https://github.com/vevetin) | Correção da atribuição teórica (Preece, Rogers & Sharp / Barbosa vs. Nielsen), inclusão de metas de UX, critérios verificáveis e referências primárias | 23/12/2026 | [Weverton Rodrigues](https://github.com/vevetin) |

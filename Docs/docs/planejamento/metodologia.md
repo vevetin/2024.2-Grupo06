@@ -5,58 +5,54 @@ sidebar_position: 8
 # Metodologia
 
 ## Introdução
-Neste projeto, a equipe de desenvolvimento decidiu adotar e se basear em algumas metodologias específicas, com o intuito de organizar e otimizar o processo de desenvolvimento, buscando alcançar o máximo de eficiência dentro das condições e recursos disponíveis do grupo. É importante destacar que este documento tem como objetivo principal detalhar as metodologias nas quais nos inspiramos ao longo das diferentes fases do desenvolvimento. Além disso, pretende esclarecer quais elementos dessas metodologias foram aplicados e quais foram adaptados ou simplificados para atender melhor às necessidades e limitações do projeto.
 
-## Metodologia de desenvolvimento
-As metodologias escolhidas foram baseadas nas abordagens ágeis SCRUM e XP, adaptadas para atender às limitações de disponibilidade e horários dos membros do grupo. A adoção de práticas ágeis visa promover uma colaboração mais eficiente e uma entrega contínua de valor ao longo do desenvolvimento. As adaptações específicas foram feitas para garantir que todos os integrantes possam participar ativamente nas reuniões e atividades, ajustando a cadência das sprints e flexibilizando algumas práticas para alinhar com a realidade e os compromissos de cada membro do grupo.
+Este documento descreve a metodologia adotada pela equipe para conduzir a avaliação e o reprojeto de Interação Humano-Computador (IHC) do site da Prefeitura Municipal de Nova Iorque (MA). O processo combina o ciclo de vida da **Engenharia de Usabilidade de Mayhew** (conforme Barbosa et al., 2021) com práticas ágeis leves de organização, revisão por pares e versionamento documental, adaptadas à cadência das entregas da disciplina e à disponibilidade dos integrantes.
 
-### SCRUM
-O SCRUM é uma metodologia ágil que organiza o trabalho em ciclos chamados sprints, com o objetivo de entregar incrementos de produto em intervalos regulares. No contexto deste projeto, a metodologia foi adaptada para se adequar ao cronograma e à disponibilidade dos participantes, dividindo o trabalho em 7 sprints de duração variável, definidos conforme a complexidade das tarefas e os prazos.
+## Processo de Trabalho e Organização das Entregas
 
-Ao final de cada sprint, é realizada uma sprint review, onde o time avalia o progresso, demonstra o que foi desenvolvido e discute ajustes necessários para as próximas etapas. Embora o SCRUM normalmente inclua dailys — reuniões diárias para alinhamento — essa prática foi omitida neste projeto, sendo substituída por atualizações semanais ou conforme a necessidade. Essa adaptação mantém o foco nas entregas e garante flexibilidade, sem comprometer o ritmo de colaboração e o alinhamento do grupo.
+Por tratar-se de um projeto de **pesquisa, concepção, prototipação e avaliação de IHC** (e não de desenvolvimento de código de produção), o fluxo de trabalho foi estruturado em **9 etapas iterativas** (Etapas 01 a 08 e Entrega Final), alinhadas às fases de Mayhew e inspiradas em cerimônias enxutas do Scrum:
 
-### XP
-
-O XP (Extreme Programming) é uma metodologia ágil focada em melhorar a qualidade do software e a capacidade de resposta às mudanças através de práticas intensivas, como desenvolvimento orientado a testes, programação em pares, integração contínua e feedback constante. No contexto deste projeto, a metodologia XP foi adaptada para equilibrar a qualidade do código e a colaboração entre os membros, mesmo com as limitações de disponibilidade.
-
-Com 7 sprints de duração variável, as práticas de XP foram aplicadas de forma flexível: o desenvolvimento orientado a testes (TDD) e a integração contínua são mantidos para garantir que cada incremento seja funcional e estável. A prática de programação em pares é utilizada apenas quando possível, priorizando momentos em que decisões críticas são tomadas. Sem dailys, o time utiliza checkpoints semanais ou conforme a necessidade para monitorar o progresso e manter o alinhamento. Essas adaptações permitem que o XP contribua para a qualidade do software e a satisfação do time, mesmo em um ambiente de disponibilidade reduzida.
+- **Planejamento por etapa:** ao início de cada etapa, a equipe realiza uma reunião de alinhamento (ou coordenação assíncrona) para dividir a autoria e a revisão de cada artefato conforme o [Cronograma](./cronograma.md) e o [Heatmap](./heatmap.md).
+- **Ciclos iterativos de design e avaliação:** cada nível da fase de Design, Avaliação e Desenvolvimento (Nível 1: Análise de Tarefas e Storyboards; Nível 2: Protótipos de Papel; Nível 3: Protótipos de Alta Fidelidade) envolve planejamento da avaliação baseado no **framework DECIDE**, teste piloto, coleta empírica com usuários e inspeção heurística, alimentando o nível seguinte.
+- **Revisão por pares e verificação por checklist:** todo artefato produzido passa por revisão de outro integrante da equipe (registrada no Histórico de Versão) e por verificações sistemáticas por lista de verificação (inspeção interna, inspeção pelo monitor e verificação cruzada com o Grupo 07).
+- **Apresentação e retrospectiva:** ao final de cada etapa, os artefatos são apresentados em vídeo gravado e os ajustes identificados são registrados para as entregas subsequentes.
 
 ## Comunicação
 
-Para evitar problemas de alinhamento e garantir uma comunicação eficaz, a equipe definiu uma estratégia de comunicação clara, utilizando ferramentas como Microsoft Teams, WhatsApp e GitHub. Essas plataformas permitem uma comunicação rápida e acessível para o grupo, possibilitando suporte imediato quando necessário.
+Para manter o alinhamento contínuo e lidar com eventuais imprevistos de agenda, a equipe combina comunicação síncrona e assíncrona por meio de **Microsoft Teams** (reuniões de planejamento, entrevistas remotas e gravações), **WhatsApp** (alinhamentos rápidos do dia a dia) e **GitHub** (versionamento da documentação, revisão via Pull Requests e publicação contínua via GitHub Pages).
 
-Em caso de imprevistos ou dificuldades, os membros avisam o grupo por meio dessas ferramentas, assegurando que todos estejam informados sobre o andamento do projeto e possam colaborar conforme necessário.
-
-## Políticas
+## Políticas de Versionamento
 
 ### Política de commits
 
-Para manter um padrão nas mensagens de commit, adotamos o modelo *Conventional Commits*. Esse padrão facilita a rastreabilidade e a compreensão das mudanças no histórico do projeto. A estrutura básica de um commit é:  
-`git commit -m "tipoDeMudança(): descrição significativa da alteração"`
+Para manter um histórico claro e rastreável na documentação, adotamos o padrão *Conventional Commits* (1.0.0), seguindo a estrutura:
 
-Exemplo: O commit para a criação do arquivo metodologias.md pode ser:  
-`docs: criação do documento de padrões e metodologias`
+`git commit -m "tipo: descrição concisa da alteração"`
+
+Exemplos:
+- `docs: criação do documento de metodologia` (para [metodologia.md](./metodologia.md))
+- `fix: correção de links quebrados na verificação`
+- `chore: atualização das dependências do Docusaurus`
 
 ### Política de branches
-As branches são criadas seguindo um padrão que facilita o entendimento e o vínculo com entregas específicas, os integrantes irão trabalhar juntos em uma mesma branch e depois será feita uma revisão para o merge na branch principal.
 
+As alterações de cada entrega são organizadas em branches específicas vinculadas à etapa ou ao artefato em construção. Após a produção e a revisão pelos pares, as mudanças são integradas à branch `main`, acionando automaticamente o fluxo de publicação no GitHub Pages.
 
 ## Conclusão
-Nossa equipe busca constantemente otimizar e padronizar o projeto para minimizar erros e melhorar a clareza do processo de desenvolvimento. A metodologia escolhida é uma combinação de SCRUM e XP, adaptada à realidade e disponibilidade dos integrantes, promovendo entregas frequentes e de qualidade.
 
-A proposta de comunicação rápida e os encontros semanais garantem que todos estejam informados e alinhados. As políticas de commits e branches proporcionam um padrão de entregas, permitindo que o projeto seja compreensível e gerenciável. Com isso, mantemos o foco na eficiência e na qualidade, utilizando as metodologias como guias e ajustando-as conforme necessário para atender ao projeto da melhor maneira possível.
+A combinação do ciclo de vida de Mayhew com planejamento iterativo por entregas, revisão por pares e políticas claras de versionamento garante rastreabilidade, organização e foco contínuo na qualidade de uso dos artefatos de IHC produzidos pela equipe.
 
-## Bibliografia
+## Referências Bibliográficas
 
-> \- BOURQUE, Pierre; FAIRLEY, Richard E. (eds.). SWEBOK: Guide to the Software Engineering Body of Knowledge, Versão 3.0, IEEE Computer Society, 2014. Disponível em: https://www.computer.org/education/bodies-of-knowledge/software-engineering. Acesso em: 8 nov. 2024. 
+> \- BARBOSA, Simone Diniz Junqueira et al. **Interação Humano-Computador e Experiência do Usuário**. 1. ed. Rio de Janeiro: Autopublicação, 2021. ISBN 978-65-00-19677-1.
 
-> \- Conventional Commits 1.0.0. Conventional Commits, [2012?]. Disponível em: https://www.conventionalcommits.org/en/v1.0.0/. Acesso em: 6 nov. 2024.
+> \- CONVENTIONAL COMMITS. **Conventional Commits 1.0.0**. 2019. Disponível em: https://www.conventionalcommits.org/en/v1.0.0/. Acesso em: 06 nov. 2024.
 
-> \-  Universidade de Brasília (UnB), Campus UnB Gama: Faculdade de Ciências e Tecnologias em Engenharia. Documentação do projeto de Interação Humano-Computador: Banco Central. Semestre 2023.1, Universidade de Brasília, Gama, 2023. Disponível em: https://interacao-humano-computador.github.io/2023.1-BancoCentral/#/. Acesso em: 6 nov. 2024.  
-
+> \- UNIVERSIDADE DE BRASÍLIA (UnB), Campus UnB Gama. **Documentação do projeto de Interação Humano-Computador: Banco Central (2023.1)**. Gama, 2023. Disponível em: https://interacao-humano-computador.github.io/2023.1-BancoCentral/#/. Acesso em: 06 nov. 2024.
 
 ## Histórico de Versão
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 | 08/11/2024 | [Pedro Luiz Fonseca Da Silva](https://github.com/pedroluizfo) | Criação do documento | 09/11/2024 | [Weverton Rodrigues](https://github.com/vevetin) |
+| 1.0 | 08/11/2024 | [Pedro Luiz](https://github.com/pedroluizfo) | Criação do documento | 09/11/2024 | [Weverton Rodrigues](https://github.com/vevetin) |
+| 1.1 | 23/12/2026 | [Weverton Rodrigues](https://github.com/vevetin) | Adequação metodológica ao processo real de IHC (remoção de XP/TDD e alinhamento às 9 etapas de Mayhew) | 23/12/2026 | [Weverton Rodrigues](https://github.com/vevetin) |

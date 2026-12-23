@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-label="Comparação de desempenho nos testes de usabilidade do Protótipo de Alta Fidelidade">
+  <rect width="960" height="420" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="480" y="34" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="700" fill="#0F172A">Testes de Usabilidade — Protótipo de Alta Fidelidade (Nível 3)</text>
+  <text x="480" y="54" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" fill="#475569">Escalas separadas: Tempo médio ± desvio padrão amostral s (n−1) à esquerda | Taxas percentuais à direita</text>
+
+  <!-- LEFT PANEL: Execution Time (seconds) -->
+  <rect x="24" y="72" width="496" height="324" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="272" y="96" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="600" fill="#1E293B">Tempo Médio de Execução ± DP (segundos)</text>
+
+  <!-- Gridlines left panel: Y from 330 (0s) to 130 (140s), scale = 200/140 = 1.42857 px/s -->
+  <g stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,3">
+    <line x1="76" y1="330" x2="496" y2="330" stroke-dasharray="0" stroke="#94A3B8"/>
+    <line x1="76" y1="301.4" x2="496" y2="301.4"/>
+    <line x1="76" y1="272.9" x2="496" y2="272.9"/>
+    <line x1="76" y1="244.3" x2="496" y2="244.3"/>
+    <line x1="76" y1="215.7" x2="496" y2="215.7"/>
+    <line x1="76" y1="187.1" x2="496" y2="187.1"/>
+    <line x1="76" y1="158.6" x2="496" y2="158.6"/>
+    <line x1="76" y1="130" x2="496" y2="130"/>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="11" fill="#64748B" text-anchor="end">
+    <text x="68" y="334">0s</text>
+    <text x="68" y="305">20s</text>
+    <text x="68" y="277">40s</text>
+    <text x="68" y="248">60s</text>
+    <text x="68" y="220">80s</text>
+    <text x="68" y="191">100s</text>
+    <text x="68" y="163">120s</text>
+    <text x="68" y="134">140s</text>
+  </g>
+
+  <!-- Bar 1: NF-e = 26s, s = 1.41 (h=37.14, y=292.86, err=2.01) -->
+  <rect x="102" y="292.9" width="60" height="37.1" rx="4" fill="#0F766E"/>
+  <line x1="132" y1="290.9" x2="132" y2="294.9" stroke="#0F172A" stroke-width="2"/>
+  <line x1="125" y1="290.9" x2="139" y2="290.9" stroke="#0F172A" stroke-width="2"/>
+  <line x1="125" y1="294.9" x2="139" y2="294.9" stroke="#0F172A" stroke-width="2"/>
+  <text x="132" y="283" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#0F172A">26,0s ± 1,4</text>
+  <text x="132" y="348" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#1E293B">Nota Fiscal</text>
+  <text x="132" y="362" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#64748B">(n = 2)</text>
+
+  <!-- Bar 2: Agendamento = 58s, s = 4.58 (h=82.86, y=247.14, err=6.54) -->
+  <rect x="204" y="247.1" width="60" height="82.9" rx="4" fill="#0284C7"/>
+  <line x1="234" y1="240.6" x2="234" y2="253.7" stroke="#0F172A" stroke-width="2"/>
+  <line x1="227" y1="240.6" x2="241" y2="240.6" stroke="#0F172A" stroke-width="2"/>
+  <line x1="227" y1="253.7" x2="241" y2="253.7" stroke="#0F172A" stroke-width="2"/>
+  <text x="234" y="233" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#0F172A">58,0s ± 4,6</text>
+  <text x="234" y="348" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#1E293B">Agendamento</text>
+  <text x="234" y="362" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#64748B">(n = 3)</text>
+
+  <!-- Bar 3: e-SIC = 85.33s, s = 34.39 (h=121.90, y=208.10, err=49.13 -> top 158.97, bot 257.23) -->
+  <rect x="306" y="208.1" width="60" height="121.9" rx="4" fill="#1D4ED8"/>
+  <line x1="336" y1="159.0" x2="336" y2="257.2" stroke="#0F172A" stroke-width="2"/>
+  <line x1="329" y1="159.0" x2="343" y2="159.0" stroke="#0F172A" stroke-width="2"/>
+  <line x1="329" y1="257.2" x2="343" y2="257.2" stroke="#0F172A" stroke-width="2"/>
+  <text x="336" y="151" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#0F172A">85,3s ± 34,4</text>
+  <text x="336" y="348" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#1E293B">Pedido e-SIC</text>
+  <text x="336" y="362" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#64748B">(n = 3)</text>
+
+  <!-- Bar 4: Licitação = 92s, s = 29.46 (h=131.43, y=198.57, err=42.09 -> top 156.48, bot 240.66) -->
+  <rect x="408" y="198.6" width="60" height="131.4" rx="4" fill="#4338CA"/>
+  <line x1="438" y1="156.5" x2="438" y2="240.7" stroke="#0F172A" stroke-width="2"/>
+  <line x1="431" y1="156.5" x2="445" y2="156.5" stroke="#0F172A" stroke-width="2"/>
+  <line x1="431" y1="240.7" x2="445" y2="240.7" stroke="#0F172A" stroke-width="2"/>
+  <text x="438" y="148" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#0F172A">92,0s ± 29,5</text>
+  <text x="438" y="348" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#1E293B">Licitação</text>
+  <text x="438" y="362" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#64748B">(n = 3)</text>
+
+  <!-- RIGHT PANEL: Success Rate & Error Rate (%) -->
+  <rect x="536" y="72" width="400" height="324" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="736" y="96" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="600" fill="#1E293B">Taxa de Sucesso vs. Taxa de Erros (%)</text>
+
+  <!-- Legend -->
+  <rect x="625" y="106" width="12" height="12" rx="2" fill="#16A34A"/>
+  <text x="642" y="116" font-family="system-ui, sans-serif" font-size="11" fill="#334155">Taxa de Sucesso (%)</text>
+  <rect x="765" y="106" width="12" height="12" rx="2" fill="#DC2626"/>
+  <text x="782" y="116" font-family="system-ui, sans-serif" font-size="11" fill="#334155">Taxa de Erros (%)</text>
+
+  <!-- Gridlines right panel: Y from 330 (0%) to 150 (100%), scale = 1.8 px/% -->
+  <g stroke="#CBD5E1" stroke-width="1" stroke-dasharray="3,3">
+    <line x1="588" y1="330" x2="914" y2="330" stroke-dasharray="0" stroke="#94A3B8"/>
+    <line x1="588" y1="285" x2="914" y2="285"/>
+    <line x1="588" y1="240" x2="914" y2="240"/>
+    <line x1="588" y1="195" x2="914" y2="195"/>
+    <line x1="588" y1="150" x2="914" y2="150"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="11" fill="#64748B" text-anchor="end">
+    <text x="580" y="334">0%</text>
+    <text x="580" y="289">25%</text>
+    <text x="580" y="244">50%</text>
+    <text x="580" y="199">75%</text>
+    <text x="580" y="154">100%</text>
+  </g>
+
+  <!-- 4 tasks: 100% success, 0% errors -->
+  <!-- NF-e -->
+  <rect x="606" y="150" width="26" height="180" rx="3" fill="#16A34A"/>
+  <rect x="635" y="328" width="26" height="2" rx="1" fill="#DC2626"/>
+  <text x="619" y="143" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#15803D">100%</text>
+  <text x="648" y="323" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#B91C1C">0%</text>
+  <text x="633" y="348" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#1E293B">Nota Fiscal</text>
+
+  <!-- Agendamento -->
+  <rect x="686" y="150" width="26" height="180" rx="3" fill="#16A34A"/>
+  <rect x="715" y="328" width="26" height="2" rx="1" fill="#DC2626"/>
+  <text x="699" y="143" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#15803D">100%</text>
+  <text x="728" y="323" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#B91C1C">0%</text>
+  <text x="713" y="348" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#1E293B">Agend.</text>
+
+  <!-- e-SIC -->
+  <rect x="766" y="150" width="26" height="180" rx="3" fill="#16A34A"/>
+  <rect x="795" y="328" width="26" height="2" rx="1" fill="#DC2626"/>
+  <text x="779" y="143" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#15803D">100%</text>
+  <text x="808" y="323" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#B91C1C">0%</text>
+  <text x="793" y="348" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#1E293B">e-SIC</text>
+
+  <!-- Licitação -->
+  <rect x="846" y="150" width="26" height="180" rx="3" fill="#16A34A"/>
+  <rect x="875" y="328" width="26" height="2" rx="1" fill="#DC2626"/>
+  <text x="859" y="143" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#15803D">100%</text>
+  <text x="888" y="323" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="600" fill="#B91C1C">0%</text>
+  <text x="873" y="348" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#1E293B">Licitação</text>
+
+  <text x="736" y="378" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" fill="#64748B">Total: 11 sessões de teste de usabilidade (sem falhas de conclusão)</text>
+</svg>

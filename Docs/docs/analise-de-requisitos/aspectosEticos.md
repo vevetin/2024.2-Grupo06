@@ -6,51 +6,68 @@ sidebar_position: 1
 
 ## Introdução
 
-Códigos de ética são conjuntos de normas e princípios que orientam o comportamento e as relações entre profissionais de uma determinada área. Na computação, algumas associações de profissionais da Computação, como a ACM e a IEEE, possuem códigos de ética que orientam o trabalho dos seus associados. É de responsabilidade da equipe de design proteger o bem-estar físico e psicológico dos participantes, garantindo que os dados coletados sejam tratados de forma ética e respeitosa.
+Códigos de ética são conjuntos de normas e princípios que orientam a conduta profissional e científica. Na computação, entidades como a ACM e a IEEE mantêm diretrizes próprias, e em Interação Humano-Computador (IHC) cabe à equipe de design zelar pela dignidade, privacidade e bem-estar físico e psicológico de todos os participantes envolvidos em questionários, entrevistas e testes de usabilidade (Barbosa et al., 2021).
 
-Para orientar a realização dessas pesquisas, o Conselho Nacional de Saúde publicou a Resolução nº 196/96<sup>[1](../analise-de-requisitos/aspectosEticos.md#referências-bibliográficas)</sup>, que estabelece as diretrizes éticas para pesquisas envolvendo seres humanos. Essa resolução é extremamente importante, pois estabelece os princípios fundamentais que devem ser seguidos para garantir que a pesquisa seja conduzida de forma ética e responsável. Segundo essa resolução, esses cuidados envolvem considerar os seguintes princípios:
+No Brasil, as pesquisas envolvendo seres humanos são regidas atualmente pela **Resolução CNS nº 466/2012**<sup>[1](#referências-bibliográficas)</sup> — que revogou e substituiu a antiga Resolução CNS nº 196/96 — e pela **Resolução CNS nº 510/2016**<sup>[2](#referências-bibliográficas)</sup>, específica para pesquisas em Ciências Humanas e Sociais (área mais diretamente aderente a estudos empíricos de IHC). Além dessas normas, toda coleta e tratamento de dados pessoais observa os princípios da **Lei Geral de Proteção de Dados Pessoais — LGPD (Lei nº 13.709/2018)**<sup>[3](#referências-bibliográficas)</sup>.
 
-- **Princípio da Autonomia:** Respeitar a autonomia dos participantes, garantindo que eles possam tomar decisões livres e informadas sobre sua participação na pesquisa. Nesse sentido, a pesquisa envolvendo seres humanos deverá sempre tratá-los com dignidade, respeitá-los em sua autonomia e defendê-los em sua vulnerabilidade;
-- **Princípio da Beneficência:** Garantir que a pesquisa seja benéfica para os participantes, minimizando os riscos e maximizando os benefícios. Isso significa que a pesquisa deve ser realizada de forma a proteger a saúde e o bem-estar dos participantes, garantindo que os riscos sejam minimizados e os benefícios maximizados;
-- **Princípio da não maleficência:** Garantia de evitar danos previsíveis relacionados à pesquisa, tanto os imediatos quanto os tardios;
-- **Princípio da justiça e equidade:** Relevância social da pesquisa com vantagens significativas para os participantes da pesquisa e minimização do ônus para 
-os participantes vulneráveis, o que garante igual consideração dos interesses envolvidos, não perdendo o sentido de sua destinação sócio-humanitária.
+Os quatro princípios bioéticos fundamentais norteadores dessas resoluções são:
 
-## Termo de consentimento
+- **Princípio da Autonomia:** respeitar a autodeterminação dos participantes, garantindo decisão livre, informada e esclarecida sobre sua participação (incluindo o direito de desistir a qualquer momento sem qualquer prejuízo), com especial atenção a grupos vulneráveis;
+- **Princípio da Beneficência:** maximizar benefícios e minimizar riscos, zelando pelo conforto e bem-estar dos participantes durante todas as sessões;
+- **Princípio da Não Maleficência:** assegurar que danos previsíveis (físicos, psicológicos, morais ou de exposição de privacidade) sejam evitados tanto durante quanto após o estudo;
+- **Princípio da Justiça e Equidade:** garantir relevância social à pesquisa, seleção justa de participantes e distribuição equitativa de benefícios sem sobrecarregar grupos específicos.
 
-Somos o Grupo 06, que está participando do projeto do site da Prefeitura Municipal de Nova Iorque para a disciplina de Interação Humano-Computador, ministrada pelo Prof. André Barros de Sales na Faculdade de Ciências e Tecnologias em Engenharia da Universidade de Brasília (FCTE - UnB) no período de 2024.2. Nessa etapa do projeto, queremos conhecer o que algumas das pessoas que irão usar o sistema pensam a respeito do processo atual e como imaginam que o novo sistema deveria apoiar o seu trabalho.
+## Abrangência do Consentimento no Projeto
 
-Estamos realizando uma série de pesquisas e solicitamos seu consentimento para a realização e gravação de uma entrevista. Para decidir sobre o seu consentimento, é importante que você conheça as seguintes informações sobre a pesquisa:
+Os cuidados éticos aplicam-se a **todas as atividades com pessoas** conduzidas neste projeto:
 
-- Os dados coletados durante a entrevista destinam-se estritamente a atividades de análise e desenvolvimento do site da Prefeitura Municipal de Nova Iorque.
-- Nossa equipe tem o compromisso de divulgar os resultados de nossas pesquisas de forma transparente na documentação acadêmica do projeto. A divulgação desses resultados pauta-se no respeito à sua privacidade, e o anonimato dos participantes será preservado em quaisquer documentos que elaborarmos.
-- O consentimento para a entrevista é uma escolha livre, feita mediante a prestação de todos os esclarecimentos necessários sobre a pesquisa.
-- A entrevista pode ser interrompida a qualquer momento, segundo a sua disponibilidade e vontade.
-- Nossa equipe encontra-se disponível para contato através do repositório do projeto (`https://github.com/vevetin/2024.2-Grupo06`) ou pelo e-mail institucional informado pelo pesquisador responsável.
+1. **Questionário online de Perfil de Usuário** ([perfilDeUsuario.md](./perfilDeUsuario.md)): participação voluntária e anônima, sem coleta de nome, CPF ou e-mail, precedida de explicação sobre o objetivo acadêmico da coleta e do uso exclusivo para a disciplina.
+2. **Entrevistas semiestruturadas e Testes de Usabilidade** (Níveis 1, 2 e 3): aplicação prévia do Termo de Consentimento Livre e Esclarecido (TCLE) abaixo, adaptado ao artefato avaliado em cada etapa, com autorização distinta para participação e para gravação de áudio/vídeo/tela.
 
-De posse dessas informações, gostaríamos que você se pronunciasse acerca da entrevista:
+## Termo de Consentimento Livre e Esclarecido (TCLE) {#termo-de-consentimento}
 
-- ( ) Dou meu consentimento para a sua realização.
-- ( ) Não consinto com a sua realização.
+Somos o Grupo 06, estudantes da disciplina de Interação Humano-Computador, ministrada pelo Prof. André Barros de Sales na Faculdade de Ciências e Tecnologias em Engenharia da Universidade de Brasília (FCTE - UnB), no período 2024.2. Estamos conduzindo um estudo de avaliação e reprojeto do portal da Prefeitura Municipal de Nova Iorque (MA), com o objetivo de compreender como os usuários interagem com os serviços digitais atuais e validar propostas de melhoria.
+
+Antes de decidir sobre sua participação, leia atentamente as informações abaixo:
+
+- **Finalidade e uso dos dados:** os dados coletados (respostas, observações e métricas de desempenho) destinam-se exclusivamente a atividades acadêmicas de análise e documentação deste projeto de IHC.
+- **Duração estimada:** aproximadamente 10 a 20 minutos, conforme o roteiro da etapa avaliada.
+- **Riscos e benefícios:** os riscos são mínimos (limitados a eventual cansaço ou desconforto ao utilizar uma interface desconhecida), podendo a sessão ser pausada ou encerrada a qualquer instante. Não há remuneração nem custos financeiros para o participante; o benefício esperado é contribuir para a melhoria da usabilidade e acessibilidade de serviços públicos digitais.
+- **Privacidade, anonimato e LGPD:** o tratamento dos dados respeita a LGPD (Lei nº 13.709/2018). Os resultados serão divulgados de forma agregada ou anonimizada na documentação pública do projeto, preservando sua identidade. Eventuais gravações são utilizadas apenas para registro acadêmico e análise pela equipe, podendo ser removidas mediante solicitação.
+- **Liberdade de participação:** sua participação é totalmente voluntária, podendo retirar o consentimento ou interromper a entrevista/teste a qualquer momento, sem necessidade de justificativa e sem qualquer ônus.
+- **Contato:** a equipe encontra-se disponível para esclarecimentos pelo repositório do projeto (`https://github.com/vevetin/2024.2-Grupo06`) ou pelo e-mail institucional informado pelo pesquisador responsável na sessão.
+
+**Declaração de Consentimento:**
+
+1. Participação na entrevista / teste de usabilidade:
+   - ( ) **Dou meu consentimento livre e esclarecido** para participar desta atividade.
+   - ( ) **Não consinto** com a participação.
+2. Autorização para gravação de áudio, vídeo e/ou tela (exclusivamente para análise e registro acadêmico):
+   - ( ) **Autorizo** a gravação da sessão.
+   - ( ) **Não autorizo** a gravação da sessão (somente anotações escritas).
 
 [Local], [Data]
 
-[Assinatura do entrevistador] &nbsp;&nbsp;&nbsp;&nbsp; [Assinatura do entrevistado]
+[Assinatura do pesquisador] &nbsp;&nbsp;&nbsp;&nbsp; [Assinatura do participante]
 
-[Nome do entrevistador] &nbsp;&nbsp;&nbsp;&nbsp; [Nome do entrevistado]
+[Nome do pesquisador] &nbsp;&nbsp;&nbsp;&nbsp; [Nome do participante]
+
+## Referências Bibliográficas
+
+> 1. BRASIL. Conselho Nacional de Saúde. **Resolução nº 466, de 12 de dezembro de 2012**. Aprova diretrizes e normas regulamentadoras de pesquisas envolvendo seres humanos (revoga a Resolução CNS nº 196/96). Diário Oficial da União, Brasília, DF, 13 jun. 2013. Disponível em: https://bvsms.saude.gov.br/bvs/saudelegis/cns/2013/res0466_12_12_2012.html. Acesso em: 21 nov. 2024.
+
+> 2. BRASIL. Conselho Nacional de Saúde. **Resolução nº 510, de 07 de abril de 2016**. Dispõe sobre as normas aplicáveis a pesquisas em Ciências Humanas e Sociais. Diário Oficial da União, Brasília, DF, 24 maio 2016. Disponível em: https://bvsms.saude.gov.br/bvs/saudelegis/cns/2016/Reso510.pdf. Acesso em: 21 nov. 2024.
+
+> 3. BRASIL. **Lei nº 13.709, de 14 de agosto de 2018**. Lei Geral de Proteção de Dados Pessoais (LGPD). Brasília, DF: Presidência da República, 2018. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm. Acesso em: 21 nov. 2024.
 
 ## Bibliografia
 
 > \- BARBOSA, Simone Diniz Junqueira et al. **Interação Humano-Computador e Experiência do Usuário**. 1. ed. Rio de Janeiro: Autopublicação, 2021. Capítulo 7: Aspectos Éticos em Pesquisas com Usuários. ISBN 978-65-00-19677-1.
-
-## Referências Bibliográficas
-
-> 1 - BRASIL. Conselho Nacional de Saúde. Resolução nº 196, de 10 de outubro de 1996. Dispõe sobre as diretrizes e normas regulamentadoras de pesquisas envolvendo seres humanos. Diário Oficial da União, Brasília, DF, 16 out. 1996. Disponível em: https://bvsms.saude.gov.br/bvs/saudelegis/cns/1996/res0196_10_10_1996.html. Acesso em: 21 nov. 2024.
 
 ## Histórico de Versão
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
 | 1.0 | 21/11/2024 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 21/11/2024 | [Rodrigo Wendrel](https://github.com/rodwendrel) |
-| 1.1 | 23/11/2024 | [Rodrigo Wendrel](https://github.com/rodwendrel) | Alterações no documento | 23/11/2024 | [Paulo Henrique](https://github.com/paulomh)  |
-
+| 1.1 | 23/11/2024 | [Rodrigo Wendrel](https://github.com/rodwendrel) | Revisão e adequação do termo de consentimento | 23/11/2024 | [Paulo Henrique](https://github.com/paulomh) |
+| 1.2 | 23/12/2026 | [Weverton Rodrigues](https://github.com/vevetin) | Atualização normativa para CNS 466/2012, CNS 510/2016 e LGPD, separação de consentimento de gravação e inclusão da abrangência do questionário online | 23/12/2026 | [Weverton Rodrigues](https://github.com/vevetin) |

@@ -12,9 +12,11 @@ serem executadas durante o processo de forma iterativa, permitindo um aprimorame
 
 ## Engenharia de Usabilidade de Mayhew
 
-**O processo de design escolhido pela equipe se trata da Engenharia de Usabilidade de Mayhew**, que é dividido em três etapas, sendo elas:
-Análise de requisitos, Design, Avaliação, Desenvolvimento e Instalação. A escolha deste processo deve-se ao seu ciclo de execução
-ser completo e abranger diversos detalhes que podem auxiliar a equipe com o planejamento e execução do projeto. Em nosso caso, a etapa de instalação será utilizada predominantemente, com o auxílio de algumas fases da etapa de design, avaliação, desenvolvimento, visto que outras etapas não pertencem ao escopo da disciplina de IHC onde trabalharemos em um site já construído.
+**O processo de design escolhido pela equipe é a Engenharia de Usabilidade de Mayhew**, dividida em três grandes fases: **Análise de Requisitos**, **Design, Avaliação e Desenvolvimento** (estruturada em três níveis progressivos de detalhamento) e **Instalação**.
+
+A escolha desse ciclo de vida justifica-se por dois fatores principais apontados por Barbosa et al. (2021):
+1. **Nível de experiência da equipe:** diferentemente do Ciclo de Vida Simples e do Ciclo em Estrela — que pressupõem designers experientes por oferecerem pouca prescrição de etapas —, a Engenharia de Usabilidade de Mayhew fornece um roteiro detalhado e bem estruturado de artefatos e pontos de avaliação, sendo mais adequada a equipes em formação;
+2. **Escopo do projeto:** o projeto foca integralmente nas fases de **Análise de Requisitos** (perfil de usuário, personas, cenários, análise de tarefas, características da plataforma, princípios gerais, metas de usabilidade e guia de estilo) e **Design, Avaliação e Desenvolvimento** (Nível 1: reengenharia do trabalho e storyboards; Nível 2: padrões de tela e protótipos de papel; Nível 3: projeto detalhado e protótipos de alta fidelidade). A terceira fase (**Instalação** — coleta de feedback em produção após a implantação do sistema para guiar versões futuras) foi desconsiderada por estar fora do escopo da disciplina, uma vez que não há implantação em produção no portal oficial da prefeitura.
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 1</b> - Ciclo de Vida da Engenharia de Usabilidade de Mayhew</p>
 
@@ -46,7 +48,7 @@ O ciclo em estrela é flexível e permite que o designer comece por qualquer eta
 
 
 ### Ciclo de Vida de Nielsen
-Nielsen aborda o desenvolvimento com foco na usabilidade, destacando que algumas atividades essenciais precisam estar presentes em todas as fases do ciclo de vida de um produto. Sendo as atividades:
+Segundo Jakob Nielsen (1993), o ciclo de vida da engenharia de usabilidade destaca atividades essenciais que devem permear todo o desenvolvimento de um produto interativo:
 
 1. Conhecer o usuário;
 2. Realizar uma análise competitiva (examinar produtos com funcionalidades semelhantes);
@@ -64,6 +66,8 @@ Nielsen aborda o desenvolvimento com foco na usabilidade, destacando que algumas
 > \- BARBOSA, Simone Diniz Junqueira et al. **Interação Humano-Computador e Experiência do Usuário**. 1. ed. Rio de Janeiro: Autopublicação, 2021. Capítulo 6: Processos de Design de IHC, pp. 119–120. ISBN 978-65-00-19677-1.
 
 > \- BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. **Interação Humano-Computador**. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 4, pp. 102–103.
+
+> \- NIELSEN, Jakob. **Usability Engineering**. San Francisco: Morgan Kaufmann, 1993.
 
 ## Histórico de Versão
 

@@ -18,7 +18,7 @@ Com o objetivo de alcançar uma amostra ampla de usuários de sites de prefeitur
 
 ### Estrutura do Questionário
 
-Para a elaboração do questionário, seguimos a abordagem proposta por Simone Diniz (2010, p. 293), no capítulo 9, que apresenta exemplos de perguntas que uma avaliação de IHC pode responder, conforme ilustrado na Tabela 9.1. O objetivo foi criar um questionário direto, com foco principalmente em entender a interação dos usuários com os sites de prefeitura.
+Para a elaboração do questionário, seguimos as diretrizes de levantamento de perfil de usuário propostas por Barbosa e Silva (2010, Cap. 6) e Barbosa et al. (2021, Cap. 8), combinando questões demográficas, nível de experiência tecnológica, frequência de acesso e objetivos de uso de portais municipais. O objetivo foi criar um questionário direto e objetivo para caracterizar a interação dos usuários com sites de prefeitura.
 
 :::note Questionário de Avaliação de Uso de Sites de Prefeituras
 1. Qual é a sua faixa etária?
@@ -81,19 +81,19 @@ Para a elaboração do questionário, seguimos a abordagem proposta por Simone D
 10.  Quais melhorias você sugeriria para sites de prefeituras?     
     (Campo aberto para sugestões)
 
-_Fonte: Adaptado por [Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin), com base em BARBOSA, Simone. Interação Humano-Computador. 1 ed. Rio de Janeiro: Elsevier, 2010, p. 293._
+_Fonte: Elaborado por [Paulo Henrique](https://github.com/paulomh) e [Weverton Rodrigues](https://github.com/vevetin), com base em BARBOSA; SILVA (2010, Cap. 6) e BARBOSA et al. (2021, Cap. 8)._
 :::
 
 ### Vantagens e Desvantagens
 
 **Vantagens:**
-- **Amostra ampla**: Permite alcançar um número maior de participantes, aumentando a representatividade dos dados.
-- **Quantificação dos dados**: Oferece uma análise quantitativa que complementa os dados qualitativos obtidos nos grupos de foco.
-- **Facilidade de acesso e preenchimento**: O formato online facilita o acesso de diferentes perfis de usuários, desde aqueles com mais experiência tecnológica até os menos familiarizados.
+- **Coleta estruturada e rápida:** permite obter respostas padronizadas de diferentes perfis de usuários em curto prazo;
+- **Quantificação dos dados:** fornece indicadores percentuais objetivos que complementam a análise documental de fontes oficiais (IBGE, Semrush, gov.br);
+- **Facilidade de acesso e preenchimento:** o formato online dispensa deslocamento e simplifica a participação voluntária.
 
 **Desvantagens:**
-- **Baixa taxa de resposta**: Pode ocorrer uma baixa taxa de respostas, principalmente por parte de usuários com menos familiaridade com tecnologia.
-- **Limitação nas respostas**: Embora o questionário permita coletar dados objetivos, ele não captura a profundidade de uma experiência de usuário como os grupos de foco.
+- **Tamanho amostral limitado e viés de seleção:** a amostra obtida (**n = 19 respondentes**, sendo 17 na questão condicional de dispositivos) concentrou-se em jovens de 18 a 24 anos (57,9%) e respondentes do gênero masculino (68,4%), exigindo triangulação com os dados censitários do IBGE de Nova Iorque (MA) para não invisibilizar idosos e usuários com menor letramento digital;
+- **Profundidade qualitativa restrita:** embora permita coletar dados objetivos, o questionário fechado não captura o detalhamento contextual de entrevistas presenciais ou testes observacionais.
 
 ## Análise Documental
 
@@ -122,7 +122,7 @@ A investigação nas fontes externas trouxe informações valiosas sobre o públ
 
 **Dados demográficos do IBGE**  
 
-Com base nos dados do IBGE, foi possível analisar o perfil demográfico da população de Nova Iorque. A pirâmide etária (Figura 1) mostra que a maioria da população se concentra nas faixas etárias de **20 a 44 anos** e **60 anos ou mais**. Esses grupos são cruciais para entender as necessidades tecnológicas dos usuários, considerando que a população jovem tende a ter maior familiaridade com a tecnologia, enquanto a faixa etária mais idosa pode necessitar de ajustes na usabilidade e acessibilidade do site.
+Com base nos dados do IBGE (Censo 2022), foi possível analisar o perfil demográfico da população de Nova Iorque (MA). A pirâmide etária (Figura 1) mostra maior concentração populacional nas faixas jovens e adultas de **10 a 24 anos** e **35 a 44 anos**, com topo mais estreito na faixa de **60 anos ou mais**. Ainda que menos numeroso em termos absolutos, o grupo idoso exige atenção prioritária em usabilidade e acessibilidade para evitar exclusão digital no acesso a serviços públicos essenciais.
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 1</b> - Pirâmide Etária da população de Nova Iorque</p>
 ![Pirâmide Etária de Nova Iorque (MA)](../analise-de-requisitos/assets/piramide-etaria.jfif)
@@ -138,7 +138,7 @@ A ferramenta Semrush indicou que o site da Prefeitura Municipal de Nova Iorque r
 
 ### Resultados do Questionário
 
-O questionário realizado proporcionou informações detalhadas sobre o público de sites de prefeituras, ajudando a validar as expectativas iniciais. A seguir, destacam-se alguns dos principais resultados obtidos:
+O questionário online obteve **19 respostas válidas** (com **17 respostas** nas perguntas condicionais aplicadas apenas a quem já acessou sites de prefeituras). Embora a amostra apresente viés de conveniência para jovens adultos com maior familiaridade digital — limitação mitigada pela triangulação com o Censo IBGE de Nova Iorque (MA) —, os resultados forneceram indícios relevantes sobre dispositivos, barreiras de acessibilidade e motivações de acesso:
 
 **Faixa Etária dos Respondentes**  
 <p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 3</b> - Gráfico em Pizza da Faixa Etária</p>
@@ -242,9 +242,9 @@ Portanto, o público-alvo do site da Prefeitura Municipal de Nova Iorque é hete
 
 
 ## Bibliografia
-> \- BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, 2022. Disponível em: https://leanpub.com/ihc-ux. Acesso em: 18 nov. 2024.
+> \- BARBOSA, Simone Diniz Junqueira et al. **Interação Humano-Computador e Experiência do Usuário**. 1. ed. Rio de Janeiro: Autopublicação, 2021. Capítulo 8: Organização do Espaço de Problema. ISBN 978-65-00-19677-1.
 
-> \- BARBOSA, Simone, et al. Interação Humano-Computador. 1. ed. Rio de Janeiro: Elsevier, 2010. 
+> \- BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. **Interação Humano-Computador**. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 6: Análise de Requisitos. 
 
 > \- BRASIL. Governo Federal. Serviços e Informações do Brasil. Disponível em: https://www.gov.br/pt-br/servicos/servicos-por-publico-alvo. Acesso em: 27 nov. 2024.
 

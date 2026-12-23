@@ -55,7 +55,7 @@ A análise da funcionalidade de pesquisa do e-SIC no site da Prefeitura de Nova 
 
 </center>
 
-### Equilíbrio entre controle e liberdade do usuário.
+## Equilíbrio entre Controle e Liberdade do Usuário
 
 Garantir um equilíbrio entre o controle e a liberdade do usuário envolve proporcionar a sensação de autonomia durante a interação com o sistema, sem sobrecarregar o usuário com opções desnecessárias. Como o dispositivo é de uso pessoal, é fundamental que o usuário se sinta no comando, sem se perder no processo. Isso inclui permitir a exploração do sistema de forma intuitiva, possibilitar o cancelamento de ações e oferecer configurações que atendam às necessidades do usuário, enquanto mantém valores padrão adequados para facilitar o uso.
 
@@ -69,7 +69,7 @@ O site da Prefeitura de Nova Iorque apresenta um problema na seção do Estatuto
 
 </center>
 
-### Consistência e padronização.
+## Consistência e Padronização
 
 A consistência e padronização são fundamentais para garantir uma boa experiência de uso, pois elas facilitam o aprendizado e a interação com a interface. Isso envolve seguir padrões de design e evitar confusão com a terminologia, além de manter a uniformidade nos elementos, ações e resultados apresentados. Os componentes automáticos não devem apresentar variações inesperadas, mas, se houver necessidade de comportamentos diferentes, a distinção visual entre eles deve ser clara. Em alguns casos, a inconsistência pode ser intencional, como em diálogos de confirmação, onde rótulos representativos dos efeitos desejados exigem uma pausa para reflexão por parte do usuário, assegurando que ele compreenda as consequências de sua escolha.
 
@@ -86,7 +86,7 @@ Além disso, a falta de um botão de confirmação visível na caixa de pesquisa
 
 </center>
 
-### Promoção da Eficiência do Usuário
+## Promoção da Eficiência do Usuário
 
 A promoção da eficiência do usuário envolve o desenvolvimento de designs que busquem melhorar o desempenho do usuário ao realizar tarefas e interagir com o sistema. Isso significa criar interfaces que permitam aos usuários atingirem seus objetivos de maneira rápida e sem esforço excessivo, garantindo que as ações necessárias sejam intuitivas e diretas. O objetivo é fornecer uma experiência mais fluida e produtiva, onde os usuários possam realizar suas atividades de forma eficiente, sem se perder em processos complicados ou desnecessários. Isso resulta em uma navegação mais eficaz e uma interação que favorece a satisfação do usuário.
 
@@ -101,16 +101,16 @@ Prever as necessidades do usuário envolve projetar sistemas que identifiquem e 
 
 #### Análise 
 
-No site da Prefeitura de Nova Iorque, a antecipação das necessidades dos usuários não é totalmente evidente. Embora a página principal ofereça alguns links diretos como "Fale Conosco" e "e-SIC", que facilitam a navegação para demandas específicas, o site poderia se beneficiar de sugestões ou ações automatizadas que acompanham o comportamento do usuário, otimizando a navegação. Por exemplo, ao acessar a caixa de busca, o site não oferece sugestões de busca ou pré-preenche campos com informações relevantes baseadas em dados do usuário ou localização, o que tornaria a interação mais eficiente. 
+No site da Prefeitura de Nova Iorque, a antecipação das necessidades dos usuários é deficiente. Embora a página principal exiba atalhos como "Fale Conosco" e "e-SIC", o próprio link "Fale Conosco" retorna erro 404 (conforme evidenciado na Figura 6) e a caixa de busca não oferece autocompletar, sugestões de serviços frequentes ou organização contextual por perfil (cidadão, servidor, empresa), obrigando o usuário a percorrer manualmente diversas seções.
 
-### Visibilidade e reconhecimento.
+## Visibilidade e Reconhecimento
 
 Visibilidade e reconhecimento garantem que o sistema mostre claramente o que pode ser feito e como o usuário deve interagir com ele. Antes de executar uma ação, as opções precisam ser visíveis e compreensíveis. Após a ação, o feedback deve ser imediato, permitindo que o usuário entenda o resultado e o progresso. Isso inclui fornecer informações sobre o estado do sistema, como o andamento de um processo, ajudando a evitar que o usuário se sinta perdido e promovendo uma experiência mais fluida e eficiente.
 
 #### Análise  
 A análise de Visibilidade e Reconhecimento no site da Prefeitura de Nova Iorque revela que a falta de feedback visual imediato e de indicações claras das opções disponíveis prejudica a experiência do usuário. Quando a barra de pesquisa não oferece respostas visíveis ou sinais claros de progresso, os usuários ficam inseguros sobre o sucesso de suas ações. Isso dificulta a navegação e pode causar confusão. Além disso, a organização do conteúdo precisa ser mais destacada, facilitando a localização das informações importantes e melhorando a interação geral com o site.
 
-### Relevância do conteúdo e comunicação clara.
+## Relevância do Conteúdo e Comunicação Clara
 
 A relevância do conteúdo é fundamental para garantir que as informações fornecidas atendam diretamente às necessidades do usuário, sendo apresentadas de forma clara e compreensível. Isso assegura que os usuários consigam acessar facilmente o que realmente precisam, sem se deparar com distrações ou informações irrelevantes. A maneira como o conteúdo é exposto no sistema também é crucial para otimizar a experiência, garantindo que a comunicação seja eficiente, intuitiva e focada no que é importante para o usuário. Isso melhora a usabilidade e torna a interação mais produtiva.
 
@@ -126,7 +126,7 @@ Entretanto, o design da página, embora funcional, poderia ser mais agradável v
 
 </center>
 
-### Projeto para prevenção de erros.
+## Projeto para Prevenção de Erros
 
 O sistema deve ser projetado para identificar e antecipar possíveis erros dos usuários, oferecendo maneiras de recuperá-los facilmente e minimizando as consequências de ações incorretas. Além disso, é importante evitar que ações críticas ou irreversíveis sejam realizadas sem a devida confirmação, mantendo esses controles distantes das funções mais comuns. Mensagens de erro devem ser claras, informativas e construtivas, ajudando o usuário a entender o problema e como corrigi-lo. Também é fundamental disponibilizar ajuda contextual e focada nas tarefas, garantindo que o usuário tenha suporte quando necessário, facilitando uma experiência mais fluida e sem frustrações.
 
@@ -141,11 +141,19 @@ No caso da página 'Fale Conosco' do site da Prefeitura, ao se deparar com um er
 
 </center>
 
+## Acessibilidade Digital em Portais Públicos (WCAG 2.1 e eMAG)
+
+Por se tratar de um portal institucional da administração pública brasileira, além dos princípios gerais de Barbosa & Silva, o reprojeto deve observar as diretrizes de acessibilidade digital estabelecidas pela **WCAG 2.1 (nível AA)** e pelo **eMAG (Modelo de Acessibilidade em Governo Eletrônico)** — garantindo contraste mínimo de 4,5:1 para textos normais, rótulos (`<label>`) explícitos em todos os campos de formulário, navegação completa por teclado, textos alternativos descritivos em imagens e compatibilidade com leitores de tela e VLibras.
+
 ## Referências
 
-> 1. BARBOSA, S. D. J.; SILVA, B. S. Interação Humano-Computador. Rio de Janeiro: Elsevier, 2010.
+> 1. BARBOSA, Simone Diniz Junqueira; SILVA, Bruno Santana da. **Interação Humano-Computador**. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Princípios e Diretrizes para o Design de IHC.
 >
-> 2. NORMAN, D. A.; DRAPER, S. W. User Centered System Design. Hillsdale, NJ: Lawrence Erlbaum, 1986.
+> 2. NORMAN, Donald A. **The Design of Everyday Things** (Originalmente publicado como *The Psychology of Everyday Things*, 1988). New York: Basic Books, 2013.
+>
+> 3. NORMAN, D. A.; DRAPER, S. W. **User Centered System Design**. Hillsdale, NJ: Lawrence Erlbaum, 1986.
+>
+> 4. BRASIL. Ministério da Gestão e da Inovação em Serviços Públicos. **eMAG — Modelo de Acessibilidade em Governo Eletrônico**. Disponível em: https://emag.governoeletronico.gov.br/. Acesso em: 02 dez. 2024.
 
 ## Bibliografia
 

@@ -38,7 +38,7 @@ O presente documento tem como objetivo relatar os resultados obtidos durante a a
 
 Os participantes selecionados para a avaliação do protótipo de alta fidelidade da funcionalidade de [fazer um pedido no e-SIC](./prototipoDeAltaFidelidade.md#protótipo-de-alta-fidelidade-1---fazer-um-pedido-no-e-sic)
 foram escolhidos com base no perfil de usuário conforme descrito no [Planejamento da Avaliação dos Protótipos de Alta Fidelidade](./planejamentoAvaliacaoPrototipoAltaFidelidade.md#i---identificar-e-administrar-as-questões-práticas-da-avaliação).
-Foram entrevistados 3 participantes, número recomendado por Krug<sup>[1](./relatoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>, com experiência intermediária/avançada em tecnologia. A seguir o roteiro utilizado durante a avaliação.
+Foram entrevistados 3 participantes, número recomendado por Krug<sup>[4](./relatoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>, com experiência intermediária/avançada em tecnologia. A seguir o roteiro utilizado durante a avaliação.
 
 **Roteiro - Fazer um pedido no e-SIC**  
 - Passo 1: Acessar a página do e-SIC pela tela inicial;  
@@ -147,7 +147,7 @@ A seguir, são apresentados os registros em vídeo dos testes de usabilidade rea
 
 ### Seleção dos participantes
 
-Para a avaliação do protótipo de alta fidelidade da funcionalidade de Agendamento de Consulta Médica, foram convidados 6 participantes, incluindo alguns que já haviam contribuído em etapas anteriores do projeto. Destes, 3 estavam disponíveis, o que foi considerado suficiente, conforme previsto no [Planejamento da Avaliação dos Protótipos de Alta Fidelidade](./planejamentoAvaliacaoPrototipoAltaFidelidade.md), que recomendava um grupo reduzido para identificar problemas principais, alinhado à abordagem de Krug<sup>[1](./relatoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>.
+Para a avaliação do protótipo de alta fidelidade da funcionalidade de Agendamento de Consulta Médica, foram convidados 6 participantes, incluindo alguns que já haviam contribuído em etapas anteriores do projeto. Destes, 3 estavam disponíveis, o que foi considerado suficiente, conforme previsto no [Planejamento da Avaliação dos Protótipos de Alta Fidelidade](./planejamentoAvaliacaoPrototipoAltaFidelidade.md), que recomendava um grupo reduzido para identificar problemas principais, alinhado à abordagem de Krug<sup>[4](./relatoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>.
 
 Todos os participantes possuíam experiência intermediária ou avançada com tecnologia, sendo dois classificados como usuários secundários. O terceiro participante, apesar de não ter utilizado sistemas similares anteriormente, foi incluído para ampliar a diversidade de perspectivas e avaliar possíveis barreiras enfrentadas por usuários com esse perfil.
 
@@ -283,7 +283,7 @@ A seguir, são apresentados os registros em vídeo dos testes de usabilidade rea
 
 ### Seleção dos participantes
 
-Os participantes selecionados para a avaliação do protótipo de alta fidelidade da funcionalidade de buscar por licitação fracassada foram escolhidos com base no perfil de usuário conforme descrito no Planejamento da Avaliação dos Protótipos de Alta Fidelidade. Foram entrevistados 3 participantes, número recomendado por Krug<sup>[1](./relatoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>, com experiência intermediária/avançada em tecnologia.
+Os participantes selecionados para a avaliação do protótipo de alta fidelidade da funcionalidade de buscar por licitação fracassada foram escolhidos com base no perfil de usuário conforme descrito no Planejamento da Avaliação dos Protótipos de Alta Fidelidade. Foram entrevistados 3 participantes, número recomendado por Krug<sup>[4](./relatoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>, com experiência intermediária/avançada em tecnologia.
 
 A seguir, o roteiro utilizado durante a avaliação.
 
@@ -391,7 +391,7 @@ A seguir, são apresentados os registros em vídeo dos testes de usabilidade rea
 
 Os participantes selecionados para a avaliação do protótipo de alta fidelidade da funcionalidade de [envio de nota fiscal](./prototipoDeAltaFidelidade.md#protótipo-de-alta-fidelidade-4---envio-de-nota-fiscal-de-serviço)
 foram escolhidos com base no perfil de usuário conforme descrito no [Planejamento da Avaliação dos Protótipos de Alta Fidelidade](./planejamentoAvaliacaoPrototipoAltaFidelidade.md#i---identificar-e-administrar-as-questões-práticas-da-avaliação).
-Foram entrevistados 2 participantes, número recomendado por Krug<sup>[1](./relatoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>, com experiência intermediária/avançada em tecnologia. A seguir o roteiro utilizado durante a avaliação.
+Foram entrevistados 2 participantes (um a menos que os 3 planejados com base na recomendação de 3 a 4 participantes por rodada de Krug<sup>[4](./relatoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>), com experiência intermediária/avançada em tecnologia. A seguir o roteiro utilizado durante a avaliação.
 
 **Roteiro - Envio Nota Fiscal de Serviço**  
 - Passo 1: Acessar a página de Nota Fiscal  
@@ -491,42 +491,59 @@ Neste tópico, apresentamos a análise dos resultados obtidos nas avaliações d
 
 **1. Tabela de Média e Desvio Padrão**  
 
-A tabela complementa as informações apresentadas no gráfico, fornecendo um resumo detalhado dos dados de tempo de execução, taxa de sucesso e taxa de erro para cada funcionalidade. A análise dos resultados confirma que todas as funcionalidades tiveram um desempenho excelente em termos de taxa de sucesso e taxa de erro. Contudo, o tempo de execução e a variação de desempenho, especialmente para "Pedido e-SIC", sugerem que há oportunidades para otimizar o processo, tornando-o mais ágil e eficiente para os usuários.
+A tabela abaixo resume as métricas quantitativas coletadas nos testes de usabilidade das quatro funcionalidades avaliadas (total de **11 sessões**). Todos os desvios padrão foram calculados pela fórmula **amostral** (*s*, denominador *n − 1*), assegurando comparabilidade estatística entre as tarefas:
 
 <center>
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 10</b> - Dados de Média e Desvio Padrão do Tempo de Execução, Taxa de Sucesso e Taxa de Erro</p>
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 10</b> - Dados de Média e Desvio Padrão Amostral (<i>s</i>) do Tempo de Execução, Taxa de Sucesso e Taxa de Erro</p>
 
-| Funcionalidade | Tempo de execução (s) - média | Tempo de execução (s) - desvio padrão | Taxa de sucesso (%) - média |Taxa de sucesso (%) - desvio padrão | Taxa de erros (%) - média | Taxa de erros (%) - desvio padrão |
-|---|:---:|:---:|:---:|:---:|:---:|:---:|
-|Fazer um pedido no e-SIC|85.33|34.39|100|0|0|0|
-|Agendamento de consulta médica|58|4.58|100|0|0|0|
-|Busca por licitação fracassada|92|29.46|100|0|0|0|
-|Envio de Nota Fiscal de Serviço|26|1|100|0|0|0|
+| Funcionalidade | Participantes (*n*) | Tempo de execução (s) — média | Tempo de execução (s) — DP amostral (*s*) | Taxa de sucesso (%) — média | Taxa de sucesso (%) — DP | Taxa de erros (%) — média | Taxa de erros (%) — DP |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Envio de Nota Fiscal de Serviço | 2 | 26,00 | 1,41 | 100 | 0 | 0 | 0 |
+| Agendamento de Consulta Médica | 3 | 58,00 | 4,58 | 100 | 0 | 0 | 0 |
+| Fazer um pedido no e-SIC | 3 | 85,33 | 34,39 | 100 | 0 | 0 | 0 |
+| Busca por Licitação Fracassada | 3 | 92,00 | 29,46 | 100 | 0 | 0 | 0 |
 
+<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin) *(padronização estatística na revisão de 2026)*</p>
+
+</center>
+
+
+**2. Gráfico Comparativo (Escalas Separadas)**  
+
+<center>
+
+<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 5</b> - Comparação de Tempo Médio ± Desvio Padrão Amostral (s) e Taxas de Sucesso/Erros (%) por Funcionalidade</p>
+
+![Gráfico comparativo de desempenho nos testes de usabilidade](./assets/grafico-comparacao-desempenho.svg)
 
 <p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin)</p>
 
 </center>
 
+O gráfico separa adequadamente as grandezas em dois painéis independentes (tempo em segundos à esquerda; percentuais de sucesso e erro à direita) e contempla **todas as quatro funcionalidades avaliadas**:
 
-**2. Tempo de Execução, Taxa de Sucesso e Taxa de Erro**  
+- **Menor tempo médio:** **Envio de Nota Fiscal de Serviço** apresentou o menor tempo médio (**26,00 s**, *s* = 1,41 s), resultado que deve ser interpretado com cautela pelo menor número de participantes (*n = 2*) e fluxo linear curto.
+- **Maior estabilidade entre participantes (entre *n = 3*):** **Agendamento de Consulta Médica** apresentou tempo médio de **58,00 s** com baixa dispersão (*s* = 4,58 s).
+- **Maiores tempos e maior variabilidade:** **Busca por Licitação Fracassada** (**92,00 s**, *s* = 29,46 s) e **Fazer um pedido no e-SIC** (**85,33 s**, *s* = 34,39 s — maior dispersão geral) evidenciam maior carga de navegação/preenchimento e oportunidades claras de simplificação.
+- **Eficácia:** todas as 11 sessões concluíram as tarefas propostas (100% de sucesso e 0% de erros fatais).
 
-<center>
+**Nota Metodológica: Inspeção Heurística vs. Teste com Usuários e Conformidade WCAG**
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 5</b> - Gráfico de Comparação de Tempo de Execução, Taxa de Sucesso e Taxa de Erro</p>
+De acordo com Barbosa et al. (2021, Cap. 12), a **Avaliação Heurística** é um método de **inspeção analítica realizada por avaliadores** (sem usuários) sobre as **10 heurísticas de Nielsen**, distinto do **Teste de Usabilidade** (observação com usuários). Nos registros originais acima, parte dos apontamentos nas subseções de "Avaliação Heurística" mesclou observações relatadas pelos participantes durante os testes, e as tabelas DECIDE declararam conformidade com W3C/ePWG sem auditoria técnica formal. Para restabelecer o rigor metodológico, a inspeção analítica consolidada sobre as telas do Nível 3 sintetiza as violações efetivas:
 
-![gráfico](./assets/gráfico-results.jfif)
-
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin)</p>
-
-</center>
-
-O gráfico de barras apresenta a comparação entre o tempo de execução, a taxa de sucesso e a taxa de erro para as funcionalidades testadas. O "Agendamento de Consulta Médica" teve o menor tempo médio de execução (58 segundos), seguido por "Fazer um pedido no e-SIC" com 85,33 segundos e "Busca por Licitação Fracassada" com 92 segundos. A maior variação no tempo de execução foi observada em "Fazer um pedido no e-SIC", indicando que alguns usuários enfrentaram maior dificuldade para completar a tarefa. Todas as funcionalidades atingiram uma taxa de sucesso de 100%, evidenciando que os usuários conseguiram realizar as tarefas com êxito. Além disso, a taxa de erro foi de 0% para todas as funcionalidades, sugerindo que o protótipo foi intuitivo e sem falhas durante os testes.
-
-**Considerações finais**  
-
-Os resultados obtidos indicam uma alta usabilidade das funcionalidades testadas. A taxa de sucesso de 100% e a taxa de erro de 0% para todas as tarefas demonstram que os usuários conseguiram realizar as ações propostas sem dificuldades. Contudo, o tempo de execução e a variação entre os participantes, especialmente para a funcionalidade "Fazer um pedido no e-SIC", sugerem que há oportunidades de melhoria na agilidade de algumas funcionalidades, em especial nas tarefas que exigem mais interações. O gráfico em radar também pode ser útil para ilustrar a comparação global entre as funcionalidades, facilitando a visualização das diferenças no desempenho.
+| Heurística de Nielsen | Achados da Inspeção Analítica no Protótipo de Alta Fidelidade | Severidade |
+|---|---|---|
+| **1. Visibilidade do status** | Toast de confirmação no Agendamento sobrepõe o menu superior; modal de NF-e sem *overlay* de fundo | Média |
+| **2. Correspondência com o mundo real** | Mapa do Agendamento exibe **Gama (DF)** em vez de **Nova Iorque (MA)**; Licitações trazem `Lorem ipsum` e dados zerados; e-SIC mantém botão ambíguo `"Cadastrar Pedido"` | Alta |
+| **3. Controle e liberdade** | Botão `"Voltar"` usa ícone de recarregar (`↻`) em Agendamento/NF-e e compete visualmente com o CTA primário no e-SIC | Média |
+| **4. Consistência e padronização** | Menu superior desaparece no formulário do e-SIC; cor primária diverge do Guia de Estilo (`#000080`); botão `"Voltar"` varia em 3 estilos diferentes | Alta |
+| **5. Prevenção de erros** | Campos obrigatórios sem asterisco (`*`) nem `<label>` visível em Agendamento e NF-e; filtros não selecionáveis em Licitações | Alta |
+| **6. Reconhecimento em vez de memorização** | Dependência exclusiva de *placeholder* (desaparece ao digitar) e pinos de UBS pouco intuitivos no mapa | Alta |
+| **7. Flexibilidade e eficiência** | Fluxo do e-SIC e busca de licitações exigem muitas etapas (tempos médios de 85–92s); ausência de versão **mobile** (apesar de 82,4% do perfil usar celular) | Média |
+| **8. Design estético e minimalista** | Contraste insuficiente em inputs cinza claro (Agendamento e NF-e) e texto branco sobre amarelo em Licitações — **violação WCAG 2.1 AA (1.4.3)**; erros de grafia na UI (`protoclo`, `Desccrição`, `sobra`) | Alta |
+| **9. Reconhecer, diagnosticar e recuperar erros** | Ausência de telas/mensagens de validação e recuperação de erro nos formulários prototipados | Média |
+| **10. Ajuda e documentação** | Falta de dicas contextuais ou ajuda rápida para usuários com baixa familiaridade digital (ex.: persona Dona Lúcia) | Média |
 
 ## Planejamento de reprojeto
 
@@ -546,6 +563,10 @@ Com base nos problemas identificados nas avaliações dos protótipos de alta fi
 > 2. ROSA, José Guilherme Santa. Avaliação e Projeto no Design de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade.
 
 > 3. BARBOSA, Simone Diniz Junqueira et al. Interação humano-computador e experiência do usuário. 1. ed. Rio de Janeiro: Simone Diniz Junqueira Barbosa, 2021. Capítulo 12: Métodos de Avaliação de IHC, página 282. ISBN: 978-65-00-19677-1.
+
+> 4. KRUG, Steve. **Não me faça pensar (atualizado): uma abordagem de bom senso à usabilidade na web e em dispositivos móveis**. 3. ed. Rio de Janeiro: Alta Books, 2014.
+
+> 5. NIELSEN, Jakob. **10 Usability Heuristics for User Interface Design**. Nielsen Norman Group, 1994 (atualizado em 2024). Disponível em: https://www.nngroup.com/articles/ten-usability-heuristics/. Acesso em: 25 jan. 2025.
 
 ## Histórico de Versão
 

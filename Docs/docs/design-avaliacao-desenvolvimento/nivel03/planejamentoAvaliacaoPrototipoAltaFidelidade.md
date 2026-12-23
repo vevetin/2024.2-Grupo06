@@ -54,35 +54,35 @@ Baseando-se nos objetivos da avaliação, as perguntas a serem respondidas com a
 
 Para a avaliação do protótipo de alta fidelidade, serão utilizados três métodos principais: **entrevista semiestruturada** em conjunto com **teste de usabilidade**, esse definido por José Rosa (2010)<sup>[5](./planejamentoAvaliacaoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup> e **avaliação heurística**.
 
-A entrevista semiestruturada será utilizada para avaliar o aspecto da apropriação da tecnologia. Esse método permitirá captar dados qualitativos importantes sobre a usabilidade, a compreensão do protótipo e as motivações para sua adoção ou rejeição.
+A entrevista semiestruturada será utilizada para captar percepções qualitativas dos usuários sobre as alternativas de design, a clareza do fluxo e a facilidade de compreensão do protótipo.
 
-Já o teste de usabilidade será empregado para avaliar a eficácia, eficiência e satisfação do usuário ao interagir com o protótipo de alta fidelidade. Esse método permitirá identificar problemas na interação e interface, bem como avaliar a experiência do usuário ao utilizar o site proposto. Nesse tipo de teste, o foco está no comportamento observável do usuário, permitindo identificar problemas de usabilidade e interação<sup>[6](./planejamentoAvaliacaoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>.
+Já o teste de usabilidade (observação) será empregado para avaliar a eficácia, eficiência e satisfação do usuário ao interagir com o protótipo de alta fidelidade, com foco no comportamento observável durante a execução das tarefas propostas<sup>[6](./planejamentoAvaliacaoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>.
 
-A avaliação heurística, por outro lado, será empregada para avaliar os objetivos definidos. Essa análise ajudará a identificar falhas de design que podem comprometer a eficiência, a satisfação e a experiência do usuário com o protótipo de alta fidelidade.
+A avaliação heurística (método de inspeção sem envolvimento de usuários, conduzido pelos avaliadores à luz das 10 heurísticas de Nielsen) será empregada de forma complementar para inspecionar a interface quanto a conformidade com padrões e falhas de usabilidade antes e depois dos testes empíricos.
 
-Esses métodos foram escolhidos por serem complementares e manter uma eficácia na obtenção de feedback detalhado e qualitativo, explorando profundamente a dinâmicas de uso do protótipo de alta fidelidade.
+Esses três métodos foram escolhidos por serem complementares — combinando investigação, observação empírica e inspeção analítica — para explorar em profundidade o uso do protótipo de alta fidelidade.
 
 ## I - Identificar e administrar as questões práticas da avaliação
 
-A identificação e administração das questões práticas são fundamentais para garantir que a avaliação do protótipo ocorra de forma eficiente, respeitando as limitações de recursos, tempo e logística. A seguir, são detalhadas as questões práticas relacionadas ao planejamento do teste, organização dos materiais, preparação do local, recrutamento de usuários, condução do teste, análise de resultados e correção do site,  segundo Badre (2002).
+A identificação e administração das questões práticas são fundamentais para garantir que a avaliação do protótipo ocorra de forma eficiente, respeitando as limitações de recursos, tempo e logística. A seguir, são detalhadas as questões práticas relacionadas ao planejamento do teste, organização dos materiais, preparação do local, recrutamento de usuários, condução do teste, análise de resultados e correção do site, segundo Badre (2002)<sup>[7](./planejamentoAvaliacaoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>.
 
 ### Recrutamento
 
-Os participantes serão selecionados com base no [perfil de usuário](../../analise-de-requisitos/perfilDeUsuario.md) definido durante a análise de requisitos, priorizando indivíduos que representem o público-alvo do protótipo. Para Krug, com três ou quatro participantes a maioria dos problemas é detectada. Portanto para os testes de usabilidade serão selecionados 3 participantes. 
+Os participantes serão selecionados com base no [perfil de usuário](../../analise-de-requisitos/perfilDeUsuario.md) definido durante a análise de requisitos, priorizando indivíduos que representem o público-alvo do protótipo. Para Krug (2014)<sup>[8](./planejamentoAvaliacaoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>, com três ou quatro participantes a maioria dos problemas críticos de usabilidade é detectada. Portanto, planejou-se a seleção de 3 participantes por funcionalidade avaliada.
 
 ### Preparação
 
-A preparação para a avaliação do protótipo de alta fidelidade envolve a organização dos materiais e recursos necessários para os dois métodos de avaliação: a entrevista semiestruturada e a avaliação heurística.  
+A preparação para a avaliação do protótipo de alta fidelidade envolve a organização dos materiais e recursos necessários para os métodos combinados: **teste de usabilidade com entrevista semiestruturada** (com usuários) e **avaliação heurística** (inspeção por avaliadores).
 
-> **Entrevista Semiestruturada:**  
-Ferramentas: Notebook para gravação do áudio, vídeo e captura da tela;    
-Materiais: Protótipos de alta fidelidade e roteiros de avaliação, no qual serão especificadas as tarefas a serem realizadas por cada membro da equipe;    
-Ambiente: A entrevista ocorrerá presencialmente em local combinado com os participantes ou, em último caso, de forma remota;
+> **Teste de Usabilidade e Entrevista Semiestruturada:**  
+Ferramentas: notebook para interação com o protótipo e gravação de áudio, vídeo e captura de tela;    
+Materiais: Termo de Consentimento Livre e Esclarecido (TCLE), protótipos de alta fidelidade e roteiros de tarefas/perguntas de cada funcionalidade;    
+Ambiente: presencial em local combinado com os participantes ou remoto via videoconferência;
 
-> **Avaliação Heurística:**  
-Ferramentas: computador para redigir o relatório/relato dos resultados;  
-Materiais: Lista de princípios heurísticos;  
-Ambiente: A avaliação será realizada em um ambiente controlado e silencioso para garantir que o avaliador possa se concentrar na análise do protótipo sem distrações;  
+> **Avaliação Heurística (Inspeção):**  
+Ferramentas: computador para inspecionar o protótipo e registrar os achados;  
+Materiais: lista completa das 10 heurísticas de Nielsen (1994)<sup>[9](./planejamentoAvaliacaoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup> e formulário de registro de violações;  
+Ambiente: ambiente controlado e silencioso para análise sistemática pelos avaliadores sem distrações;  
 
 ### Prazos
 
@@ -155,7 +155,13 @@ O teste piloto foi realizado com sucesso, sendo possível identificar pontos de 
 
 > 5. ROSA, José Guilherme Santa. Avaliação e Projeto No Design de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade. Páginas 144-180.
 
-> 6. ROSA, José Guilherme Santa. Avaliação e Projeto No Design de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade. Página 144.
+> 6. ROSA, José Guilherme Santa. Avaliação e Projeto no Design de Interfaces. 1. ed. Rio de Janeiro: Elsevier, 2010. Capítulo 8: Teste de Usabilidade. Página 144.
+
+> 7. BADRE, Albert N. **Shaping Web Usability: Interaction Design in Context**. Boston: Addison-Wesley, 2002.
+
+> 8. KRUG, Steve. **Não me faça pensar (atualizado): uma abordagem de bom senso à usabilidade na web e em dispositivos móveis**. 3. ed. Rio de Janeiro: Alta Books, 2014.
+
+> 9. NIELSEN, Jakob. **10 Usability Heuristics for User Interface Design**. Nielsen Norman Group, 1994 (atualizado em 2024). Disponível em: https://www.nngroup.com/articles/ten-usability-heuristics/. Acesso em: 14 jan. 2025.
 
 ## Histórico de Versão
 

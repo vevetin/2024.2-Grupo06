@@ -15,7 +15,7 @@ Tomaremos como princípio os tópicos descritos por Barbosa e Silva, adequando-o
 Descreve o motivo pelo qual a avaliação foi realizada e define o que foi analisado. Indica os objetivos principais, como identificar problemas de usabilidade em fluxos específicos, e delimita as partes do sistema que estavam dentro e fora do estudo.  
 
 ### Forma como a avaliação foi realizada (método de avaliação empregado)  
-Descreve brevemente o método escolhido para a avaliação, que incluiu entrevistas e avaliação heurística. A entrevista foi utilizada para obter feedback direto dos usuários sobre sua experiência e dificuldades, permitindo uma compreensão das interações com o sistema. Já a avaliação heurística foi aplicada para identificar problemas de usabilidade com base em um conjunto de diretrizes estabelecidas, proporcionando uma análise mais sistemática e baseada em princípios reconhecidos da interação humano-computador.
+Descreve brevemente o método escolhido para a avaliação, que consiste na **entrevista semiestruturada** (investigação junto a representantes do perfil de usuário). A entrevista permite obter feedback direto dos usuários sobre a clareza, completude e aderência das tarefas modeladas nos diagramas HTA e CMN-GOMS, identificando etapas confusas ou ausentes antes de avançar para a prototipação.
 
 ### Número e perfil de usuários e avaliadores que participaram da avaliação  
 Descreve quantos usuários e avaliadores participaram, além de destacar suas características principais, como experiência, idade e perfil técnico, garantindo que os participantes representem bem os usuários reais do sistema.  

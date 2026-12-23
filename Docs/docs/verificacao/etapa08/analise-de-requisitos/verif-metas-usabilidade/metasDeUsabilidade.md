@@ -10,6 +10,8 @@ O presente documento tem como objetivo apresentar o planejamento da verificaçã
 
 ## Lista de Verificação
 
+> **Nota metodológica:** Os itens abaixo, formulados na Etapa 08, avaliam majoritariamente o atendimento às metas de usabilidade pelo *site atual*. Em ciclos futuros de inspeção documental, recomenda-se incluir critérios voltados à qualidade do próprio artefato (justificativa da priorização das metas, inclusão de metas de UX e métricas verificáveis).
+
 A tabela a seguir apresenta a lista de verificação das Metas de Usabilidade. Vale ressaltar que alguns itens presentes na lista são reaproveitados de outras listas de verificação presentes na seção: [Verificações](/docs/category/verificações). A resposta da lista de verificação será preenchida com "Conforme", "Não Conforme", "Não Aplicável" e "Sugestão de Melhoria". 
 
 <p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Lista de Verificação Metas de Usabilidade</p>

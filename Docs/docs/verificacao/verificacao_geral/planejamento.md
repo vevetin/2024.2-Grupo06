@@ -10,6 +10,10 @@ O planejamento da verificação geral do projeto visa verificar a estruturação
 
 O objetivo deste documento é apresentar o planejamento da verificação geral do projeto, verificando se a estruturação do projeto está adequada com base em uma lista de verificação disponibilizada no plano de ensino da disciplina<sup>[1](../verificacao_geral/planejamento.md#referências-bibliográficas)</sup>.
 
+## Metodologia de Inspeção
+
+As verificações conduzidas ao longo deste projeto seguem a técnica de **inspeção por lista de verificação (*checklist*)**, fundamentada na Inspeção de Fagan (1976)<sup>[2](../verificacao_geral/planejamento.md#referências-bibliográficas)</sup> e nos critérios de qualidade de artefatos de IHC descritos em Barbosa et al. (2021)<sup>[3](../verificacao_geral/planejamento.md#referências-bibliográficas)</sup>. Cada entrega passa por três olhares complementares — verificação interna da equipe, verificação pelo monitor e verificação cruzada com o Grupo 07 —, registrando conformidade, evidências e observações para subsidiar correções.
+
 ## Lista de Verificação
 
 A lista de verificação é composta por 8 itens, que devem ser verificados para garantir a qualidade do projeto. A tabela a seguir apresenta os itens da lista de verificação, as respostas esperadas, a versão, data e hora da avaliação e observações.
@@ -30,7 +34,11 @@ A lista de verificação é composta por 8 itens, que devem ser verificados para
 
 ## Referências bibliográficas
 
-> 1. SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UNB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+> 1. SALES, André. Plano de Ensino da disciplina Interação Humano-Computador. Universidade de Brasília, Campus UnB Gama: Faculdade de Ciências e Tecnologias em Engenharia, 2024. Disponível em: https://aprender3.unb.br/pluginfile.php/2972625/mod_resource/content/56/Plano_de_Ensino%20FIHC%20022024%20Turma%2001%20v1.pdf. Acesso em: 25 out. 2024.
+
+> 2. FAGAN, Michael E. **Design and Code Inspections to Reduce Errors in Program Development**. IBM Systems Journal, v. 15, n. 3, pp. 182–211, 1976.
+
+> 3. BARBOSA, Simone Diniz Junqueira et al. **Interação Humano-Computador e Experiência do Usuário**. 1. ed. Rio de Janeiro: Autopublicação, 2021. ISBN 978-65-00-19677-1.
 
 ## Histórico de Versão
 ---

@@ -48,6 +48,16 @@ A combinação desses dois modelos resultou em uma estrutura abrangente, que inc
 
 ## Cenários Identificados
 
+Conforme Barbosa et al. (2021), cenários podem descrever tanto a **situação atual de problema (*as-is*)** — evidenciando dificuldades reais do portal existente — quanto uma **visão futura de design (*to-be*)** — propondo novos serviços ou fluxos aprimorados. A tabela abaixo registra a classificação e a rastreabilidade de cada cenário com o [Elenco de Personas](./personas.md) e a [Análise de Tarefas](./analiseTarefas.md):
+
+| Cenário | Tipo | Ator / Persona | Vínculo na Análise de Tarefas |
+|---|---|---|---|
+| **C01** — Agendamento de Consulta Médica | Design (*to-be*, funcionalidade proposta) | **Carmen Lúcia (Dona Lúcia)** — Persona primária | [Tarefa 02](./analiseTarefas.md#tarefa-02---agendar-consulta-médica-no-site-da-prefeitura) |
+| **C02** — Consulta e Download de Editais de Licitação | Problema (*as-is*) | **Leonardo Almeida** — Persona secundária | Evoluiu para [Tarefa 04 (NF-e)](./analiseTarefas.md#tarefa-04---consulta-e-envio-de-nota-fiscal-eletrônica-no-site-da-prefeitura) para a mesma persona empresarial |
+| **C03** — Reclamação sobre Coleta de Lixo (Ouvidoria) | Problema (*as-is*) | **João da Silva** — ator contextual do grupo *Cidadãos em Geral* (Perfil de Usuário) | [Tarefa 05](./analiseTarefas.md#tarefa-05---registro-de-manifestação-de-solicitação-via-canal-digital) |
+| **C04** — Utilização do e-SIC | Problema (*as-is*) | **João Ricardo** — Persona primária | [Tarefa 01](./analiseTarefas.md#tarefa-01---realizar-pedido-no-e-sic) |
+| **C05** — Busca por Licitações Desertas/Fracassadas | Problema (*as-is*) | **Antônio Freitas** — ator contextual do grupo *Profissionais do Setor Público* (Perfil de Usuário) | [Tarefa 03](./analiseTarefas.md#tarefa-03---acessar-informações-de-licitações-desertas-ou-fracassadas) |
+
 <Tabs>
   <TabItem value="C01" label="Cenário 01" default>
     <p style={{ textAlign: 'center', fontSize: '20px' }}><b>Tabela 2</b> - Agendamento de Consulta Médica para Dona Lúcia</p>
@@ -61,7 +71,7 @@ A combinação desses dois modelos resultou em uma estrutura abrangente, que inc
         | Episódios/Planejamento | 1. Dona Lúcia acessa o site da prefeitura no computador com o auxílio do neto;<br/>2. Navega para a seção de saúde e escolhe a opção de "Agendamento de Consultas";<br/>3. O site apresenta um formulário simples com uma seção para dados básicos e outra para a seleção de especialidade, horário, data e UBS disponível;<br/>4. Com a ajuda do neto, preenche o formulário e seleciona as opções desejadas;<br/>5. Após enviar as informações, o sistema exibe uma confirmação na tela e gera um comprovante de agendamento;<br/>6. Dona Lúcia (ou o neto) clica no botão "Baixar comprovante", escolhe o local para salvar o arquivo e confirma o download;  |
         | Ações | - Navegar até a seção correta do site;<br/>- Preencher os campos obrigatórios no formulário de agendamento;<br/>- Confirmar as informações e enviar os dados;<br/>- Baixar e salvar o comprovante de agendamento. |
         | Eventos | - A necessidade de uma consulta médica de rotina motiva o agendamento;<br/>- A conclusão do agendamento gera uma confirmação visual na tela e a opção de baixar o comprovante;<br/>- O comprovante é armazenado no dispositivo do usuário. |
-        | Restrições| - O sistema deve ser responsivo e acessível, permitindo ajustes de tamanho de fonte e alto contraste;<br/>- Dona Lúcia pode ter dificuldades em lidar com menus complexos ou termos técnicos no formulário. |
+        | Restrições| - Dona Lúcia possui baixa familiaridade com tecnologia e dificuldade com menus complexos, fontes pequenas e termos técnicos;<br/>- Depende da disponibilidade de um familiar (neto) ou de interface altamente legível e acessível para concluir a tarefa. |
         | Exceção | - Caso Dona Lúcia não tenha internet, o agendamento precisa ser feito via telefone ou presencialmente;<br/>- Informações incorretas no formulário podem levar à rejeição do agendamento;<br/>- Caso Dona Lúcia não consiga salvar o comprovante, pode ser necessário acessar a seção de histórico no site para recuperá-lo. |
         | Avaliação | Dona Lúcia sabe que o objetivo foi alcançado ao visualizar a confirmação do agendamento na tela e salvar o comprovante no dispositivo com sucesso. |
 
@@ -79,7 +89,7 @@ A combinação desses dois modelos resultou em uma estrutura abrangente, que inc
         | Episódios/Planejamento | 1. Leonardo abre o navegador e acessa o site da prefeitura;<br/>2. Ele procura pela seção de licitações e editais;<br/>3. Identifica os documentos relacionados a fornecimento de bens ou serviços para sua área.<br/>4. Utiliza dos filtros disponíveis para buscar o edital desejado<br/>5. Realiza o download dos arquivos selecionados para análise detalhada. <br/>  |
         | Ações | - Acessa o site oficial (https://www.novaiorque.ma.gov.br/);<br/>- Navega pelo menu principal até localizar "Licitações e Contratos";<br/>- Filtra os editais por data ou categoria. <br/>- Clica em um botão de download para salvar os arquivos em PDF no computador. |
         | Eventos | - Leonardo encontra uma lista de editais com descrições;<br/>- Leonardo encontra um edital relevante e consegue realizar o download;<br/>- O edital é armazenado no dispositivo de Leonardo.|
-        | Restrições| - O sistema deve ser responsivo e acessível, permitindo ajustes de tamanho de fonte e alto contraste;<br/>- A conexão com o site pode prejudicar o download do edital; <br/> Editais podem estar organizados de maneira confusa ou em formatos não compatíveis com os softwares que Leonardo utiliza.|
+        | Restrições| - Tempo limitado entre reuniões de trabalho;<br/>- Conexão de internet sujeita a instabilidade durante o download de PDFs extensos;<br/>- Editais organizados de maneira pouco intuitiva no portal atual. |
         | Exceção | -  O site pode estar fora do ar ou apresentar erro ao acessar a seção de licitações;<br/>- O edital pode não conter informações claras ou estar com links quebrados para download;<br/>|
         | Avaliação | Leonardo confirma o sucesso da interação ao verificar que os editais foram baixados corretamente e contêm informações claras sobre as condições e prazos da licitação. |
 
@@ -114,8 +124,8 @@ A combinação desses dois modelos resultou em uma estrutura abrangente, que inc
         | Ator(es)    | João Ricardo, 35 anos, Professor da rede municipal de ensino |
         | Episódios/Planejamento | 1. João Ricardo acessa o site da prefeitura municipal de Nova Iorque;<br/>2. Na página inicial, João Ricardo clica em "Mapa do Site" no canto superior direito;<br/>3. Inicialmente, ele não percebe nenhuma diferença no site, mas usa o scroll do mouse para descer a página e encontra todos os tópicos de itens que o site possui;<br/>4. Com auxílio do scroll do mouse, João desce até a seção "Cidadão / e-SIC" e clica em e-SIC;<br/>5. João é redirecionado para uma nova página explicando como o processo de atendimento é feito com base na Lei de Acesso à Informação;<br/>6. No canto superior direito dessa nova página, existe um botão cujo nome é "Pedido de Informação", sendo possível entrar com uma conta existente, cadastrar uma nova ou fazer um pedido anônimo. Com receio, João decide fazer um pedido anônimo;<br/>7. João é redirecionado para uma nova página que contém um formulário de preenchimento anônimo;<br/>8. Ele preenche os campos e faz um breve detalhamento da solicitação no formulário;<br/>9. Feito o preenchimento, João clica em "Cadastrar" para enviar o formulário.  |
         | Ações | - Navegar até a seção correta do site;<br/>- Preencher os campos no formulário de preenchimento anônimo;<br/>- Confirmar as informações e enviar os dados.<br/> |
-        | Eventos | - A necessidade de buscar transparência governamental. |
-        | Restrições| - O sistema deve ser responsivo e acessível, permitindo ajustes de tamanho de fonte e alto contraste. |
+        | Eventos | - João Ricardo recebe comunicado sobre mudanças nas políticas educacionais municipais e decide abrir pedido formal no e-SIC;<br/>- O sistema apresenta o formulário anônimo e confirma o envio do pedido após a submissão. |
+        | Restrições| - Experiência tecnológica básica de João Ricardo;<br/>- Necessidade de sigilo (pedido anônimo) e organização confusa dos links no portal atual. |
         | Exceção | - Perda de conexão com a rede do João Ricardo;<br/>- Servidor onde o site está hospedado não responder. |
         | Avaliação | O objetivo foi alcançado por João mas com algumas dificuldades relacionadas à organização dos componentes do site, deixando-o confuso em diversos momentos. |
 
@@ -132,7 +142,7 @@ A combinação desses dois modelos resultou em uma estrutura abrangente, que inc
         | Ator(es)    | Antônio Freitas, 28 anos, Funcionário da Secretaria Municipal de Educação |
         | Episódios/Planejamento | 1. Antônio acessa o site da prefeitura municipal de Nova Iorque;<br/>2. Na página inicial, passa o mouse sobre a seção "Licitações e Contratos" no menu de navegação carrossel;<br/>3. Procura na lista de opções o campo "Desertas ou Fracassadas";<br/>4. Antônio visualiza a página de licitações e com o mouse, seleciona o ano de 2023;<br/>5. Uma lista de licitações é exibida na página;<br/>6. Antônio aplica o filtro de modalidade e número do processo obtendo o resultado exato que buscava; <br/>7. Ao clicar no botão "Detalhar", Antônio é redirecionado para a página com os detalhes sobre a licitação;<br/>8. Ele identifica campos sem preenchimento ou com mensagens de erro do sistema;<br/>9. Antônio rola a visualização para baixo e encontra o botão escrito "PDF". Após clicar, ele é redirecionado para uma nova aba com o arquivo, conseguindo realizar o download corretamente.  |
         | Ações | - Navegar até a seção correta do site;<br/>- Filtrar os resultados pelos campos desejados;<br/>- Clicar no botão de Detalhar;<br/> - Navegar até o botão de PDF e baixar o arquivo; |
-        | Eventos | - Necessidade de informações acerca de uma licitação;<br/>- Busca pela licitação através de campos de filtro;<br/>- O arquivo desejado é baixado no formato PDF. |
+        | Eventos | - Solicitação interna da Secretaria de Educação para consultar processo licitatório de 2023;<br/>- Aplicação dos filtros exibe a licitação desejada e o clique em "PDF" abre o documento para download. |
         | Restrições| - Informações de busca fornecidas a Antônio estarem incorretas |
         | Exceção | - Perda de conexão com a internet. |
         | Avaliação | O objetivo foi alcançado ao realizar o download do arquivo com as informações necessárias. |

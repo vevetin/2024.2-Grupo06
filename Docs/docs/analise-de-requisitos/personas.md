@@ -14,9 +14,20 @@ Dessa forma, trabalhar com personas permite não apenas criar soluções mais pr
 
 ## Metodologia
 
-Com base no perfil dos usuários, foram elaborados os perfis das personas, resultando em um conjunto composto por quatro categorias: duas personas primárias, uma secundária e uma antipersona. Essa definição foi realizada em conformidade com o intervalo sugerido por Courage e Baxter, que recomendam um elenco de 3 a 12 personas distintas para garantir diversidade e representatividade no processo de design.
+Com base no [Perfil de Usuário](./perfilDeUsuario.md) (triangulação entre o questionário online com *n = 19* respondentes e os dados censitários do IBGE de Nova Iorque - MA), foram elaboradas quatro personas: duas **personas primárias**, uma **persona secundária** e uma **antipersona**. Essa definição está alinhada ao intervalo sugerido por Courage e Baxter (2005), que recomendam um elenco de 3 a 12 personas distintas, e aos critérios de Barbosa et al. (2021).
 
-Para fortalecer a identificação e facilitar a empatia da equipe de desenvolvimento com os usuários finais, cada persona foi representada visualmente por meio de imagens geradas na ferramenta [This Person Doesn't Exist.](https://thispersondoesnotexist.com/) Essa abordagem visual complementa a descrição comportamental das personas, promovendo uma conexão mais intuitiva e realista com os perfis definidos.
+### Rastreabilidade: Perfil de Usuário → Personas
+
+| Persona | Classificação | Grupo do Perfil de Usuário Representado | Origem dos Dados |
+|---|---|---|---|
+| **João Ricardo** (35 anos, professor municipal) | Primária | Cidadãos em Geral / Servidores Públicos (faixa ativa 30–45 anos, experiência básica) | IBGE (faixa 35–44 anos) + Questionário (42,1% familiaridade básica; busca por serviços e transparência) |
+| **Carmen Lúcia / Dona Lúcia** (68 anos, aposentada) | Primária | Cidadãos Idosos e Usuários com Demandas de Acessibilidade (60+ anos) | IBGE (população 60+) + Questionário (58,8% apontam baixa acessibilidade em sites municipais) |
+| **Leonardo Almeida** (60 anos, empresário varejista) | Secundária | Profissionais do Setor Privado (experiência intermediária, foco em licitações e tributos) | Análise documental (`gov.br` — segmento empresas) + Questionário (consulta de taxas/impostos) |
+| **Carlos Eduardo** (42 anos, investidor financeiro) | Antipersona | Fora do foco prioritário (não utiliza serviços municipais cotidianos no portal) | Delimitação de escopo conforme Cooper et al. (2007) |
+
+> **Nota de cobertura:** Embora a amostra do questionário tenha concentrado 57,9% de respondentes entre 18 e 24 anos, a equipe optou por priorizar personas que refletem os grupos de maior vulnerabilidade de usabilidade e dependência de serviços municipais na pirâmide demográfica de Nova Iorque (MA), utilizando o perfil jovem/conectado nos testes empíricos de usabilidade.
+
+Para fortalecer a identificação e facilitar a empatia da equipe de desenvolvimento com os usuários finais, cada persona foi representada visualmente por meio de imagens geradas na ferramenta [This Person Does Not Exist](https://thispersondoesnotexist.com/). Essa abordagem visual complementa a descrição comportamental das personas, promovendo uma conexão mais intuitiva e realista com os perfis definidos.
 
 Ao integrar essas representações no processo de design, as personas tornam-se elementos centrais na criação do sistema, direcionando o desenvolvimento das funcionalidades para atender às expectativas e necessidades reais do público-alvo. Dessa forma, contribuem significativamente para a construção de soluções mais eficazes e orientadas ao usuário.
 
@@ -110,6 +121,8 @@ Ao integrar essas representações no processo de design, as personas tornam-se 
 
 
 ## Referências Bibliográficas
+> \- BARBOSA, Simone Diniz Junqueira et al. **Interação Humano-Computador e Experiência do Usuário**. 1. ed. Rio de Janeiro: Autopublicação, 2021. Capítulo 8: Organização do Espaço de Problema (Personas). ISBN 978-65-00-19677-1.
+
 > \- COOPER, Alan; REIMANN, Robert; CRONIN, Dave. **About Face 3: The Essentials of Interaction Design**. 3. ed. Indianapolis: Wiley Publishing, 2007. p. 104.
 
 > \- COURAGE, Catherine; BAXTER, Kathy. **Understanding Your Users: A Practical Guide to User Requirements Methods, Tools, and Techniques**. San Francisco: Morgan Kaufmann, 2005.

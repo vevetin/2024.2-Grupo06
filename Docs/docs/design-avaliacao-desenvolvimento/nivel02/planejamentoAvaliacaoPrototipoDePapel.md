@@ -41,9 +41,9 @@ As perguntas a serem exploradas nesta avaliação foram adaptadas a partir da ta
 
 Para a avaliação do protótipo de papel, serão utilizados dois métodos principais: **entrevista semiestruturada** e **avaliação heurística**, cada um focando em aspectos específicos da avaliação.
 
-A entrevista semiestruturada será utilizada para avaliar o aspecto da apropriação da tecnologia. Esse método permitirá captar dados qualitativos importantes sobre a usabilidade, a compreensão do protótipo e as motivações para sua adoção ou rejeição.
+A entrevista semiestruturada (investigação com usuários) será utilizada para coletar percepções qualitativas sobre as alternativas de design, a clareza do fluxo e eventuais dificuldades encontradas ao interagir com as telas em papel.
 
-Já a avaliação heurística, por outro lado, será empregada para avaliar as alternativas de design e identificar problemas de interação e interface (problemas de IHC). Essa análise ajudará a identificar falhas de design que podem comprometer a eficiência, a satisfação e a experiência do usuário com o protótipo.
+Já a avaliação heurística (inspeção analítica conduzida pelos avaliadores sem usuários) será empregada de forma complementar para identificar violações de heurísticas de Nielsen e problemas de interação e interface (problemas de IHC) antes de avançar para o protótipo de alta fidelidade.
 
 A combinação desses dois métodos permitirá uma análise detalhada, com foco em diferentes aspectos da usabilidade e do design, fornecendo uma base sólida para melhorias no protótipo.
 

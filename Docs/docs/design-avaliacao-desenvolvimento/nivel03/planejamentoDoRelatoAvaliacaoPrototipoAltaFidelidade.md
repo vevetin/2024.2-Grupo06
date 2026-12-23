@@ -35,7 +35,7 @@ Com base nas respostas a essas questões, será possível validar a eficácia do
 
 ## Método da avaliação
 
-O método escolhido para a avaliação será a observação. Durante o processo, os participantes serão convidados a executar tarefas específicas, enquanto avaliadores acompanham atentamente, registrando dados detalhados sobre as percepções, experiências e desafios enfrentados pelos usuários.
+Em consonância com o [Planejamento da Avaliação](./planejamentoAvaliacaoPrototipoAltaFidelidade.md), a avaliação combina três métodos complementares descritos em Barbosa et al. (2021): **observação (teste de usabilidade)** com execução de tarefas medidas em tempo/sucesso/erros, **investigação (entrevista semiestruturada)** pós-teste e **inspeção (avaliação heurística)** conduzida pelos avaliadores sem participação de usuários.
 
 A metodologia utilizada para a coleta de dados será descrita de forma rigorosa no relatório final. Este documento destacará as bases teóricas que justificaram a escolha desse método, eventuais adaptações feitas em abordagens previamente estabelecidas e como a observação foi conduzida de acordo com o planejamento do projeto.
 
@@ -49,17 +49,18 @@ O relatório também incluirá as seguintes informações:
 * Lista de participantes presentes na avaliação.
 * Link para acessar o protótipo de alta fidelidade avaliado.
 
-Para a avaliação heurística, os protótipos serão avaliados com base nos princípios heurísticos de Nielsen, explicitados por Barbosa e Silva<sup>[4](./planejamentoDoRelatoAvaliacaoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>, que incluem os seguintes critérios:
+Para a avaliação heurística (método de inspeção), os protótipos serão avaliados com base nas **10 heurísticas de usabilidade de Nielsen**, explicitadas por Barbosa et al.<sup>[4](./planejamentoDoRelatoAvaliacaoPrototipoAltaFidelidade.md#referências-bibliográficas)</sup>:
 
-- Visibilidade do status do sistema
-- Correspondência entre o sistema e o mundo real
-- Controle do usuário e liberdade
-- Consistência e padronização
-- Reconhecimento em vez de memorização
-- Flexibilidade e eficiência de uso
-- Design estético e minimalista
-- Prevenção de erros
-- Ajuda e documentação
+1. Visibilidade do status do sistema
+2. Correspondência entre o sistema e o mundo real
+3. Controle do usuário e liberdade
+4. Consistência e padronização
+5. Prevenção de erros
+6. Reconhecimento em vez de memorização
+7. Flexibilidade e eficiência de uso
+8. Design estético e minimalista
+9. Ajudar os usuários a reconhecer, diagnosticar e recuperar-se de erros
+10. Ajuda e documentação
 
 Para eventuais violações, o avaliador especificará com uma imagem da parte do protótipo violado e explicará a violação por meio do formulário abaixo:
 

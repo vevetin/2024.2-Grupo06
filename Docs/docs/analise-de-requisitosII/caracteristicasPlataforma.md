@@ -6,41 +6,46 @@ sidebar_position: 4
 
 ## Introdução
 
-Analisar as características da plataforma é uma etapa crucial na fase de análise de requisitos, tendo como base o ciclo de vida de Mayhew, permitindo compreender melhor os comportamentos da aplicação e definir possíveis melhorias.
+Na Engenharia de Usabilidade de Mayhew (Barbosa et al., 2021), o levantamento das **características da plataforma** — suas capacidades e restrições técnicas, ambientais e regulatórias — é uma atividade essencial da fase de Análise de Requisitos. Compreender em quais dispositivos, navegadores, condições de conectividade e marcos legais o sistema opera permite projetar interfaces viáveis, responsivas e acessíveis para a realidade dos cidadãos de Nova Iorque (MA).
 
 ## Metodologia
 
-Usando a técnica de inspeção, foi possível fazer uma análise crítica da interface da plataforma. Na inspeção, os avaliadores se colocam no lugar dos usuários com perfis específicos, levando em consideração seus conhecimentos e experiências prévias em atividades semelhantes. Este método não envolve diretamente os usuários, mas simula experiências de usuário, com base nos perfis que utilizam a plataforma, para prever e resolver problemas de usabilidade antes que afetem os usuários reais.
+O levantamento combinou **inspeção técnica do portal atual** (`novaiorque.ma.gov.br`), análise dos dados de dispositivos coletados no [Perfil de Usuário](../analise-de-requisitos/perfilDeUsuario.md) e consulta às diretrizes obrigatórias para portais públicos brasileiros (eMAG, WCAG 2.1, Lei de Acesso à Informação e LGPD).
 
-## Características da Plataforma
-A plataforma é um site da prefeitura que tem o intuito de oferecer acesso a alguns serviços por meio de uma interface digital que centraliza informações e funcionalidades voltadas ao cidadão. Entre os serviços disponíveis, destacam-se: o registro de manifestações na ouvidoria, acesso a informações públicas, consulta de serviços administrativos, consulta de licitações e solicitação de documentos, como certidões e declarações.
+## Capacidades da Plataforma
 
-## Requisitos do sistema
-Os requisitos do sistema são aspectos fundamentais para garantir que a plataforma funcione conforme esperado e atenda às necessidades do usuário final. O sistema analisado requer:
+- **Natureza e arquitetura:** portal web institucional público acessível via protocolo HTTPS em navegadores modernos (Chrome, Firefox, Safari e Edge) sem necessidade de instalação de aplicativos nativos.
+- **Serviços e integrações disponíveis:** centraliza acesso a notícias municipais, Portal da Transparência, e-SIC (Sistema Eletrônico do Serviço de Informação ao Cidadão), Licitações e Contratos, Diário Oficial, Ouvidoria Digital e serviços ao cidadão/empresas (como emissão de NF-e e certidões via portais integrados).
+- **Alcance multiplataforma potencial:** por ser baseado em padrões web (HTML5, CSS3 e JavaScript), suporta em princípio desktops, notebooks, tablets e smartphones, além de tecnologias assistivas (leitores de tela como NVDA, VoiceOver e TalkBack) quando implementado com semântica adequada.
 
-- Um navegador atualizado com suporte para HTML5 e CSS3;
-- Conexão estável à internet;
-- Interface responsiva para garantir o acesso por dispositivos móveis e desktop;
-- Mecanismos de acessibilidade, como leitores de tela compatíveis e opções de contraste para usuários com deficiências visuais;
-- Integração segura para preenchimento de dados pessoais.
+## Restrições Técnicas, Ambientais e Legais
 
-## Limites da Plataforma
-A plataforma apresenta algumas limitações que podem impactar a experiência do usuário:
+| Dimensão | Restrições e Requisitos Decorrentes para o Projeto |
+|---|---|
+| **Dispositivos e Telas** | No [Perfil de Usuário](../analise-de-requisitos/perfilDeUsuario.md), **82,4%** dos respondentes acessam sites municipais pelo **celular**. A interface precisa ser responsiva (*mobile-first*), com alvos de toque adequados (≥ 44×44 px) e sem rolagem horizontal. |
+| **Conectividade Local** | Município de pequeno porte no interior do Maranhão, sujeito a conexões móveis 3G/4G instáveis (ponto inclusive relatado por participante no Nível 1). Páginas devem priorizar carregamento leve, imagens otimizadas e feedbacks claros durante envios/downloads. |
+| **Navegadores e Desempenho** | Compatibilidade com navegadores móveis e desktop atualizados, sem dependência de plugins proprietários ou scripts pesados que travem aparelhos de entrada. |
+| **Acessibilidade Legal (eMAG / WCAG 2.1)** | Como portal governamental, deve observar o **eMAG** e a **WCAG 2.1 (nível AA)**: contraste ≥ 4,5:1, `<label>` visível em formulários, navegação por teclado, barra de alto contraste/ajuste de fonte e suporte a VLibras. |
+| **Transparência e Privacidade (LAI / LGPD)** | Conformidade com a **Lei nº 12.527/2011 (LAI)** para transparência ativa e pedidos no e-SIC (incluindo pedidos anônimos) e com a **LGPD (Lei nº 13.709/2018)** no tratamento seguro de dados pessoais em formulários. |
 
-- A interface depende fortemente de elementos visuais, como ícones e carrosséis, que podem dificultar a navegação para usuários menos experientes ou com baixa conectividade;
-- A ausência de validação em tempo real nos formulários pode resultar em erros no preenchimento e atrasos na submissão;
-- Algumas seções não funcionam e não respondem quando acessadas;
-- Existem páginas que retornam erro 404 (not found);
-- Não há orientação clara para usuários em caso de dúvidas;
-- Não existe um sistema de notificações;
-- A experiência do usuário é afetada em dispositivos móveis.
+## Limitações Observadas na Implementação Atual do Portal
 
+Durante a inspeção da versão vigente do portal, identificaram-se falhas concretas que restringem o aproveitamento das capacidades da plataforma web:
 
-## Bibliografia
+- Dependência excessiva de um **carrossel visual** na página inicial, ocultando serviços essenciais e prejudicando usuários menos experientes e telas pequenas;
+- **Funcionalidades quebradas**, incluindo barra de busca inoperante na home e links que retornam **erro 404** (como *"Fale Conosco"*);
+- Ausência de validação em tempo real, de orientação contextual de preenchimento e de sistema consistente de notificações/acompanhamento;
+- Falta de adaptação responsiva adequada em dispositivos móveis e ausência de evidências de conformidade plena com eMAG/WCAG.
 
-> \- BARBOSA, Simone, et al. Interação Humano-Computador. 1. ed. Rio de Janeiro: Elsevier, p.316, 2010.
+## Referências Bibliográficas
 
-> \- BRASIL. Prefeitura Municipal de Nova Iorque. Prefeitura Municipal de Nova Iorque. Disponível em: https://www.novaiorque.ma.gov.br/. Acesso em: 03 dez. 2024.
+> 1. BARBOSA, Simone Diniz Junqueira et al. **Interação Humano-Computador e Experiência do Usuário**. 1. ed. Rio de Janeiro: Autopublicação, 2021. Capítulo 6 (Engenharia de Usabilidade de Mayhew) e Capítulo 8 (Organização do Espaço de Problema). ISBN 978-65-00-19677-1.
+
+> 2. BRASIL. Prefeitura Municipal de Nova Iorque (MA). Portal Oficial da Prefeitura Municipal de Nova Iorque. Disponível em: https://www.novaiorque.ma.gov.br/. Acesso em: 03 dez. 2024.
+
+> 3. BRASIL. Ministério da Gestão e da Inovação em Serviços Públicos. **eMAG — Modelo de Acessibilidade em Governo Eletrônico**. Disponível em: https://emag.governoeletronico.gov.br/. Acesso em: 03 dez. 2024.
+
+> 4. BRASIL. **Lei nº 12.527, de 18 de novembro de 2011** (Lei de Acesso à Informação — LAI). Brasília, DF: Presidência da República, 2011.
 
 ## Histórico de Versão
 
@@ -48,3 +53,4 @@ A plataforma apresenta algumas limitações que podem impactar a experiência do
 |:---:|:---:|---|---|:---:|---|
 | 1.0 | 01/12/2024 | [Paulo Henrique](https://github.com/paulomh) | Criação do documento | 01/12/2024 | [Necivaldo Amaral](https://github.com/junioramaral22) |
 | 1.1 | 03/12/2024 | [Pedro Luiz](https://github.com/pedroluizfo) | Adicionando as seções de características, requisitos e limites | 03/12/2024 | [Necivaldo Amaral](https://github.com/junioramaral22) |
+| 1.2 | 23/12/2026 | [Weverton Rodrigues](https://github.com/vevetin) | Aprofundamento conforme Mayhew (capacidades vs. restrições técnicas/ambientais/legais: mobile 82,4%, conectividade, eMAG/WCAG, LAI e LGPD) e correção de referências | 23/12/2026 | [Weverton Rodrigues](https://github.com/vevetin) |

@@ -10,6 +10,8 @@ O presente documento tem como objetivo apresentar o planejamento da verificaçã
 
 ## Lista de Verificação
 
+> **Nota metodológica:** A checklist abaixo, elaborada durante a Etapa 08, formula itens direcionados à qualidade do *portal/plataforma* em si (objetivos, navegação, prevenção de erros e feedback). Em revisões futuras da verificação documental, recomenda-se complementar os itens com critérios sobre a *especificação do artefato* (cobertura de capacidades, restrições de dispositivo/conectividade e normas legais segundo Mayhew).
+
 A tabela a seguir apresenta a lista de verificação das Características da Plataforma. Vale ressaltar que alguns itens presentes na lista são reaproveitados de outras listas de verificação presentes na seção: [Verificações](/docs/category/verificações). A resposta da lista de verificação será preenchida com "Conforme", "Não Conforme", "Não Aplicável" e "Sugestão de Melhoria". 
 
 <p style={{ textAlign: 'center', fontSize: '18px' }}><b>Tabela 1</b> - Lista de Verificação Características da Plataforma</p>
