@@ -4,165 +4,320 @@ sidebar_position: 3
 
 # Guia de Estilo
 
+<ResumoExecutivo title="Resumo Executivo — Mini Design System (WCAG 2.1 AA · Gov.br)" meta="Requisitos II · Versão 2.0 Vigente">
+
+Este documento consolida as diretrizes vigentes de layout, tipografia, iconografia, cores, interação e vocabulário para o portal da **Prefeitura Municipal de Nova Iorque (MA)** (`novaiorque.ma.gov.br`). Estruturado conforme **Barbosa et al. (2021)** e **Mayhew**, o guia opera como um **mini Design System auditado em WCAG 2.1 AA/AAA**, alinhado ao **Padrão Digital de Governo (Gov.br DS)**, ao **eMAG** e à realidade **mobile-first** do público (82,4% de acesso via celular).
+
+</ResumoExecutivo>
+
 ## Introdução
 
-### Objetivo do guia de estilo
+Seguindo a estrutura proposta por **Barbosa et al. (2021)**<sup>[1](guiaDeEstilo.md#referências-bibliográficas)</sup>, este Guia de Estilo centraliza as decisões de projeto de interface e interação para assegurar consistência, acessibilidade e previsibilidade em todo o ciclo de vida do portal.
 
-O Guia de Estilo tem como objetivo assegurar a consistência, a qualidade e a usabilidade no design. Ele serve como um documento centralizado, reunindo as principais decisões de design, diretrizes e recomendações que orientam a criação e o desenvolvimento da interface. Este guia proporciona uma base para todos os membros da equipe de design e desenvolvimento, garantindo que as decisões tomadas sejam implementadas de forma coerente e eficaz ao longo do ciclo de vida do projeto.
-
-### Organização e conteúdo do guia de estilo
-
-O guia está estruturado para ser uma ferramenta prática e acessível, a qual pode ser consultada a qualquer momento durante o desenvolvimento e também para futuras atualizações ou melhorias no sistema. Seu conteúdo inclui diretrizes sobre layout, tipografia, cores, símbolos, interação, vocabulário e muito mais, fornecendo os fundamentos necessários para criar uma experiência de usuário intuitiva, eficiente e agradável.
-
-### Público-alvo do guia de estilo
-
-O público-alvo deste guia inclui os membros da equipe de design, desenvolvedores, gerentes de projeto e qualquer outro profissional envolvido no processo de criação e manutenção do site. Ao seguir as recomendações deste guia, o time de desenvolvimento estará apto a entregar um produto consistente, que atenda às necessidades dos usuários e que seja fácil de manter e expandir.
-
-### Como utilizar o guia
-
-Este guia deve ser consultado continuamente durante o desenvolvimento do site e utilizado como referência nas fases de design, implementação e manutenção. As diretrizes e recomendações podem ser aplicadas de maneira flexível, ajustando-se conforme as necessidades específicas do projeto, mas sempre mantendo a coerência com os princípios estabelecidos.
-
-### Manutenção do guia
-
-A manutenção do guia de estilo deve ser uma prática contínua. O documento precisa ser atualizado sempre que novas diretrizes ou alterações no design forem feitas, garantindo que todos os membros da equipe tenham acesso à versão mais atualizada. Isso assegura que futuras melhorias ou ajustes no site sigam as mesmas diretrizes, mantendo a consistência e qualidade ao longo do tempo.
+| Dimensão de Governança | Definição |
+|---|---|
+| **Objetivo** | Assegurar consistência visual, clareza comunicativa, acessibilidade (WCAG 2.1 AA / eMAG) e facilidade de manutenção no portal municipal. |
+| **Escopo do Projeto** | **Produto específico (Web responsivo — Mobile, Tablet e Desktop)** para o portal `novaiorque.ma.gov.br`, herdando fundamentos do padrão governamental brasileiro (**Gov.br DS**). |
+| **Público-Alvo do Guia** | Equipe de design (UX/UI), desenvolvedores front-end/back-end, gestores municipais de conteúdo e equipe de suporte/manutenção. |
+| **Organização do Conteúdo** | Resultados de análise de uso → Elementos de interface (grid, tipografia, ícones, cores) → Elementos de interação e ação → Vocabulário e padrões de tela → Registro histórico (v1.0). |
+| **Como Utilizar e Manter** | Consultar como referência normativa em toda nova tela, componente ou ajuste; atualizar o guia e sua tabela de versionamento sempre que padrões forem incluídos ou revisados. |
 
 ## Resultados de Análise
 
-A análise do site da Prefeitura Municipal de Nova Iorque revelou aspectos importantes sobre o ambiente de uso e os [perfis de seus usuários](../analise-de-requisitos/perfilDeUsuario.md). Embora o site seja acessível a partir de diferentes dispositivos, como celulares e tablets, esta análise focou na interação por computadores, considerando que muitos usuários realizam tarefas mais detalhadas e formais, como consultas a informações públicas, pagamento de impostos e agendamento de serviços, nesse tipo de dispositivo.
+O levantamento do [perfil de usuários](../analise-de-requisitos/perfilDeUsuario.md) e do contexto de uso da Prefeitura Municipal de Nova Iorque (MA) fundamenta diretamente as regras técnicas deste guia:
 
-O público é composto por cidadãos em geral, movimentos sociais, profissionais de setores públicos e privados, além de pessoas com necessidades especiais. A diversidade desse público exige uma interface que combine clareza na navegação com simplicidade no design, garantindo que as diferentes necessidades sejam atendidas de maneira eficaz.
-
-Os acessos ao site ocorrem, predominantemente, em ambientes domiciliares ou profissionais, onde a confiabilidade e a funcionalidade são essenciais para a realização de tarefas específicas. Apesar de o site apresentar elementos que buscam facilitar a interação do usuário, a análise indicou que há oportunidades de melhoria, especialmente em aspectos de acessibilidade e usabilidade, com foco nos usuários que possuem pouca familiaridade tecnológica ou necessidades especiais.
+- **Acesso prioritariamente móvel (82,4%):** exige layout *mobile-first* (grid 4/8/12 colunas), alvos de toque mínimos de `44×44 px` e formulários em coluna única no celular.
+- **Diversidade de escolaridade e faixa etária (incluindo idosos, como a persona Carmen Lúcia, 68 anos):** impõe corpo de texto mínimo de `16 px`, linguagem cidadã livre de jargões burocráticos, ícones sólidos (*Filled*) sempre acompanhados de rótulo textual e navegação de retorno explícita.
+- **Acessibilidade e tecnologia assistiva (58,8% avaliam portais municipais como pouco acessíveis):** exige contraste auditado ≥ 4,5:1 (AA/AAA), foco visível por teclado (`#FFCD07`), modo de Alto Contraste (eMAG) e redundância de forma nos estados semânticos.
 
 ## Elementos de Interface
 
-### Disposição espacial e grid
-<!-- Definir a estrutura de layout e a utilização de grids para garantir que o design seja organizado e responsivo. --> 
-<p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 1</b> - Grid e layout do site</p>
+### Disposição espacial e grid (Responsivo 12 / 8 / 4)
 
-![layout e grid](../analise-de-requisitosII/assets/grid.png)
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Rodrigo Wendrel](https://github.com/rodwendrel) | Fonte: Figma, 2024</p>
+Alinhado ao [Padrão Digital de Governo — Grid](https://www.gov.br/ds/fundamentos-visuais/grid), o layout adota um sistema de grid responsivo em três faixas, garantindo leitura confortável em smartphones e tabelas densas no desktop:
 
-**Configurações do Grid:** 
+<ResponsiveGridSpec />
 
-- 8 colunas<br/>
-- 24 px gutter (espaçamento entre colunas)<br/>
-- 40 px margins (margem extra)<br/>
+| Breakpoint | Largura da Tela | Colunas | Gutter | Margem Lateral | Uso Prioritário |
+|---|---|---:|---:|---:|---|
+| **Mobile** *(padrão base — 82,4%)* | `< 640px` | 4 | `16px` | `16px` | Fluxos rápidos de cidadãos, consultas e formulários em coluna única |
+| **Tablet** | `640px – 1023px` | 8 | `16px` | `24px` | Listagens, filtros em gaveta lateral e formulários em 2 colunas |
+| **Desktop** | `≥ 1024px` | 12 | `24px` | `40px` | Tabelas de transparência, editais de licitação e gestão de NF-e |
 
-Tratando-se de um portal .gov ele deve seguir diretivas e estilos de design definidos no Padrão Digital do Governo Disponível em: https://www.gov.br/ds/fundamentos-visuais/grid.
+### Tipografia e escala acessível
 
-<!-- Descrever o uso de janelas ou painéis, como elas devem ser estruturadas e quando devem ser usadas. --> 
- 
-### Tipografia
+Para assegurar legibilidade superior em serviços públicos — especialmente em telas móveis e para leitores idosos —, adota-se a família neo-grotesca humanista **`IBM Plex Sans`** (fallback `system-ui, -apple-system, Segoe UI, Roboto, sans-serif`) combinada à monoespaçada **`IBM Plex Mono`** exclusivamente para protocolos, CNPJs, códigos e valores tabulares (`tabular-nums`).
 
-A tipografia utilizada no site da Prefeitura Municipal de Nova Iorque segue uma lógica de fallbacks, priorizando fontes nativas dos sistemas operacionais dos usuários. Isso assegura que o design mantenha a legibilidade e a consistência, independentemente do dispositivo utilizado.
+| Papel Tipográfico | Tamanho (Desktop / Mobile) | Peso | Line-Height | Tracking | Uso |
+|---|---|---|---|---|---|
+| **H1 — Título de Página** | `2.25rem` (36px) / `1.75rem` (28px) | `700` | `1.15` | `-0.025em` | Título principal da página/serviço |
+| **H2 — Seção** | `1.4rem` (22px) / `1.25rem` (20px) | `600` | `1.25` | `-0.015em` | Divisão de blocos de conteúdo |
+| **H3 — Subseção** | `1.125rem` (18px) | `600` | `1.35` | `-0.01em` | Agrupamentos em formulários e relatórios |
+| **Corpo (Body)** | `1rem` (**16px mínimo**) | `400` | `1.6` | `0` | Texto corrido (nunca usar peso `Light` abaixo de 16px) |
+| **Rótulo / Label** | `0.875rem` (14px) | `600` | `1.4` | `0` | Rótulos `<label>` visíveis acima de todos os inputs |
+| **Dados / Protocolos** | `0.875rem` (14px) `IBM Plex Mono` | `500` | `1.4` | `0` | Números de protocolo, processos, datas e métricas |
 
-**Fonte principal:** `system-ui`  
-Representa a fonte padrão do sistema operacional do usuário, garantindo alta compatibilidade e desempenho. Quando não disponível, a fonte de fallback segue uma lista que cobre a maioria dos sistemas operacionais, garantindo a continuidade da experiência de leitura.
+### Símbolos não tipográficos (Iconografia · Padrão Gov.br DS & Gestalt)
 
-**Fontes de Fallback:** 
-Caso a fonte principal não esteja disponível, o sistema recorrerá às fontes seguintes, que são amplamente suportadas em diferentes dispositivos: `-apple-system`, `Segoe UI`, `Roboto`, `Helvetica Neue`, `Arial` e `sans-serif`.
+Seguindo a convergência dos principais sistemas governamentais e as evidências empíricas de usabilidade em IHC, este guia adota **ícones *Filled* (sólidos) geométricos em grade `24×24 px`** como família canônica única:
 
-A seguir, apresentamos os estilos tipográficos utilizados no site, com exemplos de cada tipo de texto, incluindo seu tamanho e peso.
+| Referência Governamental / IHC | Estilo Padrão | Justificativa Aplicada ao Portal de Nova Iorque (MA) |
+|---|---|---|
+| **Gov.br DS (Brasil)** | **Filled (Font Awesome Solid)** | Silhuetas sólidas mantêm reconhecimento rápido em telas móveis de baixa densidade e para cidadãos com baixa visão. |
+| **USWDS (EUA)** | **Filled (Material Filled 24px)** | Maior massa óptica e contraste figura-fundo sem depender de traços finos sujeitos a serrilhamento. |
+| **GOV.UK (Reino Unido)** | **Tipografia primeiro + Filled mínimos** | Evita ícones decorativos; restringe símbolos a navegação essencial, busca e alertas de alta pregnância. |
+| **Regra de Consistência (Gestalt)** | **Família única (nunca misturar)** | É proibido combinar *Filled* e *Outline* aleatoriamente no mesmo menu. Caso se adote variação de estado em componentes futuros, usar regra binária explícita (*Outline `2px`* inativo → *Filled* ativo). |
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 2</b> - Estilos Tipográficos</p>
-<center>
-    ![tipografia](../analise-de-requisitosII/assets/tipografia.jfif)
-</center>
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin) | Fonte: Figma, 2024</p>
+#### Catálogo canônico de 16 ícones (SVG `24×24 px` · `currentColor`)
 
-### Símbolos não tipográficos
+Todos os símbolos são construídos em grade `24×24 px` com área segura de `20×20 px` (`2 px` de respiro), preenchimento sólido via `currentColor` e cortes internos vazados (`evenodd`), garantindo adaptação automática ao **Modo Claro**, **Modo Escuro** e **Alto Contraste (eMAG)**:
 
-Os símbolos não tipográficos, como ícones e gráficos, são essenciais para guiar os usuários, destacar informações e indicar ações no site. No entanto, a escolha atual dos ícones no site da Prefeitura de Nova Iorque apresenta limitações, prejudicando a clareza e a usabilidade.
+<IconCatalog />
 
-A seguir, são apresentados os ícones atualmente utilizados no site:
+> **Regras normativas de escopo iconográfico:**
+> 1. **Barra de Acessibilidade (eMAG):** os símbolos de **VLibras**, **Alto Contraste** e **Tamanho de Fonte (`A+`/`A-`)** não devem ser redesenhados — utilizar sempre os símbolos oficiais do Gov.br / VLibras.
+> 2. **Downloads de arquivos:** utilizar um único ícone sólido `ic-download` acompanhado de badge textual legível (`PDF`, `CSV`, `JSON`) e tamanho do arquivo, eliminando microtextos dentro do pictograma.
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 3</b> - Ícones Atuais do Site da Prefeitura de Nova Iorque</p>
-    <center>
-        ![icones-atuais](../analise-de-requisitosII/assets/icones-atuais.jfif)
-    </center>
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin) | Fonte: Figma, 2024</p>
+#### Aplicação explícita dos Princípios de Gestalt e Acessibilidade (WCAG 2.1 / eMAG)
 
-Para melhorar a experiência do usuário, propomos a adoção de ícones revisados, baseados nos Princípios de Gestalt, conforme descrito por Simone Barbosa (2010)<sup>[1](guiaDeEstilo.md#referências-bibliográficas)</sup>. Os ícones revisados seguem, principalmente, os princípios de simetria, similaridade e fecho, promovendo maior padronização e clareza.
+| Princípio / Critério | Regra Obrigatória no Portal |
+|---|---|
+| **Similaridade (Gestalt)** | Todos os 16 ícones compartilham peso visual (*Filled*), grade `24×24 px`, raios de canto compatíveis (`1,5–3 px`) e família de cor `currentColor`. |
+| **Pregnância / Boa Forma (Gestalt)** | Cada pictograma representa um único conceito por silhueta geométrica limpa, sem microtextos embutidos e sem metáforas datadas. |
+| **Proximidade (Gestalt)** | Em serviços públicos, **ícone nunca substitui o rótulo textual** (exceto busca/fechar amplamente convencionados). Manter `gap: 8px` entre ícone e texto dentro do mesmo bloco clicável. |
+| **Figura-Fundo & Redundância (WCAG 1.4.1 / 1.4.11)** | Contraste mínimo de **3:1** para gráficos de interface (atingindo **7,33:1 AAA** com `#1351B4` sobre branco). Os 4 ícones de status combinam cor semântica + **geometria distinta** (círculo, triângulo, octógono e "i"). |
+| **Escala, Alvo de Toque e Leitores de Tela** | Tamanhos permitidos: `16 px` (inline/badges), `20 px` (botões/menus) e `24 px` (cards de serviço). Área clicável mínima de **`44×44 px`**. Usar `aria-hidden="true"` quando houver rótulo visível ao lado, ou `aria-label` obrigatório quando o botão contiver apenas ícone. |
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 4</b> - Proposta de Ícones para o Site da Prefeitura de Nova Iorque</p>
-    <center>
-        ![proposta](../analise-de-requisitosII/assets/proposta.jfif)
-    </center>
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin) | Fonte: Figma, 2024</p>
+### Sistema de cores em 2 camadas (Padrão Gov.br DS · WCAG 2.1 AA/AAA)
 
-A aplicação desses princípios garantirá uma interface mais intuitiva, consistente e alinhada às boas práticas de design visual.
+Seguindo a arquitetura oficial do **Gov.br DS** e do **GOV.UK**, o sistema cromático separa **fundamentos** (Camada 1) de **papéis funcionais na interface** (Camada 2), eliminando cores decorativas sem função e garantindo contraste auditado em todos os modos de exibição.
 
-### Cores
+#### Camada 1.1 — Marca (Azul Institucional Gov.br)
 
-As cores utilizadas no design do site da Prefeitura Municipal de Nova Iorque foram escolhidas com base na harmonia e acessibilidade. A paleta de cores inclui tons principais, neutros e de status, visando garantir contraste e legibilidade em diversos dispositivos e contextos.
+Ancorada no azul-marinho do brasão de Nova Iorque (MA), calibrada para a família *Blue Warm Vivid* do Gov.br DS para assegurar leitura confortável sem saturação excessiva:
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 5</b> - Cores Utilizadas no Design do Site</p>
-    <center>
-        ![Paleta de cores](../analise-de-requisitosII/assets/cores.jfif)
-    </center>
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin) | Fonte: Figma, 2024</p>
+<ColorPalette tokens={[
+  { name: 'Blue-10 (Tint Suave)', token: '--gov-blue-10', hex: '#D4E5FF', textColor: '#0C326F', contrast: '9,67:1 AAA', usage: 'Item ativo na navegação, destaques suaves e fundo informativo.' },
+  { name: 'Blue-60 (Interativo Claro)', token: '--gov-blue-60', hex: '#2670E8', textColor: '#FFFFFF', contrast: '4,60:1 AA', usage: 'Ações secundárias de destaque e realce sobre superfícies claras.' },
+  { name: 'Blue-70 (Primária Oficial)', token: '--gov-blue-70', hex: '#1351B4', textColor: '#FFFFFF', contrast: '7,33:1 AAA', usage: 'Cor âncora da marca: botões primários (CTA), links e indicadores.' },
+  { name: 'Blue-80 (Escuro / Hover)', token: '--gov-blue-80', hex: '#0C326F', textColor: '#FFFFFF', contrast: '12,34:1 AAA', usage: 'Estado hover/active de CTAs, cabeçalhos institucionais e texto sobre Blue-10.' }
+]} />
 
+#### Camada 1.2 — Escala Neutra (6 Degraus Funcionais)
 
-## Elementos de Interação
+Seis degraus sem redundância, cada um com papel único de fundo, superfície, filete ou tipografia:
 
-<p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 6</b> - Botões e Caixas de Texto Utilizados no Design do Site</p>
-    <center>
-        ![Botões e caixas de texto](../analise-de-requisitosII/assets/botoes-e-caixas-de-texto.jfif)
-    </center>
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Rodrigo Wendrel](https://github.com/rodwendrel) | Fonte: Figma, 2024</p>
+<NeutralRamp steps={[
+  { step: '0', token: '--gov-neutral-0', name: 'Branco', hex: '#FFFFFF', textColor: '#1B1B1B', usage: 'Fundo principal de leitura' },
+  { step: '50', token: '--gov-neutral-50', name: 'Superfície', hex: '#F8F8F8', textColor: '#1B1B1B', usage: 'Cabeçalhos de tabela e resumos' },
+  { step: '100', token: '--gov-neutral-100', name: 'Elevada', hex: '#EDEDED', textColor: '#1B1B1B', usage: 'Hover neutro e painéis secundários' },
+  { step: '300', token: '--gov-neutral-300', name: 'Filete', hex: '#CCCCCC', textColor: '#1B1B1B', usage: 'Bordas 1px e divisórias de grid' },
+  { step: '700', token: '--gov-neutral-700', name: 'Secundária', hex: '#555555', textColor: '#FFFFFF', usage: 'Legendas e metadados (7,46:1 AAA)' },
+  { step: '900', token: '--gov-neutral-900', name: 'Tinta', hex: '#1B1B1B', textColor: '#FFFFFF', usage: 'Títulos e corpo (17,22:1 AAA)' }
+]} />
 
-## Exemplo de uso de Cores
-<p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 7</b> - Uso de cores dentro do site</p>
-    <center>
-        ![Uso de cores](../analise-de-requisitosII/assets/uso-de-cores.svg)
-    </center>
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Rodrigo Wendrel](https://github.com/rodwendrel) | Fonte: Figma, 2024</p>
+#### Camada 1.3 — Feedback e Status (Pares Base + Container)
+
+Cada estado semântico define um par **Base** (ícones, bordas e badges sólidos) e **Container** (alertas e banners de leitura longa), reservando o **Amarelo vivo `#FFCD07` com tinta escura** exclusivamente para *Aviso/Alerta* e destaque de foco por teclado:
+
+<StatusPalette statuses={[
+  {
+    name: 'Sucesso (Success)',
+    baseHex: '#168821',
+    baseInk: '#FFFFFF',
+    baseContrast: '4,59:1 AA',
+    containerHex: '#E3F5E1',
+    containerInk: '#0E5A15',
+    containerContrast: '7,39:1 AAA',
+    usage: 'Confirmações de envio, protocolos gerados no e-SIC/NF-e e itens Conformes.',
+  },
+  {
+    name: 'Aviso / Alerta (Warning) & Foco',
+    baseHex: '#FFCD07',
+    baseInk: '#1B1B1B',
+    baseContrast: '11,47:1 AAA',
+    containerHex: '#FFF5C2',
+    containerInk: '#332700',
+    containerContrast: '13,34:1 AAA',
+    usage: 'Reservado exclusivamente para alertas, pendências, prazos e anel de foco por teclado (:focus-visible).',
+  },
+  {
+    name: 'Erro / Perigo (Danger)',
+    baseHex: '#C91F0B',
+    baseInk: '#FFFFFF',
+    baseContrast: '5,70:1 AA',
+    containerHex: '#FDECEB',
+    containerInk: '#8C1305',
+    containerContrast: '8,31:1 AAA',
+    usage: 'Validação de formulário, ações destrutivas, erro 404 e itens Não Conformes.',
+  },
+  {
+    name: 'Informação (Info)',
+    baseHex: '#155BCB',
+    baseInk: '#FFFFFF',
+    baseContrast: '6,19:1 AA',
+    containerHex: '#D4E5FF',
+    containerInk: '#0C326F',
+    containerContrast: '9,67:1 AAA',
+    usage: 'Avisos institucionais neutros, dicas contextuais de preenchimento e notas técnicas.',
+  }
+]} />
+
+#### Camada 2 — Tokens Semânticos (Claro, Escuro e Alto Contraste eMAG)
+
+Os componentes consomem exclusivamente tokens semânticos, viabilizando alternância imediata entre **Modo Claro**, **Modo Escuro** e **Alto Contraste (eMAG)**:
+
+| Token Semântico | Modo Claro | Modo Escuro | Alto Contraste (eMAG) | Papel na Interface |
+|---|---|---|---|---|
+| `--color-bg` | `#FFFFFF` | `#0E141B` | `#000000` | Fundo principal da página |
+| `--color-surface` | `#F8F8F8` | `#151E29` | `#000000` *(borda `#FFFFFF`)* | Cards, tabelas e painéis |
+| `--color-text-primary` | `#1B1B1B` *(17,2:1)* | `#F0F4F8` *(16,8:1)* | `#FFFFFF` *(21,0:1)* | Títulos, corpo e `<label>` |
+| `--color-text-secondary` | `#555555` *(7,5:1)* | `#A6B3C2` *(8,7:1)* | `#FFFFFF` *(21,0:1)* | Metadados, legendas e ajuda |
+| `--color-border` | `#CCCCCC` | `#2A3747` | `#FFFFFF` | Filetes `1px` e contornos de campos |
+| `--color-interactive` | `#1351B4` *(7,3:1)* | `#68A3FF` *(7,3:1)* | `#FFFF00` *(19,6:1)* | Links, botões primários e abas ativas |
+| `--color-interactive-hover` | `#0C326F` *(12,3:1)* | `#4A8FF8` | `#00FFFF` *(16,8:1)* | Estado hover / pressionado |
+| `--color-focus-ring` | `#FFCD07` *(+ contorno `#1B1B1B`)* | `#FFCD07` *(12,3:1)* | `#FFFF00` *(19,6:1)* | Anel de foco por teclado (`Tab`) |
+| `--color-status-success` | `#0E5A15` / `#E3F5E1` | `#4ADE80` / `rgba(74,222,128,.14)` | `#00FF00` / `#000000` | Feedback positivo e confirmações |
+| `--color-status-warning` | `#332700` / `#FFF5C2` *(base `#FFCD07`)* | `#FFCD07` / `rgba(255,205,7,.14)` | `#FFFF00` / `#000000` | Alertas e atenção operacional |
+| `--color-status-danger` | `#8C1305` / `#FDECEB` *(base `#C91F0B`)* | `#FF7B72` / `rgba(255,123,114,.14)` | `#FF5555` / `#000000` | Erros de validação e falhas críticas |
+| `--color-status-info` | `#0C326F` / `#D4E5FF` *(base `#155BCB`)* | `#68A3FF` / `rgba(104,163,255,.14)` | `#00FFFF` / `#000000` | Orientações e informações neutras |
+
+## Elementos de Interação e Ação
+
+### Estilos de interação, seleção e aceleradores (eMAG)
+
+Conforme a taxonomia de **Barbosa et al. (2021)**, o portal combina três estilos complementares de interação:
+
+- **Menus e navegação orientada por tarefas:** menu principal plano (máximo 2 níveis), trilha de navegação (*breadcrumb*) em todas as páginas internas e botão explícito **Voltar** em fluxos de serviço.
+- **Preenchimento de formulários guiados:** rótulo `<label>` persistente acima de cada campo, indicação explícita de obrigatoriedade, máscaras automáticas (CPF, CNPJ, data) e validação inline ao sair do campo (*onBlur*) e no envio.
+- **Aceleradores e navegação por teclado (eMAG):** operação integral via `Tab` / `Shift+Tab`, `Enter` / `Espaço` para ativação, `Esc` para fechar menus/modais, além dos atalhos de salto obrigatórios do eMAG (`1` Ir para conteúdo, `2` Ir para menu, `3` Ir para busca, `4` Ir para rodapé).
+
+### Espécime interativo e matriz de estados acessíveis
+
+Todos os controles interativos mantêm **área mínima de `44×44 px`** (WCAG 2.5.5) e estados visualmente distinguíveis (passe o cursor ou navegue via `Tab` nos componentes abaixo):
+
+<InteractionSpecimen />
+
+| Estado | Botão Primário | Botão Secundário / Voltar | Campo de Formulário / Seletor |
+|---|---|---|---|
+| **Default** | Fundo `#1351B4`, texto `#FFFFFF` | Fundo `#FFFFFF`, borda `1px #1B1B1B`, texto `#1B1B1B` | Borda `1px #555555`, `<label>` `#1B1B1B`, fundo `#FFFFFF` |
+| **Hover** | Fundo `#0C326F`, texto `#FFFFFF` | Fundo `#F8F8F8`, borda `#1351B4`, texto `#1351B4` | Borda `#1351B4` (itens de menu: fundo `#D4E5FF`, texto `#0C326F`) |
+| **Focus-Visible** | Anel externo `3px solid #FFCD07` + contorno `1px #1B1B1B` | Anel externo `3px solid #FFCD07` + contorno `1px #1B1B1B` | Borda `2px solid #1351B4` + anel `#FFCD07` |
+| **Error** | — | — | Borda `2px solid #C91F0B`, fundo `#FDECEB` e mensagem `#8C1305` via `aria-describedby` |
+| **Disabled** | Fundo `#EDEDED`, texto `#555555` + cursor `not-allowed` | Fundo `#F8F8F8`, texto `#555555` | Campo `readonly`/`disabled` com contraste ≥ 4,5:1 se contiver dado legível |
 
 ## Vocabulário e Padrões de Telas
 
-### Terminologia 
+### Terminologia e linguagem cidadã
 
-A terminologia utilizada no site deve ser simples e direta, evitando jargões ou termos técnicos que possam dificultar a compreensão por parte dos usuários. É essencial manter uma nomenclatura consistente em todas as seções, botões e funcionalidades, assegurando uniformidade e facilitando a navegação. Sempre que necessário, recomenda-se incluir explicações adicionais, como descrições ou dicas, especialmente para termos ou funcionalidades mais complexas.
+Alinhado ao princípio de **correspondência com as expectativas do usuário** (Barbosa et al.) e às diretrizes de Linguagem Simples do Governo Federal, siglas técnicas devem ser traduzidas ou acompanhadas de explicação imediata na interface:
+
+| Termo Burocrático / Técnico (Evitar isolado) | Termo Padrão no Portal (Linguagem Cidadã) | Contexto de Uso |
+|---|---|---|
+| `e-SIC` *(isolado)* | **Acesso à Informação (e-SIC)** | Menu principal, cards da home e formulários de pedido |
+| `NFS-e` / `Nota Fiscal Avulsa` | **Nota Fiscal de Serviços (NF-e)** | Serviços para empresas, MEI e prestadores |
+| `Pregão Eletrônico / Dispensa` | **Licitações e Contratos** *(com filtro por modalidade)* | Portal da Transparência e listagem de editais |
+| `Ouvidoria / Fale Conosco` *(duplicados)* | **Ouvidoria e Atendimento** | Canal único de manifestações, dúvidas e denúncias |
+| `Diário Oficial Eletrônico` | **Publicações e Diário Oficial** | Atos normativos, portarias e decretos |
+| `Erro 404 / Falha na requisição` | **Página não encontrada** + busca e link para Início | Telas de erro e recuperação |
 
 ### Tipos de tela
 
-Os tipos de tela devem ser organizados de forma lógica e funcional. A tela inicial, por exemplo, deve destacar atalhos para as funcionalidades mais relevantes, como serviços frequentemente utilizados ou notícias importantes. Já as telas secundárias devem seguir uma hierarquia visual clara, enfatizando as informações principais. Telas de erro precisam apresentar mensagens objetivas e fornecer orientações práticas para que o usuário saiba como proceder. Além disso, telas de confirmação devem validar as ações realizadas com mensagens claras, como “Agendamento concluído com sucesso”. Por fim, telas de suporte devem estar facilmente acessíveis e oferecer conteúdos úteis, como FAQs, contatos e links para soluções rápidas.
+| Tipo de Tela | Estrutura Obrigatória | Exemplo no Portal |
+|---|---|---|
+| **Página Inicial (Home)** | Barra de acessibilidade eMAG → Cabeçalho + Busca global → Grade de serviços prioritários (máx. 8 atalhos com ícone + rótulo) → Notícias recentes → Rodapé institucional. | Início (`novaiorque.ma.gov.br`) |
+| **Consulta e Listagem** | Breadcrumb → Título H1 → Painel de filtros recolhível no mobile → Lista/tabela com paginação clara e downloads no padrão `ic-download + Badge (PDF/CSV)`. | Licitações e Contratos, Transparência |
+| **Formulário de Serviço** | Breadcrumb → Indicador de etapas → Coluna única (`max-width: 680px`) com `<label>` acima do campo → Ação secundária (**Voltar**) + CTA primário (**Continuar/Enviar**). | Pedido e-SIC, Emissão de NF-e, Agendamento de Saúde |
+| **Confirmação e Protocolo** | Banner de sucesso (`#E3F5E1` / `#0E5A15`) → Número de protocolo em `IBM Plex Mono` → Resumo dos dados enviados → Ações de imprimir/baixar comprovante e retornar ao Início. | Recibo de protocolo e-SIC / Agendamento |
+| **Erro e Suporte** | Mensagem em linguagem simples explicando o ocorrido → Ação direta de recuperação (voltar, tentar novamente ou buscar) → Link visível para Ouvidoria/FAQ. | Página 404, falha de envio |
 
-### Sequências de diálogos
+### Sequências de diálogos e prevenção de erros
 
-As sequências de diálogos devem priorizar clareza e objetividade, garantindo que as interações sigam um fluxo lógico e intuitivo. Tarefas mais complexas, como preenchimento de formulários, devem ser divididas em etapas progressivas, acompanhadas por uma indicação do progresso. É importante fornecer feedback constante ao usuário, por meio de notificações visuais ou mensagens que confirmem as ações realizadas. Adicionalmente, mecanismos de prevenção de erros, como validação de campos e mensagens de alerta, devem ser implementados para evitar falhas durante a interação. Sempre que possível, deve-se permitir que o usuário revise as informações antes de confirmá-las, promovendo maior confiança no processo e reduzindo possíveis retrabalhos.
+Fluxos formais de serviço público seguem uma **sequência progressiva padronizada em 3 etapas** para reduzir carga cognitiva e prevenir erros irreversíveis:
 
+1. **Etapa 1 — Preenchimento guiado:** divisão em blocos lógicos curtos (Identificação → Detalhes da Solicitação → Anexos), exibindo indicador de progresso visível (`Etapa 1 de 3`) e textos de ajuda curtos abaixo dos campos sensíveis.
+2. **Etapa 2 — Revisão explícita antes do envio:** apresentação de um resumo somente leitura dos dados preenchidos com botão **Editar** por seção, permitindo corrigir equívocos antes de protocolar a demanda.
+3. **Etapa 3 — Confirmação e rastreabilidade:** exibição imediata do número de protocolo em `IBM Plex Mono`, prazo estimado de resposta e opção de download do comprovante em `PDF` — mantendo sempre preservada a opção de **Voltar** sem perda dos dados já digitados.
 
-## Considerações Finais
+## Evolução e Registro Histórico (v1.0 · 2024 → v2.0 · 2026)
 
-O Guia de Estilo desenvolvido para o site da Prefeitura Municipal de Nova Iorque consolida as principais diretrizes e recomendações para a criação de uma interface coesa, acessível e funcional. A análise realizada ao longo deste documento destacou tanto os pontos fortes quanto as limitações da interface existente, fornecendo uma base para a proposição de melhorias que atendam às diversas necessidades dos usuários.
+Para preservar integralmente a rastreabilidade acadêmica do trabalho desenvolvido em 2024.2 sem duplicar diretrizes no corpo normativo vigente, a tabela abaixo resume as evoluções realizadas e o bloco recolhível a seguir reúne as **Figuras 1 a 7 originais (2024)**:
 
-Embora o site já possua uma estrutura funcional, foram identificados aspectos a serem aprimorados, especialmente em relação à acessibilidade, usabilidade e clareza visual. A organização e apresentação dos conteúdos também foram revisadas para facilitar a navegação, promovendo uma experiência intuitiva e eficiente ao usuário.
+| Dimensão | Versão 1.0 (2024) | Revisão 2.0 (Vigente) |
+|---|---|---|
+| **Grid** | Apenas desktop (8 colunas fixas) | Responsivo **12 / 8 / 4 colunas** (*mobile-first*, 82,4% celular) |
+| **Tipografia** | `Roboto` com duplicidade "Texto 1" e `14px Light` | `IBM Plex Sans` + `IBM Plex Mono`, mínimo **`16px`** no corpo |
+| **Iconografia** | Mistura *filled*/*outline*, 3 duplicatas, 6 ícones de arquivo ilegíveis e máscara COVID | **16 ícones *Filled* `24×24 px`** (Gov.br DS / USWDS), Gestalt explícita e `Download + Badge` |
+| **Cores** | 8 cores genéricas Bootstrap + cinza `#ADB5BD` duplicado + baixo contraste em status | **Sistema em 2 camadas** (Azul Gov.br + 6 Neutros + 4 pares Base/Container + Claro/Escuro/eMAG) |
+| **Interação e Vocabulário** | Hover branco-sobre-cinza sem contraste e texto genérico de vocabulário | Estados WCAG 2.1 auditados + espécime interativo + Glossário Cidadão e fluxo em 3 etapas |
 
-O sucesso deste guia depende diretamente de sua adoção e manutenção contínua. Recomenda-se que ele seja tratado como um documento dinâmico, sendo atualizado sempre que novas práticas de design ou alterações na interface forem implementadas. A consistência na aplicação deste guia contribuirá não apenas para a melhoria contínua do site, mas também para o atendimento mais eficaz aos objetivos institucionais e às expectativas dos usuários.
+<details className="swiss-history-details">
+<summary>Expandir galeria histórica — Figuras 1 a 7 originais da Versão 1.0 (2024)</summary>
 
-Em suma, este documento oferece uma base sólida para orientar o design e o desenvolvimento do site, promovendo a criação de uma interface inclusiva, funcional e visualmente atrativa. Alinhado às melhores práticas de Interação Humano-Computador, este trabalho representa um passo importante na formação dos alunos, consolidando o aprendizado e as práticas desenvolvidas na disciplina de IHC.
+<p style={{ textAlign: 'center', fontSize: '15px' }}><b>Figura 1</b> — Grid inicial analisado (2024)</p>
 
-## Bibliografia
+![layout e grid](../analise-de-requisitosII/assets/grid.png)
+<p style={{ textAlign: 'center', fontSize: '14px' }}>Autor: [Rodrigo Wendrel](https://github.com/rodwendrel) | Fonte: Figma, 2024</p>
 
-> \- BARBOSA, Simone, et al. Interação Humano-Computador e Experiência do Usuário. Leanpub, 2022. Disponível em: https://leanpub.com/ihc-ux. Acesso em: 18 nov. 2024.
+<p style={{ textAlign: 'center', fontSize: '15px' }}><b>Figura 2</b> — Estilos tipográficos iniciais (2024)</p>
+<center>
+    ![tipografia](../analise-de-requisitosII/assets/tipografia.jfif)
+</center>
+<p style={{ textAlign: 'center', fontSize: '14px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin) | Fonte: Figma, 2024</p>
 
-> \- BRASIL. Ministério da Gestão e da Inovação em Serviços Públicos. Padrões Web em Governo Eletrônico. [S.l]: MGI, [2024?]. Disponível em: https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital/padroes-web-em-governo-eletronico. Acesso em: 28 nov. 2024.
+<p style={{ textAlign: 'center', fontSize: '15px' }}><b>Figura 3</b> — Ícones originais levantados no portal (2024)</p>
+<center>
+    ![icones-atuais](../analise-de-requisitosII/assets/icones-atuais.jfif)
+</center>
+<p style={{ textAlign: 'center', fontSize: '14px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin) | Fonte: Figma, 2024</p>
 
-> \- BRASIL. Prefeitura Municipal de Nova Iorque. Prefeitura Municipal de Nova Iorque. Disponível em: https://www.novaiorque.ma.gov.br/. Acesso em: 28 nov. 2024.   
+<p style={{ textAlign: 'center', fontSize: '15px' }}><b>Figura 4</b> — Primeira proposta de ícones (2024)</p>
+<center>
+    ![proposta](../analise-de-requisitosII/assets/proposta.jfif)
+</center>
+<p style={{ textAlign: 'center', fontSize: '14px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin) | Fonte: Figma, 2024</p>
 
-> \- BRASIL. Padrão Digital do Governo. Fundamentos visuais. Disponível em: https://www.gov.br/ds/fundamentos-visuais/grid. Acesso em: 02 dez. 2024.   
+<p style={{ textAlign: 'center', fontSize: '15px' }}><b>Figura 5</b> — Paleta de cores inicial (2024)</p>
+<center>
+    ![Paleta de cores](../analise-de-requisitosII/assets/cores.jfif)
+</center>
+<p style={{ textAlign: 'center', fontSize: '14px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin) | Fonte: Figma, 2024</p>
 
+<p style={{ textAlign: 'center', fontSize: '15px' }}><b>Figura 6</b> — Botões e caixas de texto iniciais (2024)</p>
+<center>
+    ![Botões e caixas de texto](../analise-de-requisitosII/assets/botoes-e-caixas-de-texto.jfif)
+</center>
+<p style={{ textAlign: 'center', fontSize: '14px' }}>Autor: [Rodrigo Wendrel](https://github.com/rodwendrel) | Fonte: Figma, 2024</p>
+
+<p style={{ textAlign: 'center', fontSize: '15px' }}><b>Figura 7</b> — Exemplo inicial de uso de cores no portal (2024)</p>
+<center>
+    ![Uso de cores](../analise-de-requisitosII/assets/uso-de-cores.svg)
+</center>
+<p style={{ textAlign: 'center', fontSize: '14px' }}>Autor: [Rodrigo Wendrel](https://github.com/rodwendrel) | Fonte: Figma, 2024</p>
+
+</details>
 
 ## Referências Bibliográficas
 
-> \- BARBOSA, Simone, et al. Interação Humano-Computador. 1. ed. Rio de Janeiro: Elsevier, p.50-51, 2010.
+> [1] BARBOSA, Simone D. J.; SILVA, Bruno Santana da; SILVEIRA, Milene Selbach; GASPARINI, Isabela; DARIN, Ticianne; BARBOSA, Gabriel Diniz Junqueira. *Interação Humano-Computador e Experiência do Usuário*. Autopublicação (Leanpub), 2021. Disponível em: https://leanpub.com/ihc-ux.
+
+> [2] BARBOSA, Simone D. J.; SILVA, Bruno Santana da. *Interação Humano-Computador*. 1. ed. Rio de Janeiro: Elsevier, 2010, p. 50–51 (Princípios de Gestalt e Guia de Estilo).
+
+> [3] BRASIL. Ministério da Gestão e da Inovação em Serviços Públicos. *Padrão Digital de Governo (Gov.br DS) — Fundamentos Visuais: Grid, Cores, Tipografia e Iconografia*. Disponível em: https://www.gov.br/ds/fundamentos-visuais/grid.
+
+> [4] BRASIL. Ministério da Gestão e da Inovação em Serviços Públicos. *eMAG — Modelo de Acessibilidade em Governo Eletrônico*. Disponível em: https://www.gov.br/governodigital/pt-br/acessibilidade-e-usuario/acessibilidade-digital/padroes-web-em-governo-eletronico.
+
+> [5] U.S. WEB DESIGN SYSTEM (USWDS). *Icons — Design System Guidance*. Disponível em: https://designsystem.digital.gov/components/icon/.
+
+> [6] W3C. *Web Content Accessibility Guidelines (WCAG) 2.1*. Disponível em: https://www.w3.org/TR/WCAG21/.
+
+> [7] PREFEITURA MUNICIPAL DE NOVA IORQUE (MA). *Portal Institucional*. Disponível em: https://www.novaiorque.ma.gov.br/.
 
 ## Histórico de Versão
 ---
 | Versão | Data | Autor(es) | Descrição | Data de Revisão | Revisor(es) |
 |:---:|:---:|---|---|:---:|---|
-| 1.0 | 28/11/2024 | [Weverton Rodrigues](https://github.com/vevetin) | criação do documento | 02/12/2024 | [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo) |
+| 1.0 | 28/11/2024 | [Weverton Rodrigues](https://github.com/vevetin) | Criação do documento | 02/12/2024 | [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo) |
 | 1.1 | 30/11/2024 | [Weverton Rodrigues](https://github.com/vevetin) | Adição dos subtópicos tipografia, símbolos não tipográficos e cores | 02/12/2024 | [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo) |
-| 1.2 | 30/11/2024 | [Rodrigo Wendrel](https://github.com/rodwendrel) | Numeração das figuras, grid e layout, exemplo de uso de cores e atualização da bibliografia | 03/12/2024 | [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo) | 
+| 1.2 | 30/11/2024 | [Rodrigo Wendrel](https://github.com/rodwendrel) | Numeração das figuras, grid e layout, exemplo de uso de cores e atualização da bibliografia | 03/12/2024 | [Paulo Henrique](https://github.com/paulomh), [Pedro Luiz](https://github.com/pedroluizfo) |
+| 2.0 | 2026 | [Weverton Rodrigues](https://github.com/vevetin) | Reestruturação completa em padrão Gov.br DS / WCAG 2.1 AA-AAA / eMAG: governança enxuta, grid 12/8/4, tipografia IBM Plex, 16 ícones Filled (24×24 px), cores em 2 camadas, espécime interativo de estados, Glossário Cidadão, padrões de tela/diálogo e consolidação das Figuras 1–7 no Apêndice Histórico | — | Revisão editorial |

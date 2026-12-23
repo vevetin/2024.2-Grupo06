@@ -16,8 +16,6 @@ Realizado no contexto da disciplina de Interação Humano-Computador do curso de
 |:---:|:---:|:---:|:---:|:---:|
 | [Necivaldo Amaral](https://github.com/junioramaral22) | [Paulo Henrique](https://github.com/paulomh) | [Pedro Luiz](https://github.com/pedroluizfo) | [Rodrigo Wendrel](https://github.com/rodwendrel) | [Weverton Rodrigues](https://github.com/vevetin) |
 
-> **Nota sobre a composição da equipe:** O projeto foi iniciado com 5 integrantes. A partir da Etapa 6 (janeiro de 2025), o integrante Pedro Luiz deixou de participar das entregas da disciplina, e os artefatos subsequentes foram conduzidos pelos 4 integrantes remanescentes.
-
 ## Referências Bibliográficas
 
 > 1. BRASIL. Prefeitura Municipal de Nova Iorque (MA). Portal Oficial da Prefeitura Municipal de Nova Iorque. Disponível em: https://www.novaiorque.ma.gov.br/. Acesso em: 25 out. 2024.

@@ -4,6 +4,12 @@ sidebar_position: 4
 
 # Relato dos Resultados da Avaliação dos Protótipos de Alta Fidelidade
 
+<ResumoExecutivo title="Resumo Executivo — Avaliação Empírica & Inspeção Heurística" meta="11 sessões · 100% de conclusão · 10 Heurísticas de Nielsen">
+
+Foram avaliados quatro fluxos de alta fidelidade em **11 sessões de teste de usabilidade** (3 participantes em e-SIC, Agendamento e Licitações; 2 em Nota Fiscal), com **100% de taxa de sucesso** e tempos médios entre **26,0s (NF-e)** e **92,0s (Licitações)**. Em paralelo, a inspeção heurística analítica consolidada levantou pontos de severidade <Badge variant="danger">Alta</Badge> para o reprojeto (contraste WCAG AA nos formulários, mapa real de Nova Iorque-MA, remoção de placeholders e versão mobile).
+
+</ResumoExecutivo>
+
 ## Introdução
 
 O presente documento tem como objetivo relatar os resultados obtidos durante a avaliação dos Protótipos de Alta Fidelidade do sistema proposto. A avaliação foi conduzida com o intuito de identificar as alternativas de design, verificar a conformidade com os padrões estabelecidos e apontar problemas na interação e na interface do usuário. A análise foi realizada com base no [Planejamento da Avaliação dos Protótipos de Alta Fidelidade](./planejamentoAvaliacaoPrototipoAltaFidelidade.md), que descreve as abordagens e métodos adotados para a avaliação, e a organização dos dados segue as diretrizes descritas no [Planejamento do Relato dos Protótipos de Alta Fidelidade](./planejamentoDoRelatoAvaliacaoPrototipoAltaFidelidade.md).
@@ -534,16 +540,16 @@ De acordo com Barbosa et al. (2021, Cap. 12), a **Avaliação Heurística** é u
 
 | Heurística de Nielsen | Achados da Inspeção Analítica no Protótipo de Alta Fidelidade | Severidade |
 |---|---|---|
-| **1. Visibilidade do status** | Toast de confirmação no Agendamento sobrepõe o menu superior; modal de NF-e sem *overlay* de fundo | Média |
-| **2. Correspondência com o mundo real** | Mapa do Agendamento exibe **Gama (DF)** em vez de **Nova Iorque (MA)**; Licitações trazem `Lorem ipsum` e dados zerados; e-SIC mantém botão ambíguo `"Cadastrar Pedido"` | Alta |
-| **3. Controle e liberdade** | Botão `"Voltar"` usa ícone de recarregar (`↻`) em Agendamento/NF-e e compete visualmente com o CTA primário no e-SIC | Média |
-| **4. Consistência e padronização** | Menu superior desaparece no formulário do e-SIC; cor primária diverge do Guia de Estilo (`#000080`); botão `"Voltar"` varia em 3 estilos diferentes | Alta |
-| **5. Prevenção de erros** | Campos obrigatórios sem asterisco (`*`) nem `<label>` visível em Agendamento e NF-e; filtros não selecionáveis em Licitações | Alta |
-| **6. Reconhecimento em vez de memorização** | Dependência exclusiva de *placeholder* (desaparece ao digitar) e pinos de UBS pouco intuitivos no mapa | Alta |
-| **7. Flexibilidade e eficiência** | Fluxo do e-SIC e busca de licitações exigem muitas etapas (tempos médios de 85–92s); ausência de versão **mobile** (apesar de 82,4% do perfil usar celular) | Média |
-| **8. Design estético e minimalista** | Contraste insuficiente em inputs cinza claro (Agendamento e NF-e) e texto branco sobre amarelo em Licitações — **violação WCAG 2.1 AA (1.4.3)**; erros de grafia na UI (`protoclo`, `Desccrição`, `sobra`) | Alta |
-| **9. Reconhecer, diagnosticar e recuperar erros** | Ausência de telas/mensagens de validação e recuperação de erro nos formulários prototipados | Média |
-| **10. Ajuda e documentação** | Falta de dicas contextuais ou ajuda rápida para usuários com baixa familiaridade digital (ex.: persona Dona Lúcia) | Média |
+| **1. Visibilidade do status** | Toast de confirmação no Agendamento sobrepõe o menu superior; modal de NF-e sem *overlay* de fundo | <Badge variant="warning">Média</Badge> |
+| **2. Correspondência com o mundo real** | Mapa do Agendamento exibe **Gama (DF)** em vez de **Nova Iorque (MA)**; Licitações trazem `Lorem ipsum` e dados zerados; e-SIC mantém botão ambíguo `"Cadastrar Pedido"` | <Badge variant="danger">Alta</Badge> |
+| **3. Controle e liberdade** | Botão `"Voltar"` usa ícone de recarregar (`↻`) em Agendamento/NF-e e compete visualmente com o CTA primário no e-SIC | <Badge variant="warning">Média</Badge> |
+| **4. Consistência e padronização** | Menu superior desaparece no formulário do e-SIC; cor primária diverge do Guia de Estilo (`#000080`); botão `"Voltar"` varia em 3 estilos diferentes | <Badge variant="danger">Alta</Badge> |
+| **5. Prevenção de erros** | Campos obrigatórios sem asterisco (`*`) nem `<label>` visível em Agendamento e NF-e; filtros não selecionáveis em Licitações | <Badge variant="danger">Alta</Badge> |
+| **6. Reconhecimento em vez de memorização** | Dependência exclusiva de *placeholder* (desaparece ao digitar) e pinos de UBS pouco intuitivos no mapa | <Badge variant="danger">Alta</Badge> |
+| **7. Flexibilidade e eficiência** | Fluxo do e-SIC e busca de licitações exigem muitas etapas (tempos médios de 85–92s); ausência de versão **mobile** (apesar de 82,4% do perfil usar celular) | <Badge variant="warning">Média</Badge> |
+| **8. Design estético e minimalista** | Contraste insuficiente em inputs cinza claro (Agendamento e NF-e) e texto branco sobre amarelo em Licitações — **violação WCAG 2.1 AA (1.4.3)**; erros de grafia na UI (`protoclo`, `Desccrição`, `sobra`) | <Badge variant="danger">Alta</Badge> |
+| **9. Reconhecer, diagnosticar e recuperar erros** | Ausência de telas/mensagens de validação e recuperação de erro nos formulários prototipados | <Badge variant="warning">Média</Badge> |
+| **10. Ajuda e documentação** | Falta de dicas contextuais ou ajuda rápida para usuários com baixa familiaridade digital (ex.: persona Dona Lúcia) | <Badge variant="warning">Média</Badge> |
 
 ## Planejamento de reprojeto
 

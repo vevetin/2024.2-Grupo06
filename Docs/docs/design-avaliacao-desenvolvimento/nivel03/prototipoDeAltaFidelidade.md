@@ -2,7 +2,18 @@
 sidebar_position: 1
 ---
 
+import carouselImg from '../../analise-de-requisitosII/assets/carousel.png';
+import propostaHomeImg from './assets/proposta-tela-inicial-do-site.png';
+
 # Protótipos de Alta Fidelidade
+
+<ResumoExecutivo title="Resumo Executivo — Protótipos do Nível 3" meta="4 fluxos · Desktop · Próximo passo: link Figma + Mobile">
+
+Este documento reúne as telas de alta fidelidade projetadas para quatro jornadas prioritárias do portal: **e-SIC**, **Agendamento de Consulta Médica**, **Busca por Licitações Fracassadas** e **Envio de Nota Fiscal de Serviço**. A principal evolução validada a partir do Nível 2 foi a substituição do carrossel da página inicial por uma barra estática **"Mais Acessados"** e cabeçalho fixo categorizado.
+
+> **Link interativo no Figma (próxima iteração):** *Espaço reservado para incorporar a URL pública / embed do arquivo atualizado no Figma (incluindo correções WCAG AA, mapa de Nova Iorque - MA e versão mobile descritas no [Plano de Reprojeto](./relatoPrototipoAltaFidelidade.md#planejamento-de-reprojeto)).*
+
+</ResumoExecutivo>
 
 ## Introdução
 
@@ -16,21 +27,26 @@ Com base no nível 3 do processo de Design, Avaliação e Desenvolvimento da [En
 
 O protótipo de alta fidelidade foi desenvolvido com base em um processo iterativo, iniciado pela criação de [protótipos de baixa fidelidade em papel](../nivel02/prototipoDePapel.md). Esses protótipos serviram para definir a estrutura das interfaces e orientar o refinamento das interações.
 
-O [Guia de Estilo](../../analise-de-requisitosII/guiaDeEstilo.md), previamente desenvolvido, também será seguido durante o desenvolvimento dos protótipos de alta fidelidade, assegurando que as interfaces mantenham consistência visual, acessibilidade e alinhamento com as necessidades do público-alvo.
+O [Guia de Estilo](../../analise-de-requisitosII/guiaDeEstilo.md), previamente desenvolvido, orienta a consistência visual, acessibilidade e alinhamento com as necessidades do público-alvo.
 
 ## Protótipos de Alta Fidelidade
 
-Os protótipos de alta fidelidade representam as principais funcionalidades do sistema, cada uma desenvolvida por um integrante do grupo. A tela inicial, comum a todas as funcionalidades, foi projetada para oferecer uma navegação clara e acessível, servindo como ponto de entrada para opções como o e-SIC, agendamento de consultas médicas, busca por licitações fracassadas e envio de notas fiscais de serviço.
+Os protótipos de alta fidelidade representam as principais funcionalidades do sistema, unificadas a partir de uma nova tela inicial projetada para eliminar o carrossel problemático do portal atual:
 
-<center>
+<AntesDepois
+  beforeSrc={carouselImg}
+  beforeAlt="Página inicial atual do portal com carrossel ocultando serviços"
+  beforeLabel="Portal Atual (Antes)"
+  beforeBadge="Carrossel Oculto"
+  beforeCaption="Serviços críticos dependem de setas pequenas e rotação automática."
+  afterSrc={propostaHomeImg}
+  afterAlt="Proposta de tela inicial unificada com seção Mais Acessados"
+  afterLabel="Tela Inicial Proposta (Depois)"
+  afterBadge="Acesso Direto"
+  afterCaption="Cabeçalho categorizado e seção estática 'Mais Acessados' (Figura 1). Clique para ampliar."
+/>
 
-<p style={{ textAlign: 'center', fontSize: '18px' }}><b>Figura 1</b> - proposta de Tela Inicial para o site da Prefeitura de Nova Iorque</p>
-
-![proposta de tela inicial para o site da prefeitura de Nova Iorque](./assets/proposta-tela-inicial-do-site.png)
-
-<p style={{ textAlign: 'center', fontSize: '17px' }}>Autor: [Weverton Rodrigues](https://github.com/vevetin)</p>
-
-</center>
+<p style={{ textAlign: 'center', fontSize: '17px' }}><b>Figura 1</b> — Proposta de Tela Inicial unificada · Autor: [Weverton Rodrigues](https://github.com/vevetin)</p>
 
 A seguir, são detalhados os protótipos de alta fidelidade desenvolvidos para cada funcionalidade:
 

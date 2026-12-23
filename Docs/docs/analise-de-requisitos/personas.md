@@ -2,7 +2,18 @@
 sidebar_position: 3
 ---
 
+import persona1Img from './assets/persona1.png';
+import persona2Img from './assets/persona2.png';
+import persona3Img from './assets/persona3.png';
+import persona4Img from './assets/CarlosEduardo.png';
+
 # Personas
+
+<ResumoExecutivo title="Resumo Executivo — Elenco de Personas" meta="2 Primárias · 1 Secundária · 1 Antipersona">
+
+O elenco define **quatro representações arquetípicas** derivadas da triangulação entre o [Perfil de Usuário](./perfilDeUsuario.md) e o Censo IBGE de Nova Iorque (MA): **João Ricardo** (professor municipal, acesso à transparência/e-SIC), **Carmen Lúcia / Dona Lúcia** (idosa aposentada, foco em acessibilidade e saúde), **Leonardo Almeida** (empresário varejista, licitações e NF-e) e **Carlos Eduardo** (antipersona para delimitação de escopo).
+
+</ResumoExecutivo>
 
 ## Introdução
 
@@ -34,89 +45,61 @@ Ao integrar essas representações no processo de design, as personas tornam-se 
 
 ## Elenco de Personas
 
-### João Ricardo
-<p align="center">Tabela 1: Primeira persona.</p>
- 
-|    |    |
-| :----: | :---------------------: |
-|  Nome  |   João Ricardo   |
-|  Foto  |   ![persona1](../analise-de-requisitos/assets/persona1.png) Imagem:  persona 1 |
-| Descrição | João Ricardo, 35 anos, Professor da rede municipal de ensino | 
-| Relacionamentos |  Familiares, amigas e Henrique, colega de profissão|
-| Tipo| Persona primária |
-| Informações | João é formado em História e trabalha na rede municipal, lecionando para turmas do ensino médio. Ele é comprometido com a educação pública e busca constantemente formas de inovar suas aulas, utilizando ferramentas digitais e metodologias ativas. Nos momentos livres, João participa de eventos culturais e encontros pedagógicos.|
-| Objetivos |  Facilitar o acesso a materiais de ensino, acompanhar informações sobre eventos educacionais e se manter atualizado com as mudanças nas políticas educacionais municipais.  |
-| Habilidades | João tem experiência básica com tecnologia, utilizando plataformas como Google Classroom e redes sociais para interagir com seus alunos e colegas de profissão. |
-|  Tarefas |  Prepara aulas, corrige atividades, participa de reuniões pedagógicas e busca materiais online para enriquecer o aprendizado dos alunos.  |
-| Expectativas | Um sistema simples e intuitivo que ofereça acesso rápido a informações e materiais relevantes para suas aulas. |
-| Requisitos |  Disponibilizar informações claras sobre eventos educacionais, acesso a materiais didáticos e suporte tecnológico básico.    |
----
+<PersonaCard
+  name="João Ricardo"
+  role="35 anos · Professor da rede municipal de ensino"
+  type="Persona Primária"
+  badgeVariant="info"
+  photo={persona1Img}
+  summary="Formado em História e docente do ensino médio na rede municipal. Comprometido com a educação pública, utiliza ferramentas digitais básicas (Google Classroom e redes sociais) e acompanha políticas e eventos educacionais do município."
+  goals="Facilitar o acesso a materiais de ensino, acompanhar eventos educacionais e manter-se atualizado sobre políticas públicas e transparência municipal (e-SIC)."
+  skills="Experiência básica com tecnologia; busca interfaces diretas e sem jargões administrativos."
+  tasks="Prepara aulas, participa de reuniões pedagógicas e realiza solicitações de informação à prefeitura."
+  requirements="Informações claras sobre eventos educacionais, acesso direto ao e-SIC e suporte contextual básico."
+  origin="IBGE (faixa 35–44 anos) + Questionário (42,1% familiaridade básica) · Cenário 04 / Tarefa 01 (Autor: Necivaldo Amaral)."
+/>
 
-<p align="center"> Autor: [Necivaldo Amaral](https://github.com/junioramaral22)</p>
+<PersonaCard
+  name="Carmen Lúcia (Dona Lúcia)"
+  role="68 anos · Aposentada, moradora de bairro residencial"
+  type="Persona Primária"
+  badgeVariant="info"
+  photo={persona2Img}
+  summary="Aposentada ativa que valoriza sua independência e deseja acessar serviços de saúde, benefícios sociais e eventos comunitários online, contando ocasionalmente com a ajuda dos netos."
+  goals="Encontrar informações sobre programas de saúde, agendar consultas médicas em UBS e acompanhar benefícios para idosos."
+  skills="Baixa fluência digital; consegue navegar em fluxos simples quando há textos grandes, alto contraste e botões autoexplicativos."
+  tasks="Acessa informações de saúde, realiza agendamentos e consulta eventos comunitários."
+  requirements="Tipografia legível (≥ 16px), contraste WCAG AA, rótulos explícitos e compatibilidade com leitores de tela."
+  origin="IBGE (população 60+) + Questionário (58,8% relatam baixa acessibilidade) · Cenário 01 / Tarefa 02 (Autor: Necivaldo Amaral)."
+/>
 
-### Carmen Lúcia
-<p align="center">Tabela 2: Segunda persona.</p>
+<PersonaCard
+  name="Leonardo Almeida"
+  role="60 anos · Empresário do setor de varejo"
+  type="Persona Secundária"
+  badgeVariant="warning"
+  photo={persona3Img}
+  summary="Proprietário de loja de roupas com rotina corrida entre gestão de equipe, atendimento e finanças. Precisa de agilidade para cumprir obrigações fiscais e acompanhar licitações municipais."
+  goals="Acessar rapidamente editais de licitação, guias de tributos e sistema de emissão de Nota Fiscal Eletrônica (NF-e)."
+  skills="Familiaridade intermediária com tecnologia (planilhas e softwares de gestão empresarial)."
+  tasks="Acompanha tributos, consulta licitações e emite notas fiscais de serviço."
+  requirements="Licitações organizadas com filtros funcionais, acesso direto a NF-e e formulários objetivos com validação."
+  origin="Análise documental gov.br (segmento empresas) + Questionário · Cenário 02 / Tarefa 04 (Autor: Necivaldo Amaral)."
+/>
 
-
-|    |    |
-| :----: | :---------------------: |
-|  Nome  |   Carmen Lúcia   |
-|  Foto  |   ![persona2](../analise-de-requisitos/assets/persona2.png) Imagem: persona 2 |
-| Descrição |  Dona Lúcia, 68 anos, aposentada e moradora de um bairro residencial |
-| Relacionamentos | Familiares, vizinhos e grupos da comunidade local | 
-| Tipo| Persona primária |
-| Informações | Dona Lúcia é uma aposentada ativa que busca participar de atividades da comunidade e acessar serviços públicos online. Apesar de não ser totalmente fluente em tecnologia, conta com a ajuda dos netos para explorar as funcionalidades de sites e aplicativos. Valoriza sua independência e quer se manter informada sobre eventos e benefícios disponíveis para idosos.|
-| Objetivos |  Encontrar informações sobre programas de saúde, benefícios sociais e eventos comunitários que possam enriquecer sua vida social e bem-estar. |
-| Habilidades | Consegue acessar sites e aplicativos básicos com ajuda, mas prefere interfaces simples e acessíveis, com textos grandes e botões claros. |
-|  Tarefas |  Participar de reuniões comunitárias, acessar informações de saúde e conferir eventos de lazer em sua cidade.  |
-| Expectativas | Um site fácil de navegar, com recursos de acessibilidade e informações organizadas para atender às suas necessidades. |
-| Requisitos |  Interface acessível para idosos, com letras grandes, boa organização e suporte a leitores de tela.    |
----
-
-<p align="center"> Autor: [Necivaldo Amaral](https://github.com/junioramaral22)</p>
-
-
-### Leonardo Almeida
-<p align="center">Tabela 3: Terceira persona.</p>
-
-|    |    |
-| :----: | :---------------------: |
-|  Nome  |   Leonardo Almeida     |
-|  Foto  |   ![persona3](../analise-de-requisitos/assets/persona3.png) Imagem: persona 3 |
-| Descrição | Leonardo Almeida, 60 anos, empresário do setor de varejo |
-| Relacionamentos | Sócios, funcionários e contatos da prefeitura local | 
-| Tipo| Persona secundária |
-| Informações | Leonardo é dono de uma loja de roupas e precisa acessar informações sobre tributos, licitações e regulamentações para manter seu negócio em conformidade. Ele é focado em resultados e valoriza a praticidade. Seu dia a dia é corrido, dividido entre gerenciar a equipe, atender clientes e acompanhar as finanças da empresa.|
-| Objetivos |   Facilitar o acesso a documentos e informações necessárias para regularizar e expandir seu negócio, como editais de licitação e guias de pagamento de impostos. |
-| Habilidades | Familiaridade intermediária com tecnologia, utilizando planilhas e softwares de gestão empresarial. |
-|  Tarefas |  Acompanhar os pagamentos de tributos, buscar oportunidades em licitações e monitorar legislações locais relevantes ao seu setor.  |
-| Expectativas | Um sistema eficiente que permita acesso rápido e confiável às informações de que necessita para o negócio. |
-| Requisitos |  Disponibilizar licitações organizadas, guias de tributos acessíveis e suporte para busca de regulamentações específicas.    |
-
----
-<p align="center"> Autor: [Necivaldo Amaral](https://github.com/junioramaral22)</p>
-
-
-### Antipersona: Carlos Eduardo
-<p align="center">Tabela 4: Antipersona.</p>
-
-
-|    |    |
-| :----: | :---------------------: |
-| Nome  | Carlos Eduardo |
-| Foto | ![persona4](../analise-de-requisitos/assets/CarlosEduardo.png) Imagem: antipersona |
-| Descrição | Carlos Eduardo, 42 anos, empresário do setor financeiro |
-| Relacionamentos | Sócios, clientes corporativos e associações do setor financeiro |
-| Tipo | Antipersona |
-| Informações | Carlos é dono de uma empresa de investimentos e, embora tenha uma grande experiência em tecnologia, seu interesse é restrito ao setor financeiro. Ele raramente acessa sites de prefeituras ou plataformas públicas, já que suas necessidades estão concentradas em ferramentas especializadas para negócios e finanças. Carlos não utiliza os serviços oferecidos por prefeituras e não tem interesse em atividades comunitárias ou eventos sociais. |
-| Objetivos | Maximizar os lucros de sua empresa e gerenciar seus investimentos, sem interesse por eventos ou serviços oferecidos pela prefeitura. |
-| Habilidades | Avançado em tecnologia, mas apenas em ferramentas de sua área, como plataformas de análise financeira e gestão empresarial. |
-| Tarefas | Gerenciar sua empresa, analisar dados financeiros e buscar oportunidades de investimento. |
-| Expectativas | Não utiliza nem busca sistemas ou informações fornecidas por prefeituras, já que seus interesses estão totalmente voltados para sua área de atuação. |
-| Requisitos | Nenhum requisito relacionado ao site da prefeitura, pois não pertence ao público-alvo e não usa os serviços municipais. |
-
----
-<p align="center"> Autor: [Pedro Luiz](https://github.com/pedroluizfo)</p>
+<PersonaCard
+  name="Carlos Eduardo"
+  role="42 anos · Empresário do setor financeiro"
+  type="Antipersona"
+  badgeVariant="danger"
+  photo={persona4Img}
+  summary="Proprietário de empresa de investimentos com alta fluência digital voltada exclusivamente a plataformas financeiras especializadas, sem interesse em serviços comunitários ou rotinas do portal municipal."
+  goals="Maximizar rendimentos e gerenciar investimentos em ferramentas corporativas próprias."
+  skills="Avançado em ferramentas financeiras especializadas."
+  tasks="Análise financeira e gestão de carteira corporativa (fora do escopo do portal municipal)."
+  requirements="Nenhum requisito prioritário — define fronteiras de escopo para evitar sobrecarga de interface (Cooper et al., 2007)."
+  origin="Delimitação de público-alvo (Autor: Pedro Luiz)."
+/>
 
 
 

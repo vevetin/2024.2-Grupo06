@@ -3,6 +3,12 @@ sidebar_position: 2
 ---
 # Metas de Usabilidade
 
+<ResumoExecutivo title="Resumo Executivo — Prioridades de Usabilidade e UX" meta="Preece, Rogers & Sharp (2013) · Barbosa et al. (2021)">
+
+A avaliação do portal atual apontou deficiências críticas em **Aprendizagem**, **Eficiência**, **Eficácia**, **Segurança** e **Utilidade** — causadas por serviços ocultos em carrossel, busca quebrada e erro 404 em *"Fale Conosco"*. As metas priorizadas orientam critérios mensuráveis (taxa de sucesso ≥ 90%, até 4 passos a partir da home e 0 links críticos 404) complementados por metas de UX de **confiança institucional** e **inclusão/acessibilidade**.
+
+</ResumoExecutivo>
+
 ## Introdução
 
 Este documento define critérios essenciais de usabilidade, que são fundamentais para orientar as prioridades no design de produtos. Ele também detalha o processo de avaliação que será implementado durante o desenvolvimento do projeto relacionado ao site da prefeitura municipal de Nova Iorque, estabelecendo quais padrões são aceitáveis e quais não são. A usabilidade é medida pela capacidade de usuários específicos alcançarem objetivos em contextos determinados com eficácia, eficiência e satisfação.

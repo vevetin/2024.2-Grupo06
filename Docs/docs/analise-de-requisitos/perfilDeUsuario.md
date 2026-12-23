@@ -4,6 +4,15 @@ sidebar_position: 2
 
 # Perfil de Usuário
 
+<ResumoExecutivo title="Resumo Executivo — Quem usa o portal" meta="Questionário (n = 19) + Censo IBGE 2022 + Semrush">
+
+- **Dispositivo dominante:** **82,4%** acessam sites de prefeituras pelo **celular** (implicando prioridade *mobile-first*).
+- **Percepção de acessibilidade:** **58,8%** consideram os portais municipais pouco acessíveis a públicos diversos (idosos e pessoas com deficiência).
+- **Frequência e motivação:** **58,8%** acessam raramente, em busca de serviços públicos específicos — exigindo altíssima aprendibilidade e zero dependência de memorização.
+- **Triangulação demográfica:** Como o questionário concentrou jovens de 18–24 anos (57,9%), os dados foram triangulados com a pirâmide do IBGE de Nova Iorque (MA) para contemplar adultos ativos (35–44 anos) e idosos (60+).
+
+</ResumoExecutivo>
+
 ## Introdução
 
 O perfil de usuário é definido como uma descrição detalhada das características dos usuários cujos objetivos devem ser apoiados pelo sistema em desenvolvimento. Essa descrição inclui aspectos como cargo, função, experiência, nível de instrução, atividades principais e faixa etária, entre outros. A identificação dessas características requer a condução de estudos, como entrevistas e questionários, que permitam a coleta de dados relevantes. Com base nos dados obtidos, é possível agrupar usuários com características semelhantes em perfis, considerando faixas ou categorias, como idade ou nível de experiência, e calcular a proporção de indivíduos em cada perfil. 

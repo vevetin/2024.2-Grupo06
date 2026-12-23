@@ -4,8 +4,16 @@ sidebar_position: 9
 
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
+import carouselImg from './analise-de-requisitosII/assets/carousel.png';
+import propostaHomeImg from './design-avaliacao-desenvolvimento/nivel03/assets/proposta-tela-inicial-do-site.png';
 
 # Projeto Final da Disciplina de IHC
+
+<ResumoExecutivo title="Resumo Executivo para Cliente & Banca" meta="Engenharia de Usabilidade de Mayhew · 11 testes Nível 3">
+
+Este relatório consolida a avaliação e o reprojeto de Interação Humano-Computador do portal **Prefeitura Municipal de Nova Iorque (MA)** (`novaiorque.ma.gov.br`). Ao longo de 9 etapas iterativas, a equipe diagnosticou barreiras críticas de encontrabilidade e acessibilidade (carrossel ocultando serviços, busca quebrada, erro 404 em *"Fale Conosco"* e falta de adaptação aos **82,4% de acessos mobile**), evoluiu protótipos em três níveis de fidelidade e validou **4 fluxos prioritários em 11 sessões de teste de usabilidade** (100% de conclusão), deixando um plano objetivo de reprojeto e um mini Design System auditado em **WCAG 2.1 AA / eMAG**.
+
+</ResumoExecutivo>
 
 ## Introdução
 
@@ -453,61 +461,30 @@ Nesse nível, é realizado o projeto detalhado da interface, com alta fidelidade
 
 ## 5. Resultados Alcançados
 
-### Melhorias Identificadas
+Os resultados obtidos conectam diretamente os problemas diagnosticados no portal atual às decisões validadas com usuários ao longo dos três níveis da Engenharia de Usabilidade de Mayhew:
 
-#### Acessibilidade e Usabilidade
-- O Guia de Estilo destaca oportunidades de melhoria em acessibilidade e usabilidade, focando em usuários com pouca familiaridade tecnológica ou necessidades especiais.
-- A análise do site da Prefeitura de Nova Iorque identificou pontos fortes e limitações na interface, servindo como base para melhorias.
+<AntesDepois
+  beforeSrc={carouselImg}
+  beforeAlt="Portal atual da Prefeitura Municipal de Nova Iorque com carrossel ocultando serviços"
+  beforeLabel="Portal Atual (Antes)"
+  beforeBadge="Diagnóstico"
+  beforeCaption="Serviços críticos (e-SIC, Licitações, Ouvidoria) ocultos em carrossel; barra de busca superior inoperante e link 404 em 'Fale Conosco'."
+  afterSrc={propostaHomeImg}
+  afterAlt="Proposta de tela inicial unificada com cabeçalho categorizado e seção Mais Acessados"
+  afterLabel="Tela Inicial Unificada (Depois)"
+  afterBadge="Validado no Nível 2 → 3"
+  afterCaption="Eliminação do carrossel após o teste do Protótipo de Papel, introduzindo cabeçalho fixo categorizado e atalhos estáticos em 'Mais Acessados'."
+/>
 
-#### Eficiência e Clareza
-- A análise de tarefas revelou que a falta de organização do site prejudica a eficiência, exigindo esforço adicional dos usuários para realizar tarefas.
-- A reorganização do site para que as informações sejam claras e acessíveis mostrou-se essencial.
+### Síntese de Evidências (Problema → Decisão → Resultado)
 
-#### Otimização de Tarefas
-- A tabela de Análise HTA exemplifica problemas e recomendações para acessar informações de licitações, além de evidenciar a necessidade de corrigir e aprimorar o mecanismo de busca.
-
-### Insights sobre o Comportamento dos Usuários
-
-#### Tráfego Orgânico
-- A análise de tráfego do Semrush indicou aproximadamente **891 acessos mensais** ao site da Prefeitura de Nova Iorque, evidenciando a necessidade de melhorar a usabilidade e a interação.
-
-#### Preferências de Design
-- Avaliações de protótipos de papel e de alta fidelidade revelaram que os usuários preferem a navegação direta pela seção **"Mais Acessados"**, considerando-a mais eficiente e intuitiva.
-
-### Principais Problemas de IHC Solucionados
-
-#### Confusão na Interface
-- A avaliação do storyboard identificou elementos confusos, como a transição entre o usuário e o site da prefeitura e a falta de clareza sobre os filtros de busca.
-
-#### Dificuldades de Acesso
-- Foram feitas recomendações para simplificar o acesso, substituir o carrossel da página inicial por links estáticos em destaque e melhorar a busca.
-
-#### Problemas de Usabilidade
-- As avaliações dos protótipos de alta fidelidade identificaram oportunidades de melhoria em consistência, padronização, contraste e seleção em mapas/filtros.
-
-### Alinhamento com os Objetivos Iniciais
-
-#### Design Centrado no Usuário
-- O projeto utilizou **análise de tarefas e cenários** para entender as necessidades, objetivos e dificuldades dos usuários, criando interfaces mais intuitivas e eficientes.
-
-#### Avaliação Contínua
-- O projeto adotou o framework **DECIDE** para planejar e executar avaliações de IHC em diferentes etapas do desenvolvimento, desde **storyboards até protótipos de alta fidelidade**.
-- As avaliações utilizaram métodos como **entrevistas semiestruturadas**, **testes de usabilidade** e **avaliação heurística** para coletar feedback qualitativo e quantitativo.
-
-#### Iteração e Melhoria
-- Os resultados das avaliações foram utilizados para **identificar problemas de usabilidade** e propor melhorias no sistema.
-- O planejamento do reprojeto do sistema é essencial para validar o artefato junto aos usuários reais.
-
-#### Metas de Usabilidade
-- O projeto definiu e avaliou metas de usabilidade, priorizando **Aprendizagem**, **Eficiência**, **Segurança** e **Utilidade** do site.
-- A simulação do comportamento dos usuários permitiu avaliar como cada meta estava sendo incorporada ao site.
-
----
-
-Em resumo, o projeto conseguiu:
-- **Identificar áreas de melhoria** no site da Prefeitura de Nova Iorque.
-- **Obter insights** sobre o comportamento dos usuários.
-- **Solucionar problemas de IHC**.
+| Eixo de IHC | Achado no Portal Atual | Decisão de Reprojeto Aplicada | Evidência / Impacto Observado |
+|---|---|---|---|
+| **Encontrabilidade e Eficiência** | Serviços escondidos em carrossel e busca quebrada na home (~891 acessos orgânicos/mês via Semrush) | Barra estática *"Mais Acessados"*, cabeçalho fixo categorizado e busca destacada | 100% de sucesso nas 11 sessões do Nível 3; usuários preferiram acesso direto pela home |
+| **Transparência e Feedback (e-SIC)** | Rótulo ambíguo *"Cadastrar"* e ausência de confirmação clara após envio | Exibição imediata de número de protocolo; simplificação de pedido anônimo vs. identificado | Tempo médio 85,33s (*s* = 34,39s), destacando oportunidade de reduzir passos no próximo ciclo |
+| **Serviços ao Cidadão (Saúde e NF-e)** | Ausência de agendamento online e formulários de NF-e com contraste baixo | Fluxo dedicado de agendamento (cenário *to-be*) e emissão linear de NF-e | Agendamento em 58,00s (*s* = 4,58s); NF-e em 26,00s (*s* = 1,41s, *n* = 2) |
+| **Licitações Públicas** | Filtros pouco visíveis e informações técnicas sem hierarquia visual | Codificação por cor de status e detalhamento com botão direto de PDF | Tempo médio 92,00s (*s* = 29,46s); plano de reprojeto prevê filtros interativos e dados reais |
+| **Acessibilidade (WCAG 2.1 AA / eMAG)** | 58,8% avaliam portais municipais como pouco acessíveis; 82,4% acessam via celular | Evolução do [Guia de Estilo](./analise-de-requisitosII/guiaDeEstilo.md) para paleta ≥ 4,5:1, `<label>` explícito e grid 12/8/4 | Base pronta para a próxima iteração do protótipo responsivo no Figma |
 
 
 ## 6. Ferramentas Utilizadas em Cada Etapa
